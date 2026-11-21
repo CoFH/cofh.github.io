@@ -85,25 +85,14 @@ enter it through the coil, unless [transmission coil
 ducting](../augment-transmission-coil-ducting/) is installed.
 
 ### Redstone control
-A compression dynamo may be configured to respond to
-[redstone](https://minecraft.wiki/w/Redstone_mechanics) signals. It can be in one
-of three modes:
-
-Ignored
-: Redstone control is disabled. The dynamo works whenever possible. This is the
-default mode.
-
-Low
-: The dynamo works when *not* powered. When powered, it stops working.
-
-High
-: The dynamo only works when powered.
-
-The current mode can be set using the Redstone Control tab in the dynamo's GUI.
+A compression dynamo ignores
+[redstone](https://minecraft.wiki/w/Redstone_mechanics) signals by default. It
+can be configured to work only when powered or unpowered using the Redstone
+Control tab in the dynamo's GUI.
 
 When a compression dynamo is deactivated by a redstone signal and is still
-generating energy from a consumed batch of fuel, it will finish generating
-energy from that batch first.
+generating energy from a consumed batch of fuel and batch of coolant, it will
+keep generating energy until either of them runs out.
 
 ### Security
 A compression dynamo can have a [signalum security

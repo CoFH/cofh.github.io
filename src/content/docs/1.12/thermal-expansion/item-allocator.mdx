@@ -77,21 +77,10 @@ NBT
 : Match items by their exact NBT data. This is ignored by default.
 
 ### Redstone control
-An item allocator may be configured to respond to
-[redstone](https://minecraft.wiki/w/Redstone_mechanics) signals. It can be in one
-of three modes:
-
-Ignored
-: Redstone control is disabled. The item allocator is always active. This is the
-default mode.
-
-Low
-: The item allocator works when *not* powered. When powered, it stops working.
-
-High
-: The item allocator only works when powered.
-
-The current mode can be set using the Redstone Control tab in the device's GUI.
+An item allocator ignores
+[redstone](https://minecraft.wiki/w/Redstone_mechanics) signals by default. It
+can be configured to work only when powered or unpowered using the Redstone
+Control tab in the device's GUI.
 
 ### Security
 An item allocator can have a [signalum security

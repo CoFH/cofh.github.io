@@ -76,21 +76,9 @@ Which sides correspond to which slots and whether auto-output and auto-input are
 enabled can be configured using the Configuration tab in the machine's GUI.
 
 ### Redstone control
-A compactor may be configured to respond to
-[redstone](https://minecraft.wiki/w/Redstone_mechanics) signals. It can be in one
-of three modes:
-
-Ignored
-: Redstone control is disabled. The compactor works whenever possible. This is
-the default mode.
-
-Low
-: The compactor works when *not* powered. When powered, it stops working.
-
-High
-: The compactor only works when powered.
-
-The current mode can be set using the Redstone Control tab in the machine's GUI.
+A compactor ignores [redstone](https://minecraft.wiki/w/Redstone_mechanics)
+signals by default. It can be configured to work only when powered or unpowered
+using the Redstone Control tab in the machine's GUI.
 
 ### Security
 A compactor can have a [signalum security lock](../../thermal-foundation/signalum-security-lock/)

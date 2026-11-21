@@ -80,23 +80,10 @@ move fluids around. It can also be used to more quickly craft things that
 require fluids to craft, like [signalum blend](../../thermal-foundation/signalum-blend/).
 
 ### Redstone control
-A placed portable tank may be configured to respond to
-[redstone](https://minecraft.wiki/w/Redstone_mechanics) signals. It can be in one
-of three modes:
-
-Ignored
-: Redstone control is disabled. When auto-output is enabled, the tank outputs
-fluid whenever possible. This is the default mode.
-
-Low
-: When auto-output is enabled, the tank outputs fluid when *not* powered. When
-powered, it stops outputting fluid.
-
-High
-: When auto-output is enabled, the tank only outputs fluid when powered.
-
-The current mode can be set using the Redstone Control tab in the portable
-tank's GUI.
+A placed portable tank ignores
+[redstone](https://minecraft.wiki/w/Redstone_mechanics) signals by default. It
+can be configured to auto-output fluid only when powered or unpowered using the
+Redstone Control tab in the portable tank's GUI.
 
 ### Security
 A portable tank can have a [signalum security
