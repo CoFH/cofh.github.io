@@ -1,4 +1,6 @@
-function defineRedirects(mapping: Record<string, string[]>) {
+import type { AstroConfig } from 'astro';
+
+function defineRedirects(mapping: Record<string, string[]>): AstroConfig['redirects'] {
   const result: Record<string, string> = {};
 
   for (const [toUrl, fromUrls] of Object.entries(mapping)) {

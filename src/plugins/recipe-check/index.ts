@@ -142,6 +142,8 @@ export function recipeCheck(): AstroIntegration {
 
           throw new Error('Recipe check failed (see above)');
         }
+
+        logger.info(`Checked ${recipes.length} recipes on ${Object.keys(pages).length} pages`);
       },
     },
   };
