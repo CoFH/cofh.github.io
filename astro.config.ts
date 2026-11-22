@@ -6,8 +6,8 @@ import pagefind from 'astro-pagefind';
 
 import { REDIRECTS } from './redirects.ts';
 import { headingAnchors } from './src/plugins/heading-anchors.ts';
+import { linkCheck } from './src/plugins/link-check.ts';
 import { recipeCheck } from './src/plugins/recipe-check/index.ts';
-import { redirectCheck } from './src/plugins/redirect-check.ts';
 
 export default defineConfig({
   site: 'https://teamcofh.com',
@@ -26,12 +26,12 @@ export default defineConfig({
   },
   integrations: [
     mdx(),
-    recipeCheck(),
-    redirectCheck(),
     sitemap({
       filter: (page) => !page.endsWith('/404/'),
     }),
     pagefind(),
+    recipeCheck(),
+    linkCheck(),
   ],
   experimental: {
     parallelPrerender: true,

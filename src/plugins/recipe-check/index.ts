@@ -124,18 +124,12 @@ export function recipeCheck(): AstroIntegration {
 
           const lines = ['Recipe check problems:'];
 
-          for (const [index, { file, heading, text }] of problems.entries()) {
-            const previous = problems[index - 1];
+          for (const [file, fileProblems] of Map.groupBy(problems, (p) => p.file)) {
+            lines.push('', file);
 
-            if (file !== previous?.file) {
-              lines.push('', file);
+            for (const [heading, headingProblems] of Map.groupBy(fileProblems, (p) => p.heading)) {
+              lines.push(`  ${heading}:`, ...headingProblems.map((p) => `    ${p.text}`));
             }
-
-            if (file !== previous?.file || heading !== previous.heading) {
-              lines.push(`  ${heading}:`);
-            }
-
-            lines.push(`    ${text}`);
           }
 
           logger.error(`\n${lines.join('\n')}\n`);
