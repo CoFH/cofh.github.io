@@ -38,11 +38,11 @@ const icon =
   <>
     {' '}
     <span class="subitems">
-      <span class="open">(</span>
       {subitems.map((subitem, index) => (
         <>
           {index > 0 && ' '}
           <span class="subitem">
+            {index === 0 && <span class="open">(</span>}
             <Astro.self item={subitem} path={path} />
           </span>
         </>
