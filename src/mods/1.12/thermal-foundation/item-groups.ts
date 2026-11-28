@@ -4,7 +4,7 @@ import tf from './items.ts';
 
 export default defineItemGroups('1.12/thermal-foundation', {
   equipmentMetalIngot: {
-    name: 'Metal Ingot',
+    name: 'Ingot',
     url: null,
     items: [
       mc.ironIngot,
@@ -139,7 +139,7 @@ export default defineItemGroups('1.12/thermal-foundation', {
     ],
   },
   metalCoin: {
-    name: 'Metal Coin',
+    name: 'Coin',
     url: null,
     prefix: 'any',
     items: [
@@ -343,7 +343,7 @@ export default defineItemGroups('1.12/thermal-foundation', {
     ],
   },
   metalIngot: {
-    name: 'Metal Ingot',
+    name: 'Ingot',
     url: null,
     prefix: 'any',
     items: [
@@ -465,7 +465,7 @@ export default defineItemGroups('1.12/thermal-foundation', {
     ],
   },
   metalPlate: {
-    name: 'Metal Plate',
+    name: 'Plate',
     url: null,
     prefix: 'any',
     items: [

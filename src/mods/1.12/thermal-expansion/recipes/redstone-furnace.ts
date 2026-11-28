@@ -96,7 +96,7 @@ export default defineRecipes(redstoneFurnace, {
       },
     ],
     energy: 1_500,
-    results: [{ html: 'Metal Ingot' }],
+    results: [{ html: 'Ingot' }],
     ingredients: [{ html: '<a href="https://minecraft.wiki/w/Smelting">Smeltable</a> Metal Dust' }],
   },
   invarIngotFromDust: {

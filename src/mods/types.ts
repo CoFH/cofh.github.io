@@ -212,6 +212,7 @@ export interface Augment {
   name: string;
   item: Item;
   url: string;
-  installedIn: string;
+  stackable?: boolean;
+  specialization?: boolean;
   description: string;
 }

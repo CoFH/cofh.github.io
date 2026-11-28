@@ -56,6 +56,7 @@ differs depending on the type of dynamo.
         <th>Dynamo</th>
         <th>Max. power output modifier</th>
         <th>Energy modifier</th>
+        <th>Energy via turbine</th>
         <th>Note</th>
       </tr>
     </thead>
@@ -64,18 +65,21 @@ differs depending on the type of dynamo.
         <td>[Steam Dynamo](../steam-dynamo/)</td>
         <td>× 4</td>
         <td>+ 15%</td>
+        <td>+ 130%</td>
         <td></td>
       </tr>
       <tr>
         <td>[Magmatic Dynamo](../magmatic-dynamo/)</td>
         <td>× 2</td>
         <td>- 40%</td>
+        <td>+ 20%</td>
         <td></td>
       </tr>
       <tr>
         <td>[Compression Dynamo](../compression-dynamo/)</td>
         <td>× 2</td>
         <td>- 40%</td>
+        <td>+ 20%</td>
         <td>Coolant fuel efficiency bonus is removed.</td>
       </tr>
     </tbody>
@@ -87,9 +91,8 @@ amount of energy generated from each unit of fuel, their energy
 increase/decrease percentages are added together before being applied to the
 amount of energy.
 
-Generating energy using dynamos with boiler conversions installed and steam
-dynamos with [turbine conversions](../augment-turbine-conversion/) installed
-is more fuel efficient than using dynamos to generate energy directly. A dynamo
-with a boiler conversion installed produces steam at the same rates at which it
-would normally generate energy (replacing RF with mB), while a steam dynamo with
-a turbine conversion installed generates 2 RF of energy per mB of steam.
+Generating energy using boiler conversions and [turbine
+conversions](../augment-turbine-conversion/) is usually more fuel efficient than
+using dynamos to generate energy directly. The exception is a compression dynamo
+using a powerful [coolant](../coolants/), which generates as much energy or more
+directly.

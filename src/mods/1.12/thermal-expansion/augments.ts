@@ -2,337 +2,312 @@ import type { Augment } from '../../types.ts';
 import te from './items.ts';
 
 export default {
-  'machine-power': {
+  machinePower: {
     name: 'Auxiliary Reception Coil',
     item: te.augmentAuxiliaryReceptionCoil,
     url: 'augment-auxiliary-reception-coil/',
-    installedIn: 'Any <a href="/docs/1.12/thermal-expansion/machines/">machine</a>',
+    stackable: true,
     description:
-      "Increases a machine's maximum power usage (speed). However, also increases the amount of energy required per operation. Can be installed multiple times.",
+      'Maximum power usage is increased, speeding up the machine, but each operation uses more energy in total.',
   },
-  'machine-secondary': {
+  machineSecondary: {
     name: 'Auxiliary Sieve',
     item: te.augmentAuxiliarySieve,
     url: 'augment-auxiliary-sieve/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/machines/">Machines</a> with<br /> secondary products',
-    description:
-      'Increases the chances of a machine producing a secondary product. However, also increases the amount of energy required per operation. Can be installed multiple times.',
+    stackable: true,
+    description: 'Secondary products are produced more often, but each operation uses more energy.',
   },
-  'machine-secondary-null': {
+  machineSecondaryNull: {
     name: 'Nullification Chamber',
     item: te.augmentNullificationChamber,
     url: 'augment-nullification-chamber/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/machines/">Machines</a> with<br /> secondary products',
     description:
-      "Destroys excess secondary products when a machine's secondary output slot/tank is full, allowing it to keep working.",
+      'Excess secondary products are destroyed when their output is full, instead of stopping the machine.',
   },
-  'machine-furnace-food': {
+  machineFurnaceFood: {
     name: 'Trivection Chamber',
     item: te.augmentTrivectionChamber,
     url: 'augment-trivection-chamber/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/redstone-furnace/">Redstone Furnace</a>',
+    specialization: true,
     description:
-      'A specialization that increases the amount of cooked <a href="https://minecraft.wiki/w/Food">food</a> a redstone furnace produces when processing raw food. However, a redstone furnace can only process food when installed.',
+      'Raw <a href="https://minecraft.wiki/w/Food">food</a> yields more cooked food, but nothing else can be processed and each operation uses much more energy.',
   },
-  'machine-furnace-ore': {
+  machineFurnaceOre: {
     name: 'Flux Anodizers',
     item: te.augmentFluxAnodizers,
     url: 'augment-flux-anodizers/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/redstone-furnace/">Redstone Furnace</a>',
+    specialization: true,
     description:
-      'A specialization that allows for a redstone furnace to process ores more efficiently. However, a redstone furnace can only process ores when installed.',
+      'Ores are processed more efficiently, but nothing else can be processed and each operation uses much more energy.',
   },
-  'machine-furnace-pyrolysis': {
+  machineFurnacePyrolysis: {
     name: 'Pyrolytic Conversion',
     item: te.augmentPyrolyticConversion,
     url: 'augment-pyrolytic-conversion/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/redstone-furnace/">Redstone Furnace</a>',
+    specialization: true,
     description:
-      'A specialization that allows for a redstone furnace to process various plant-based materials into <a href="https://minecraft.wiki/w/Charcoal">charcoal</a>, and <a href="https://minecraft.wiki/w/Coal">coal</a> into <a href="/docs/1.12/thermal-foundation/coal-coke/">coal coke</a>. It also produces <a href="/docs/1.12/thermal-foundation/creosote-oil/">creosote oil</a> as a byproduct when installed. However, when installed, a redstone furnace can only process these items and its maximum power usage (speed) is reduced by a factor of 10.',
+      '<a href="/docs/1.12/thermal-foundation/coal-coke/">Coal coke</a>, <a href="https://minecraft.wiki/w/Charcoal">charcoal</a> and <a href="/docs/1.12/thermal-foundation/creosote-oil/">creosote oil</a> can be produced, but nothing else can be processed and the furnace runs much slower.',
   },
-  'machine-pulverizer-petrotheum': {
+  machinePulverizerPetrotheum: {
     name: 'Tectonic Initiator',
     item: te.augmentTectonicInitiator,
     url: 'augment-tectonic-initiator/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/pulverizer/">Pulverizer</a>',
+    specialization: true,
     description:
-      'A specialization that allows for a pulverizer to process ores more efficiently using <a href="/docs/1.12/thermal-foundation/tectonic-petrotheum/">tectonic petrotheum</a>. 100 mB of petrotheum is consumed per ore.',
+      'Ores are processed more efficiently using <a href="/docs/1.12/thermal-foundation/tectonic-petrotheum/">tectonic petrotheum</a>, but each operation uses much more energy.',
   },
-  'machine-sawmill-tapper': {
+  machineSawmillTapper: {
     name: 'Resin Funnel',
     item: te.augmentResinFunnel,
     url: 'augment-resin-funnel/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/sawmill/">Sawmill</a>',
+    specialization: true,
     description:
-      'A specialization that allows for a sawmill to extract fluids from <a href="https://minecraft.wiki/w/Log">wood</a> while processing it, like <a href="/docs/1.12/thermal-foundation/resin/">resin</a> and <a href="/docs/1.12/thermal-foundation/sap/">sap</a>.',
+      'Fluids such as <a href="/docs/1.12/thermal-foundation/resin/">resin</a> and <a href="/docs/1.12/thermal-foundation/sap/">sap</a> are extracted from <a href="https://minecraft.wiki/w/Log">wood</a> when processed, but each operation uses much more energy.',
   },
-  'machine-smelter-flux': {
+  machineSmelterFlux: {
     name: 'Metallurgical Recovery',
     item: te.augmentMetallurgicalRecovery,
     url: 'augment-metallurgical-recovery/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/induction-smelter/">Induction Smelter</a>',
+    stackable: true,
     description:
-      'Provides a chance for an induction smelter to not consume metallurgical fluxes (such as <a href="https://minecraft.wiki/w/Sand">sand</a> and <a href="/docs/1.12/thermal-foundation/rich-slag/">rich slag</a>). However, also increases the amount of energy required per operation. Can be installed multiple times.',
+      'Metallurgical fluxes (such as <a href="https://minecraft.wiki/w/Sand">sand</a> and <a href="/docs/1.12/thermal-foundation/rich-slag/">rich slag</a>) have a chance of not being consumed, but each operation uses more energy.',
   },
-  'machine-smelter-pyrotheum': {
+  machineSmelterPyrotheum: {
     name: 'Pyro-Concentrator',
     item: te.augmentPyroConcentrator,
     url: 'augment-pyro-concentrator/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/induction-smelter/">Induction Smelter</a>',
+    specialization: true,
     description:
-      'A specialization that allows for an induction smelter to process ores more efficiently using <a href="/docs/1.12/thermal-foundation/blazing-pyrotheum/">blazing pyrotheum</a>. 100 mB of pyrotheum is consumed per ore.',
+      'Ores are processed more efficiently using <a href="/docs/1.12/thermal-foundation/blazing-pyrotheum/">blazing pyrotheum</a>, but each operation uses much more energy.',
   },
-  'machine-insolator-fertilizer': {
+  machineInsolatorFertilizer: {
     name: 'Nutrient Recovery',
     item: te.augmentNutrientRecovery,
     url: 'augment-nutrient-recovery/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/phytogenic-insolator/">Phytogenic Insolator</a>',
+    stackable: true,
     description:
-      'Provides a chance for a phytogenic insolator to not consume fertilizer. However, also increases the amount of energy required per operation. Can be installed multiple times.',
+      'Fertilizer has a chance of not being consumed, but each operation uses more energy.',
   },
-  'machine-insolator-tree': {
+  machineInsolatorTree: {
     name: 'Sapling Infuser',
     item: te.augmentSaplingInfuser,
     url: 'augment-sapling-infuser/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/phytogenic-insolator/">Phytogenic Insolator</a>',
     description:
-      'Allows for a phytogenic insolator to grow <a href="https://minecraft.wiki/w/Tree">trees</a>.',
+      '<a href="https://minecraft.wiki/w/Sapling">Saplings</a> can be processed to produce <a href="https://minecraft.wiki/w/Log">wood</a>.',
   },
-  'machine-insolator-monoculture': {
+  machineInsolatorMonoculture: {
     name: 'Monoculture Cycle',
     item: te.augmentMonocultureCycle,
     url: 'augment-monoculture-cycle/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/phytogenic-insolator/">Phytogenic Insolator</a>',
+    specialization: true,
     description:
-      'A specialization that changes a phytogenic insolator to not consume non-fertilizer inputs. However, also increases the amount of energy required per operation, and significantly reduces the chances of producing secondary products.',
+      'Non-fertilizer inputs (like seeds) are no longer consumed, but fewer seeds are produced and each operation uses much more energy.',
   },
-  'machine-compactor-coin': {
+  machineCompactorCoin: {
     name: 'Numismatic Press',
     item: te.augmentNumismaticPress,
     url: 'augment-numismatic-press/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/compactor/">Compactor</a>',
-    description:
-      'A specialization that allows for a compactor to produce metal coins instead of plates.',
+    specialization: true,
+    description: 'Coins are produced instead of plates.',
   },
-  'machine-compactor-gear': {
+  machineCompactorGear: {
     name: 'Gearworking Die',
     item: te.augmentGearworkingDie,
     url: 'augment-gearworking-die/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/compactor/">Compactor</a>',
-    description: 'A specialization that allows for a compactor to produce gears instead of plates.',
+    specialization: true,
+    description: 'Gears are produced instead of plates.',
   },
-  'machine-crucible-lava': {
+  machineCrucibleLava: {
     name: 'Pyroconvective Loop',
     item: te.augmentPyroconvectiveLoop,
     url: 'augment-pyroconvective-loop/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/magma-crucible/">Magma Crucible</a>',
+    specialization: true,
     description:
-      'A specialization that increases a magma crucible\'s maximum power usage (speed) by a factor of 10. However, a crucible can only produce <a href="https://minecraft.wiki/w/Lava">lava</a> when installed.',
+      '<a href="https://minecraft.wiki/w/Lava">Lava</a> is produced much faster, but nothing else can be produced.',
   },
-  'machine-refinery-oil': {
+  machineRefineryFossil: {
     name: 'Reflux Column',
     item: te.augmentRefluxColumn,
     url: 'augment-reflux-column/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/fractionating-still/">Fractionating Still</a>',
+    specialization: true,
     description:
-      "A specialization that increases a fractionating still's conversion efficiency when processing fossil fuels. However, a still can only process fossil fuels when installed.",
+      'Fossil fuels are processed more efficiently, but each operation uses twice as much energy.',
   },
-  'machine-refinery-potion': {
+  machineRefineryPotion: {
     name: 'Alchemical Retort',
     item: te.augmentAlchemicalRetort,
     url: 'augment-alchemical-retort/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/fractionating-still/">Fractionating Still</a>',
+    specialization: true,
     description:
-      'A specialization that allows for a fractionating still to refine <a href="/docs/1.12/thermal-foundation/potion-fluid/">fluid potions</a>, increasing their potency level. However, a still can only process potions when installed.',
+      '<a href="/docs/1.12/thermal-foundation/potion-fluid/">Fluid potions</a> can be refined to a higher potency level, but nothing else can be processed.',
   },
-  'machine-charger-throughput': {
+  machineChargerThroughput: {
     name: 'Flux Linkage Concentrator',
     item: te.augmentFluxLinkageConcentrator,
     url: 'augment-flux-linkage-concentrator/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/energetic-infuser/">Energetic Infuser</a>',
+    specialization: true,
     description:
-      'A specialization that greatly increases an energetic infuser\'s maximum power usage (speed) when charging items that hold <a href="/faq/#what-is-redstone-flux-rf">Redstone Flux</a>. The machine will still be limited by the maximum charging rate of items it charges.',
+      'Items that hold <a href="/faq/#what-is-redstone-flux-rf">Redstone Flux</a> are charged much faster, up to their own maximum charging rate.',
   },
-  'machine-charger-repair': {
+  machineChargerRepair: {
     name: 'Flux Reconstruction',
     item: te.augmentFluxReconstruction,
     url: 'augment-flux-reconstruction/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/energetic-infuser/">Energetic Infuser</a>',
+    specialization: true,
     description:
-      'A specialization that allows for an energetic infuser to repair damaged items using <a href="/docs/1.12/thermal-foundation/essence-of-knowledge/">essence of knowledge</a>. However, an energetic infuser will no longer charge items when installed.',
+      'Damaged items can be repaired using <a href="/docs/1.12/thermal-foundation/essence-of-knowledge/">essence of knowledge</a>, but items can no longer be charged.',
   },
-  'machine-charger-wireless': {
+  machineChargerWireless: {
     name: 'Parabolic Flux Coupling',
     item: te.augmentParabolicFluxCoupling,
     url: 'augment-parabolic-flux-coupling/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/energetic-infuser/">Energetic Infuser</a>',
+    specialization: true,
     description:
-      'A specialization that allows for an energetic infuser to wirelessly recharge <a href="/docs/1.12/thermal-expansion/flux-capacitor/">flux capacitors</a> of players within a radius of 32 blocks. However, an energetic infuser will no longer charge or process items directly when installed.',
+      '<a href="/docs/1.12/thermal-expansion/flux-capacitor/">Flux capacitors</a> of nearby players are recharged wirelessly, but items can no longer be charged or processed directly.',
   },
-  'machine-centrifuge-mobs': {
+  machineCentrifugeMobs: {
     name: 'Enstabulation Apparatus',
     item: te.augmentEnstabulationApparatus,
     url: 'augment-enstabulation-apparatus/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/centrifugal-separator/">Centrifugal Separator</a>',
+    specialization: true,
     description:
-      'A specialization that allows for a centrifugal separator to process filled <a href="/docs/1.12/thermal-expansion/morb/">morbs</a> for <a href="https://minecraft.wiki/w/Mob">mob</a> drops and <a href="/docs/1.12/thermal-foundation/essence-of-knowledge/">essence of knowledge</a>. However, a centrifugal separator can only process morbs when installed.',
+      'Filled <a href="/docs/1.12/thermal-expansion/morb/">morbs</a> can be processed into <a href="https://minecraft.wiki/w/Mob">mob</a> drops and <a href="/docs/1.12/thermal-foundation/essence-of-knowledge/">essence of knowledge</a>, but nothing else can be processed.',
   },
-  'machine-crafter-input': {
+  machineCrafterInput: {
     name: 'Pattern Validation',
     item: te.augmentPatternValidation,
     url: 'augment-pattern-validation/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/sequential-fabricator/">Sequential Fabricator</a>',
     description:
-      'Allows for a sequential fabricator to handle item input more intelligently. Two input slots are designated for each crafting slot. Also allows auto-input to be enabled.',
+      'Auto-input can be enabled, with two input slots designated for each crafting slot.',
   },
-  'machine-crafter-tank': {
+  machineCrafterTank: {
     name: 'Fluidic Fabrication',
     item: te.augmentFluidicFabrication,
     url: 'augment-fluidic-fabrication/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/sequential-fabricator/">Sequential Fabricator</a>',
     description:
-      'Allows for a sequential fabricator to craft recipes that include a fluid container item (such as a filled <a href="https://minecraft.wiki/w/Bucket">bucket</a>) using fluids from an added input tank.',
+      'Adds an input tank to use for crafting recipes that include a fluid, such as a filled <a href="https://minecraft.wiki/w/Bucket">bucket</a>.',
   },
-  'machine-brewer-reagent': {
+  machineBrewerReagent: {
     name: 'Reagent Recovery',
     item: te.augmentReagentRecovery,
     url: 'augment-reagent-recovery/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/alchemical-imbuer/">Alchemical Imbuer</a>',
+    stackable: true,
     description:
-      'Provides a chance for an alchemical imbuer to not consume reagents (<a href="https://minecraft.wiki/w/Brewing">brewing</a> ingredients). However, also increases the amount of energy required per operation. Can be installed multiple times.',
+      'Reagents (<a href="https://minecraft.wiki/w/Brewing">brewing</a> ingredients) have a chance of not being consumed, but each operation uses more energy.',
   },
-  'machine-extruder-no-water': {
+  machineExtruderNoWater: {
     name: 'Pyroclastic Injection',
     item: te.augmentPyroclasticInjection,
     url: 'augment-pyroclastic-injection/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/igneous-extruder/">Igneous Extruder</a>',
+    specialization: true,
     description:
-      'A specialization that allows for an igneous extruder to work without cold fluids (<a href="https://minecraft.wiki/w/Water">water</a>), so that only hot fluids (<a href="https://minecraft.wiki/w/Lava">lava</a>) are required.',
+      '<a href="https://minecraft.wiki/w/Water">Water</a> is no longer needed, only <a href="https://minecraft.wiki/w/Lava">lava</a>.',
   },
-  'machine-extruder-sedimentary': {
+  machineExtruderSedimentary: {
     name: 'Clastic Deposition',
     item: te.augmentClasticDeposition,
     url: 'augment-clastic-deposition/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/igneous-extruder/">Igneous Extruder</a>',
+    specialization: true,
     description:
-      'A specialization that allows for an igneous extruder to produce sedimentary rock, such as <a href="https://minecraft.wiki/w/Sand">sand</a> or <a href="https://minecraft.wiki/w/Gravel">gravel</a>. However, an igneous extruder can only produce sedimentary rock when installed.',
+      'Sedimentary rock (such as <a href="https://minecraft.wiki/w/Sand">sand</a> or <a href="https://minecraft.wiki/w/Gravel">gravel</a>) is produced instead of igneous rock.',
   },
-  'dynamo-power': {
+  dynamoPower: {
     name: 'Auxiliary Transmission Coil',
     item: te.augmentAuxiliaryTransmissionCoil,
     url: 'augment-auxiliary-transmission-coil/',
-    installedIn: 'Any <a href="/docs/1.12/thermal-expansion/dynamos/">dynamo</a>',
-    description:
-      "Increases a dynamo's maximum power output (speed). Can be installed multiple times.",
+    stackable: true,
+    description: 'Maximum power output is increased, speeding up the dynamo.',
   },
-  'dynamo-efficiency': {
+  dynamoEfficiency: {
     name: 'Fuel Catalyzer',
     item: te.augmentFuelCatalyzer,
     url: 'augment-fuel-catalyzer/',
-    installedIn: 'Any <a href="/docs/1.12/thermal-expansion/dynamos/">dynamo</a>',
-    description:
-      'Increases the amount of energy a dynamo generates from each unit of fuel. Can be installed multiple times.',
+    stackable: true,
+    description: 'More energy is generated per unit of fuel.',
   },
-  'dynamo-coil-duct': {
+  dynamoCoilDuct: {
     name: 'Transmission Coil Ducting',
     item: te.augmentTransmissionCoilDucting,
     url: 'augment-transmission-coil-ducting/',
-    installedIn: 'Any <a href="/docs/1.12/thermal-expansion/dynamos/">dynamo</a>',
-    description:
-      'Allows items and fluids to enter a dynamo through its coil, which can normally only emit energy.',
+    description: 'Items and fluids can pass through the coil, which normally only emits energy.',
   },
-  'dynamo-throttle': {
+  dynamoThrottle: {
     name: 'Excitation Field Limiter',
     item: te.augmentExcitationFieldLimiter,
     url: 'augment-excitation-field-limiter/',
-    installedIn: 'Any <a href="/docs/1.12/thermal-expansion/dynamos/">dynamo</a>',
     description:
-      'Lowers the minimum power output of a dynamo to zero, preventing energy loss when it is active and cannot emit the energy it generates.',
+      'Prevents energy loss when the dynamo cannot emit the energy it generates, by lowering its minimum power output to zero.',
   },
-  'dynamo-boiler': {
+  dynamoBoiler: {
     name: 'Boiler Conversion',
     item: te.augmentBoilerConversion,
     url: 'augment-boiler-conversion/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/steam-dynamo/">Steam Dynamo</a> or<br /> <a href="/docs/1.12/thermal-expansion/magmatic-dynamo/">Magmatic Dynamo</a> or<br /> <a href="/docs/1.12/thermal-expansion/compression-dynamo/">Compression Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that changes an applicable dynamo to convert <a href="https://minecraft.wiki/w/Water">water</a> into <a href="/docs/1.12/thermal-foundation/steam/">steam</a> instead of generating <a href="/faq/#what-is-redstone-flux-rf">Redstone Flux</a>. This increases fuel efficiency.',
+      '<a href="/docs/1.12/thermal-foundation/steam/">Steam</a> is produced instead of <a href="/faq/#what-is-redstone-flux-rf">Redstone Flux</a>, yielding more energy per unit of fuel through a <a href="/docs/1.12/thermal-expansion/augment-turbine-conversion/">turbine conversion</a>, but the dynamo always runs at maximum output.',
   },
-  'dynamo-steam-turbine': {
+  dynamoSteamTurbine: {
     name: 'Turbine Conversion',
     item: te.augmentTurbineConversion,
     url: 'augment-turbine-conversion/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/steam-dynamo/">Steam Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that changes a steam dynamo to work on <a href="/docs/1.12/thermal-foundation/steam/">steam</a> supplied from an external source.',
+      '<a href="/docs/1.12/thermal-foundation/steam/">Steam</a> from an external source is used instead of water and solid fuel, and maximum power output is greatly increased.',
   },
-  'dynamo-magmatic-coolant': {
+  dynamoMagmaticCoolant: {
     name: 'Isentropic Reservoir',
     item: te.augmentIsentropicReservoir,
     url: 'augment-isentropic-reservoir/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/magmatic-dynamo/">Magmatic Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that greatly increases a magmatic dynamo\'s maximum power output and the amount of energy it generates from each unit of fuel. However, the dynamo requires <a href="/docs/1.12/thermal-expansion/coolants/">coolant</a> as well as fuel to generate energy.',
+      'Maximum power output is greatly increased and more energy is generated per unit of fuel, but <a href="/docs/1.12/thermal-expansion/coolants/">coolant</a> is required alongside fuel.',
   },
-  'dynamo-compression-coolant': {
+  dynamoCompressionCoolant: {
     name: 'Closed-Loop Cooling',
     item: te.augmentClosedLoopCooling,
     url: 'augment-closed-loop-cooling/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/compression-dynamo/">Compression Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that allows for a compression dynamo to work without consuming <a href="/docs/1.12/thermal-expansion/coolants/">coolant</a>. However, at least some coolant must be present in the dynamo for it to work.',
+      '<a href="/docs/1.12/thermal-expansion/coolants/">Coolant</a> is no longer consumed, as long as the dynamo contains at least some.',
   },
-  'dynamo-compression-fuel': {
+  dynamoCompressionFuel: {
     name: 'Ignition Plugs',
     item: te.augmentIgnitionPlugs,
     url: 'augment-ignition-plugs/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/compression-dynamo/">Compression Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that greatly increases a compression dynamo\'s maximum power output and the amount of energy it generates from each unit of fuel. However, the dynamo can only generate energy using <a href="/docs/1.12/thermal-foundation/refined-fuel/">refined fuel</a>.',
+      '<a href="/docs/1.12/thermal-foundation/refined-fuel/">Refined fuel</a> generates more energy per unit and maximum power output is greatly increased, but nothing else can be used as fuel.',
   },
-  'dynamo-compression-biofuel': {
+  dynamoCompressionBiofuel: {
     name: 'Agitative Manifold',
     item: te.augmentAgitativeManifold,
     url: 'augment-agitative-manifold/',
-    installedIn:
-      '<a href="/docs/1.12/thermal-expansion/compression-dynamo/">Compression Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that greatly increases a compression dynamo\'s maximum power output and the amount of energy it generates from each unit of fuel. However, the dynamo can only generate energy using <a href="/docs/1.12/thermal-foundation/grassoline/">grassoline</a>.',
+      '<a href="/docs/1.12/thermal-foundation/grassoline/">Grassoline</a> generates more energy per unit and maximum power output is greatly increased, but nothing else can be used as fuel.',
   },
-  'dynamo-reactant-elemental': {
+  dynamoReactantElemental: {
     name: 'Elemental Catalyzer',
     item: te.augmentElementalCatalyzer,
     url: 'augment-elemental-catalyzer/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/reactant-dynamo/">Reactant Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that greatly increases a reactant dynamo\'s maximum power output and the amount of energy it generates from each reaction. However, the dynamo can only generate energy from elemental reactions, like between <a href="/docs/1.12/thermal-foundation/blazing-pyrotheum/">blazing pyrotheum</a> and <a href="/docs/1.12/thermal-foundation/cryotheum-dust/">cryotheum dust</a>.',
+      'Elemental reactions (like between <a href="/docs/1.12/thermal-foundation/blazing-pyrotheum/">blazing pyrotheum</a> and <a href="/docs/1.12/thermal-foundation/cryotheum-dust/">cryotheum dust</a>) generate more energy and maximum power output is greatly increased, but no other reactions can be used.',
   },
-  'dynamo-enervation-enchant': {
+  dynamoEnervationEnchant: {
     name: 'Disjunctive Extraction',
     item: te.augmentDisjunctiveExtraction,
     url: 'augment-disjunctive-extraction/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/enervation-dynamo/">Enervation Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that allows for an enervation dynamo to use <a href="https://minecraft.wiki/w/Enchantment">enchanted</a> items as fuel, and greatly increases its maximum power output. However, the dynamo can only generate energy using enchanted items.',
+      '<a href="https://minecraft.wiki/w/Enchantment">Enchanted</a> items can be used as fuel and maximum power output is greatly increased, but nothing else can be used.',
   },
-  'dynamo-numismatic-gem': {
+  dynamoNumismaticGem: {
     name: 'Lapidary Calibration',
     item: te.augmentLapidaryCalibration,
     url: 'augment-lapidary-calibration/',
-    installedIn: '<a href="/docs/1.12/thermal-expansion/numismatic-dynamo/">Numismatic Dynamo</a>',
+    specialization: true,
     description:
-      'A specialization that allows for a numismatic dynamo to use various gemstones as fuel, and greatly increases its maximum power output and the amount of energy it generates from each unit of fuel. However, the dynamo can only generate energy using gemstones.',
+      'Gemstones can be used as fuel, maximum power output is greatly increased and more energy is generated per unit, but coins can no longer be used.',
   },
 } satisfies Record<string, Augment>;

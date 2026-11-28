@@ -12,15 +12,16 @@ const rows = Astro.props.augments.map((id) => {
 
   return { augment, url: `/docs/1.12/thermal-expansion/${augment.url}` };
 });
+
+const showSpecializations = rows.filter(({ augment }) => augment.specialization).length > 1;
 ---
 
-<div class="table-scroll">
+<div class:list={['table-scroll', { 'with-note': showSpecializations }]}>
   <table>
     <thead>
       <tr>
         <th></th>
         <th>Augment</th>
-        <th class="nowrap">Installable in</th>
         <th>Description</th>
       </tr>
     </thead>
@@ -38,9 +39,11 @@ const rows = Astro.props.augments.map((id) => {
             <strong>
               <a href={url}>{augment.name}</a>
             </strong>
+            {augment.stackable && <div class="label">Stackable</div>}
+            {showSpecializations && augment.specialization && (
+              <div class="label">Specialization*</div>
+            )}
           </td>
-
-          <td class="nowrap" set:html={augment.installedIn} />
 
           <td style="min-width: 200px" set:html={augment.description} />
         </tr>
@@ -48,6 +51,8 @@ const rows = Astro.props.augments.map((id) => {
     </tbody>
   </table>
 </div>
+
+{showSpecializations && <p class="note">* Only one specialization can be installed at a time.</p>}
 
 <style>
   .icon {
@@ -58,5 +63,15 @@ const rows = Astro.props.augments.map((id) => {
 
   .nowrap {
     white-space: nowrap;
+  }
+
+  .with-note {
+    margin-bottom: 6px;
+  }
+
+  .label,
+  .note {
+    color: var(--muted);
+    font-size: 13px;
   }
 </style>
