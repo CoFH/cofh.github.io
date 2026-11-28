@@ -5,6 +5,7 @@ title: Glacial Precipitator
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import tePrecipitator, { precipitator } from '@/mods/1.12/thermal-expansion/recipes/precipitator.ts';
@@ -155,7 +156,7 @@ be augmented.
 Augments can be installed in the Augmentation tab in a precipitator's GUI.
 
 <AugmentTable
-  augments={['machinePower']}
+  augments={[augments.machinePower]}
 />
 
 

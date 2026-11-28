@@ -5,6 +5,7 @@ title: Pulverizer
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import tePulverizer, { pulverizer } from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
@@ -162,10 +163,10 @@ Augments can be installed in the Augmentation tab in a pulverizer's GUI.
 
 <AugmentTable
   augments={[
-    'machinePower',
-    'machineSecondary',
-    'machineSecondaryNull',
-    'machinePulverizerPetrotheum',
+    augments.machinePower,
+    augments.machineSecondary,
+    augments.machineSecondaryNull,
+    augments.machinePulverizerPetrotheum,
   ]}
 />
 

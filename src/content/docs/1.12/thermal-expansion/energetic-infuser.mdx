@@ -5,6 +5,7 @@ title: Energetic Infuser
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCharger, { charger } from '@/mods/1.12/thermal-expansion/recipes/charger.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
@@ -172,10 +173,10 @@ Augments can be installed in the Augmentation tab in an energetic infuser's GUI.
 
 <AugmentTable
   augments={[
-    'machinePower',
-    'machineChargerThroughput',
-    'machineChargerRepair',
-    'machineChargerWireless',
+    augments.machinePower,
+    augments.machineChargerThroughput,
+    augments.machineChargerRepair,
+    augments.machineChargerWireless,
   ]}
 />
 

@@ -14,6 +14,13 @@ interface Props {
   noResult?: boolean;
 }
 
+// MDX isn't type-checked, so a mistyped key reaches this component as undefined
+const missingIndex = Astro.props.recipes.findIndex((recipe) => recipe === undefined);
+
+if (missingIndex !== -1) {
+  throw new Error(`RecipeTable: recipes[${missingIndex}] is undefined; check its key.`);
+}
+
 const type = Astro.props.recipes[0].type;
 
 if (Astro.props.recipes.some((recipe) => recipe.type !== type)) {

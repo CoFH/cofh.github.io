@@ -7,6 +7,7 @@ import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import raTransposerFill from '@/mods/1.12/redstone-arsenal/recipes/transposer-fill.ts';
 import tdTransposerFill from '@/mods/1.12/thermal-dynamics/recipes/transposer-fill.ts';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import teTransposerEmpty, { transposerEmpty } from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
@@ -173,8 +174,8 @@ Augments can be installed in the Augmentation tab in a transposer's GUI.
 
 <AugmentTable
   augments={[
-    'machinePower',
-    'machineSecondary',
+    augments.machinePower,
+    augments.machineSecondary,
   ]}
 />
 

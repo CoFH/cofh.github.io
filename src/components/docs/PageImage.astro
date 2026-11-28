@@ -23,6 +23,15 @@ type PageImageEntry =
     };
 
 const { images, height = 128 } = Astro.props;
+
+// MDX isn't type-checked, so a mistyped key reaches this component as undefined
+const missingIndex = images.findIndex(
+  (entry) => Object.hasOwn(entry, 'item') && entry.item === undefined,
+);
+
+if (missingIndex !== -1) {
+  throw new Error(`PageImage: images[${missingIndex}].item is undefined; check its key.`);
+}
 ---
 
 <div class:list={['page-image', { cycle: images.length > 1 }]}>

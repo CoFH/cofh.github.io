@@ -6,6 +6,7 @@ import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import raSmelter from '@/mods/1.12/redstone-arsenal/recipes/smelter.ts';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import teSmelter, { smelter } from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
@@ -174,11 +175,11 @@ Augments can be installed in the Augmentation tab in a smelter's GUI.
 
 <AugmentTable
   augments={[
-    'machinePower',
-    'machineSecondary',
-    'machineSecondaryNull',
-    'machineSmelterFlux',
-    'machineSmelterPyrotheum',
+    augments.machinePower,
+    augments.machineSecondary,
+    augments.machineSecondaryNull,
+    augments.machineSmelterFlux,
+    augments.machineSmelterPyrotheum,
   ]}
 />
 

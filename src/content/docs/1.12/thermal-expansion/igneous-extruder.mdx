@@ -5,6 +5,7 @@ title: Igneous Extruder
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import teExtruder, { extruder } from '@/mods/1.12/thermal-expansion/recipes/extruder.ts';
@@ -159,9 +160,9 @@ Augments can be installed in the Augmentation tab in an extruder's GUI.
 
 <AugmentTable
   augments={[
-    'machinePower',
-    'machineExtruderNoWater',
-    'machineExtruderSedimentary',
+    augments.machinePower,
+    augments.machineExtruderNoWater,
+    augments.machineExtruderSedimentary,
   ]}
 />
 

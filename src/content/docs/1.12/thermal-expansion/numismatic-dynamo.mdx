@@ -5,6 +5,7 @@ title: Numismatic Dynamo
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 
@@ -124,11 +125,11 @@ Augments can be installed in the Augmentation tab in a numismatic dynamo's GUI.
 
 <AugmentTable
   augments={[
-    'dynamoPower',
-    'dynamoEfficiency',
-    'dynamoCoilDuct',
-    'dynamoThrottle',
-    'dynamoNumismaticGem',
+    augments.dynamoPower,
+    augments.dynamoEfficiency,
+    augments.dynamoCoilDuct,
+    augments.dynamoThrottle,
+    augments.dynamoNumismaticGem,
   ]}
 />
 

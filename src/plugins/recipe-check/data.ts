@@ -93,8 +93,13 @@ for (const entry of await getCollection('docs')) {
   }
 
   for (const [index, item] of subject.entries()) {
+    if (item === undefined) {
+      subjectProblems.push(`subject[${index}] is undefined; check its key`);
+      continue;
+    }
+
     if (typeof item !== 'object' || item === null || !('name' in item) || !('href' in item)) {
-      subjectProblems.push(`subject entry ${index + 1} isn't an item, fluid, group or recipe type`);
+      subjectProblems.push(`subject[${index}] isn't an item, fluid, group or recipe type`);
       continue;
     }
 

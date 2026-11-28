@@ -1,17 +1,22 @@
 ---
-import augments from '../augments.ts';
 import type { Augment } from '../../../types.ts';
 import GameImage from '../../../../components/docs/GameImage.astro';
 
 interface Props {
-  augments: (keyof typeof augments)[];
+  augments: Augment[];
 }
 
-const rows = Astro.props.augments.map((id) => {
-  const augment: Augment = augments[id];
+// MDX isn't type-checked, so a mistyped key reaches this component as undefined
+const missingIndex = Astro.props.augments.findIndex((augment) => augment === undefined);
 
-  return { augment, url: `/docs/1.12/thermal-expansion/${augment.url}` };
-});
+if (missingIndex !== -1) {
+  throw new Error(`AugmentTable: augments[${missingIndex}] is undefined; check its key.`);
+}
+
+const rows = Astro.props.augments.map((augment) => ({
+  augment,
+  url: `/docs/1.12/thermal-expansion/${augment.url}`,
+}));
 
 const showSpecializations = rows.filter(({ augment }) => augment.specialization).length > 1;
 ---

@@ -3,6 +3,7 @@ title: Augments
 ---
 
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 
 **Augments** are items that can be installed in [machines](../machines/) and
 [dynamos](../dynamos/) to improve ('augment') them in certain ways or to
@@ -29,111 +30,111 @@ Machine augments
 ### All [machines](../machines/)
 <AugmentTable
   augments={[
-    'machinePower',
-    'machineSecondary',
-    'machineSecondaryNull',
+    augments.machinePower,
+    augments.machineSecondary,
+    augments.machineSecondaryNull,
   ]}
 />
 
 ### [Redstone Furnace](../redstone-furnace/)
 <AugmentTable
   augments={[
-    'machineFurnaceFood',
-    'machineFurnaceOre',
-    'machineFurnacePyrolysis',
+    augments.machineFurnaceFood,
+    augments.machineFurnaceOre,
+    augments.machineFurnacePyrolysis,
   ]}
 />
 
 ### [Pulverizer](../pulverizer/)
 <AugmentTable
   augments={[
-    'machinePulverizerPetrotheum',
+    augments.machinePulverizerPetrotheum,
   ]}
 />
 
 ### [Sawmill](../sawmill/)
 <AugmentTable
   augments={[
-    'machineSawmillTapper',
+    augments.machineSawmillTapper,
   ]}
 />
 
 ### [Induction Smelter](../induction-smelter/)
 <AugmentTable
   augments={[
-    'machineSmelterFlux',
-    'machineSmelterPyrotheum',
+    augments.machineSmelterFlux,
+    augments.machineSmelterPyrotheum,
   ]}
 />
 
 ### [Phytogenic Insolator](../phytogenic-insolator/)
 <AugmentTable
   augments={[
-    'machineInsolatorFertilizer',
-    'machineInsolatorTree',
-    'machineInsolatorMonoculture',
+    augments.machineInsolatorFertilizer,
+    augments.machineInsolatorTree,
+    augments.machineInsolatorMonoculture,
   ]}
 />
 
 ### [Compactor](../compactor/)
 <AugmentTable
   augments={[
-    'machineCompactorCoin',
-    'machineCompactorGear',
+    augments.machineCompactorCoin,
+    augments.machineCompactorGear,
   ]}
 />
 
 ### [Magma Crucible](../magma-crucible/)
 <AugmentTable
   augments={[
-    'machineCrucibleLava',
+    augments.machineCrucibleLava,
   ]}
 />
 
 ### [Fractionating Still](../fractionating-still/)
 <AugmentTable
   augments={[
-    'machineRefineryFossil',
-    'machineRefineryPotion',
+    augments.machineRefineryFossil,
+    augments.machineRefineryPotion,
   ]}
 />
 
 ### [Energetic Infuser](../energetic-infuser/)
 <AugmentTable
   augments={[
-    'machineChargerThroughput',
-    'machineChargerRepair',
-    'machineChargerWireless',
+    augments.machineChargerThroughput,
+    augments.machineChargerRepair,
+    augments.machineChargerWireless,
   ]}
 />
 
 ### [Centrifugal Separator](../centrifugal-separator/)
 <AugmentTable
   augments={[
-    'machineCentrifugeMobs',
+    augments.machineCentrifugeMobs,
   ]}
 />
 
 ### [Sequential Fabricator](../sequential-fabricator/)
 <AugmentTable
   augments={[
-    'machineCrafterInput',
-    'machineCrafterTank',
+    augments.machineCrafterInput,
+    augments.machineCrafterTank,
   ]}
 />
 
 ### [Alchemical Imbuer](../alchemical-imbuer/)
 <AugmentTable
   augments={[
-    'machineBrewerReagent',
+    augments.machineBrewerReagent,
   ]}
 />
 
 ### [Igneous Extruder](../igneous-extruder/)
 <AugmentTable
   augments={[
-    'machineExtruderNoWater',
-    'machineExtruderSedimentary',
+    augments.machineExtruderNoWater,
+    augments.machineExtruderSedimentary,
   ]}
 />
 
@@ -144,56 +145,56 @@ Dynamo augments
 ### All [dynamos](../dynamos/)
 <AugmentTable
   augments={[
-    'dynamoPower',
-    'dynamoEfficiency',
-    'dynamoCoilDuct',
-    'dynamoThrottle',
+    augments.dynamoPower,
+    augments.dynamoEfficiency,
+    augments.dynamoCoilDuct,
+    augments.dynamoThrottle,
   ]}
 />
 
 ### [Steam Dynamo](../steam-dynamo/)
 <AugmentTable
   augments={[
-    'dynamoBoiler',
-    'dynamoSteamTurbine',
+    augments.dynamoBoiler,
+    augments.dynamoSteamTurbine,
   ]}
 />
 
 ### [Magmatic Dynamo](../magmatic-dynamo/)
 <AugmentTable
   augments={[
-    'dynamoBoiler',
-    'dynamoMagmaticCoolant',
+    augments.dynamoBoiler,
+    augments.dynamoMagmaticCoolant,
   ]}
 />
 
 ### [Compression Dynamo](../compression-dynamo/)
 <AugmentTable
   augments={[
-    'dynamoBoiler',
-    'dynamoCompressionCoolant',
-    'dynamoCompressionFuel',
-    'dynamoCompressionBiofuel',
+    augments.dynamoBoiler,
+    augments.dynamoCompressionCoolant,
+    augments.dynamoCompressionFuel,
+    augments.dynamoCompressionBiofuel,
   ]}
 />
 
 ### [Reactant Dynamo](../reactant-dynamo/)
 <AugmentTable
   augments={[
-    'dynamoReactantElemental',
+    augments.dynamoReactantElemental,
   ]}
 />
 
 ### [Enervation Dynamo](../enervation-dynamo/)
 <AugmentTable
   augments={[
-    'dynamoEnervationEnchant',
+    augments.dynamoEnervationEnchant,
   ]}
 />
 
 ### [Numismatic Dynamo](../numismatic-dynamo/)
 <AugmentTable
   augments={[
-    'dynamoNumismaticGem',
+    augments.dynamoNumismaticGem,
   ]}
 />
