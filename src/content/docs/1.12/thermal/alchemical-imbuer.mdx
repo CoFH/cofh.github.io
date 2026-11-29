@@ -17,25 +17,25 @@ export const subject = [te.alchemicalImbuer];
 
 
 An **alchemical imbuer**, also known as a **brewer**, is a
-[machine](../machines/) that brews [potions](https://minecraft.wiki/w/Potion).
-It works with potions in their [fluid forms](../potion-fluid/).
+[machine](machines.mdx) that brews [potions](https://minecraft.wiki/w/Potion).
+It works with potions in their [fluid forms](potion-fluid.mdx).
 
 
 Obtaining
 ---------
 
 A placed alchemical imbuer can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.alchemicalImbuer]} noResult />
 
 ### Upgrading
 An alchemical imbuer is initially at the lowest [tier](#tiers) (basic). It can
-be upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and
-[conversion kits](../conversion-kits/).
+be upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and
+[conversion kits](conversion-kits.mdx).
 
 
 Usage
@@ -43,15 +43,15 @@ Usage
 
 ### Placement
 When placed, an alchemical imbuer faces the player. It can face any of the four
-cardinal directions, and can be rotated using a [wrench](../../wrenches/).
+cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Processing
 When an alchemical imbuer's input tank is filled with
-[water](https://minecraft.wiki/w/Water) or a [fluid potion](../potion-fluid/)
+[water](https://minecraft.wiki/w/Water) or a [fluid potion](potion-fluid.mdx)
 and a reagent ([brewing](https://minecraft.wiki/w/Brewing) ingredient) is placed
 in its input slot, the machine will start consuming [Redstone
-Flux](/faq/#what-is-redstone-flux-rf) to brew the corresponding potion. Potions
-are brewed in batches of 500 mB (2
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to brew the corresponding
+potion. Potions are brewed in batches of 500 mB (2
 [bottles](https://minecraft.wiki/w/Glass_Bottle) worth), with each batch costing
 4,800 RF. When enough energy has been consumed for a batch, the input is
 consumed and the resulting fluid potion is placed in the output tank.
@@ -91,10 +91,10 @@ Control tab in the machine's GUI.
 
 ### Security
 An alchemical imbuer can have a [signalum security
-lock](../signalum-security-lock/) installed to restrict who can access it.
+lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
-An alchemical imbuer's configuration can be saved on a [redprint](../redprint/)
+An alchemical imbuer's configuration can be saved on a [redprint](redprint.mdx)
 to be copied to other alchemical imbuers.
 
 ### Light source
@@ -104,7 +104,7 @@ When an alchemical imbuer is active, it emits a light level of 12.
 Tiers
 -----
 
-Alchemical imbuers come in five [tiers](../tiers/).
+Alchemical imbuers come in five [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -161,7 +161,7 @@ Alchemical imbuers come in five [tiers](../tiers/).
 Augmentation
 ------------
 
-An alchemical imbuer can have [augments](../augments/) installed to improve
+An alchemical imbuer can have [augments](augments.mdx) installed to improve
 certain properties or to change how it works. The amount of augments that can be
 installed depends on the machine's [tier](#tiers). A basic alchemical imbuer
 cannot be augmented.

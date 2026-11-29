@@ -2,9 +2,9 @@
 title: geode
 ---
 
-**`geode`** is one of the [feature types](../) provided by [CoFH
-World](../../../). It generates structures that are similar to
-[lakes](../lake/), except completely filled with and surrounded by blocks. They
+**`geode`** is one of the [feature types](index.mdx) provided by [CoFH
+World](../../index.mdx). It generates structures that are similar to
+[lakes](lake.mdx), except completely filled with and surrounded by blocks. They
 can also contain a core of different blocks at the center.
 
 
@@ -12,7 +12,7 @@ Options
 -------
 
 When using this feature type, the following values must be added to the [feature
-type configuration](../../feature-format/#feature-type-configuration).
+type configuration](../feature-format.mdx#feature-type-configuration).
 
 <div class="table-scroll">
     <table>
@@ -27,14 +27,14 @@ type configuration](../../feature-format/#feature-type-configuration).
         <tbody>
             <tr>
                 <td>`block`</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>-</td>
                 <td>The block(s) used to generate the content of geodes. When specified as an array,
                   a block type is selected randomly for each generated block.</td>
             </tr>
             <tr>
                 <td>`crust` (optional)</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>Stone</td>
                 <td>The block(s) used to generate the outermost layer of geodes. When specified as
                   an array, a block type is selected randomly for each generated block.</td>
@@ -48,7 +48,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`filler` (optional)</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>(None)</td>
                 <td>The blocks(s) used to generate a core of different blocks at the center of
                   geodes. This only works if `hollow` is set to `true`. When specified as an array,

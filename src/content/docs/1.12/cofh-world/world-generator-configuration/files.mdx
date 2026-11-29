@@ -3,7 +3,7 @@ title: Files
 ---
 
 This page describes the files that are used to [configure the world
-generation](../) of [CoFH World](../../).
+generation](index.mdx) of [CoFH World](../index.mdx).
 
 
 File structure
@@ -15,7 +15,7 @@ directory is read recursively, so the files may be grouped in subfolders.
 
 The `cofh/world` directory contains one or more files by default:
 `00_minecraft.json`, and the default files added by [Thermal
-Foundation](../../../thermal-foundation/) if it is installed. Other mods may
+Foundation](../../thermal-foundation.mdx) if it is installed. Other mods may
 also add files for their default world generation.
 
 The files in the directory are read in alphabetical order. This can be used to
@@ -55,7 +55,7 @@ values.
                 <td>Object</td>
                 <td>-</td>
                 <td>An object whose values each describe a feature to generate in the world (or: to
-                  'populate' the world with). The page [Feature format](../feature-format/)
+                  'populate' the world with). The page [Feature format](feature-format.mdx)
                   describes how to specify a feature.</td>
             </tr>
             <tr>
@@ -141,5 +141,5 @@ Tips
 * If world generation is not working as intended, try checking the log. Any
   errors that are found in the files are logged while the configuration is
   loaded.
-* Using [`/cofhworld reload`](../../commands/#reload) allows for reloading the
+* Using [`/cofhworld reload`](../commands.mdx#reload) allows for reloading the
   configuration without restarting the game.

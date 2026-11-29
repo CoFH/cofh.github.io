@@ -2,4 +2,3 @@ dist
 .astro
 node_modules
 Thumbs.db
-.vscode

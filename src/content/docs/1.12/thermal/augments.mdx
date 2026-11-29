@@ -5,17 +5,17 @@ title: Augments
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 
-**Augments** are items that can be installed in [machines](../machines/) and
-[dynamos](../dynamos/) to improve ('augment') them in certain ways or to
-change how they work.
+**Augments** are items that can be installed in [machines](machines.mdx) and
+[dynamos](dynamos.mdx) to improve ('augment') them in certain ways or to change
+how they work.
 
 
 Usage
 -----
 
 Augments can be installed in the Augmentation tab in the GUI of a
-[machine](../machines/) or [dynamo](../dynamos/). The amount of augments that
-can be installed depends on the block's [tier](../tiers/). A basic machine or
+[machine](machines.mdx) or [dynamo](dynamos.mdx). The amount of augments that
+can be installed depends on the block's [tier](tiers.mdx). A basic machine or
 dynamo cannot be augmented.
 
 Some augments can be installed multiple times, stacking their effects.
@@ -27,7 +27,7 @@ augment can be installed at a time.
 Machine augments
 ----------------
 
-### All [machines](../machines/)
+### All [machines](machines.mdx)
 <AugmentTable
   augments={[
     augments.machinePower,
@@ -36,7 +36,7 @@ Machine augments
   ]}
 />
 
-### [Redstone Furnace](../redstone-furnace/)
+### [Redstone Furnace](redstone-furnace.mdx)
 <AugmentTable
   augments={[
     augments.machineFurnaceFood,
@@ -45,21 +45,21 @@ Machine augments
   ]}
 />
 
-### [Pulverizer](../pulverizer/)
+### [Pulverizer](pulverizer.mdx)
 <AugmentTable
   augments={[
     augments.machinePulverizerPetrotheum,
   ]}
 />
 
-### [Sawmill](../sawmill/)
+### [Sawmill](sawmill.mdx)
 <AugmentTable
   augments={[
     augments.machineSawmillTapper,
   ]}
 />
 
-### [Induction Smelter](../induction-smelter/)
+### [Induction Smelter](induction-smelter.mdx)
 <AugmentTable
   augments={[
     augments.machineSmelterFlux,
@@ -67,7 +67,7 @@ Machine augments
   ]}
 />
 
-### [Phytogenic Insolator](../phytogenic-insolator/)
+### [Phytogenic Insolator](phytogenic-insolator.mdx)
 <AugmentTable
   augments={[
     augments.machineInsolatorFertilizer,
@@ -76,7 +76,7 @@ Machine augments
   ]}
 />
 
-### [Compactor](../compactor/)
+### [Compactor](compactor.mdx)
 <AugmentTable
   augments={[
     augments.machineCompactorCoin,
@@ -84,14 +84,14 @@ Machine augments
   ]}
 />
 
-### [Magma Crucible](../magma-crucible/)
+### [Magma Crucible](magma-crucible.mdx)
 <AugmentTable
   augments={[
     augments.machineCrucibleLava,
   ]}
 />
 
-### [Fractionating Still](../fractionating-still/)
+### [Fractionating Still](fractionating-still.mdx)
 <AugmentTable
   augments={[
     augments.machineRefineryFossil,
@@ -99,7 +99,7 @@ Machine augments
   ]}
 />
 
-### [Energetic Infuser](../energetic-infuser/)
+### [Energetic Infuser](energetic-infuser.mdx)
 <AugmentTable
   augments={[
     augments.machineChargerThroughput,
@@ -108,14 +108,14 @@ Machine augments
   ]}
 />
 
-### [Centrifugal Separator](../centrifugal-separator/)
+### [Centrifugal Separator](centrifugal-separator.mdx)
 <AugmentTable
   augments={[
     augments.machineCentrifugeMobs,
   ]}
 />
 
-### [Sequential Fabricator](../sequential-fabricator/)
+### [Sequential Fabricator](sequential-fabricator.mdx)
 <AugmentTable
   augments={[
     augments.machineCrafterInput,
@@ -123,14 +123,14 @@ Machine augments
   ]}
 />
 
-### [Alchemical Imbuer](../alchemical-imbuer/)
+### [Alchemical Imbuer](alchemical-imbuer.mdx)
 <AugmentTable
   augments={[
     augments.machineBrewerReagent,
   ]}
 />
 
-### [Igneous Extruder](../igneous-extruder/)
+### [Igneous Extruder](igneous-extruder.mdx)
 <AugmentTable
   augments={[
     augments.machineExtruderNoWater,
@@ -142,7 +142,7 @@ Machine augments
 Dynamo augments
 ---------------
 
-### All [dynamos](../dynamos/)
+### All [dynamos](dynamos.mdx)
 <AugmentTable
   augments={[
     augments.dynamoPower,
@@ -152,7 +152,7 @@ Dynamo augments
   ]}
 />
 
-### [Steam Dynamo](../steam-dynamo/)
+### [Steam Dynamo](steam-dynamo.mdx)
 <AugmentTable
   augments={[
     augments.dynamoBoiler,
@@ -160,7 +160,7 @@ Dynamo augments
   ]}
 />
 
-### [Magmatic Dynamo](../magmatic-dynamo/)
+### [Magmatic Dynamo](magmatic-dynamo.mdx)
 <AugmentTable
   augments={[
     augments.dynamoBoiler,
@@ -168,7 +168,7 @@ Dynamo augments
   ]}
 />
 
-### [Compression Dynamo](../compression-dynamo/)
+### [Compression Dynamo](compression-dynamo.mdx)
 <AugmentTable
   augments={[
     augments.dynamoBoiler,
@@ -178,21 +178,21 @@ Dynamo augments
   ]}
 />
 
-### [Reactant Dynamo](../reactant-dynamo/)
+### [Reactant Dynamo](reactant-dynamo.mdx)
 <AugmentTable
   augments={[
     augments.dynamoReactantElemental,
   ]}
 />
 
-### [Enervation Dynamo](../enervation-dynamo/)
+### [Enervation Dynamo](enervation-dynamo.mdx)
 <AugmentTable
   augments={[
     augments.dynamoEnervationEnchant,
   ]}
 />
 
-### [Numismatic Dynamo](../numismatic-dynamo/)
+### [Numismatic Dynamo](numismatic-dynamo.mdx)
 <AugmentTable
   augments={[
     augments.dynamoNumismaticGem,

@@ -2,16 +2,16 @@
 title: decoration
 ---
 
-**`decoration`** is one of the [feature types](../) provided by [CoFH
-World](../../../). It generates groups of individual blocks scattered around on
-a surface, like small plants and flowers.
+**`decoration`** is one of the [feature types](index.mdx) provided by [CoFH
+World](../../index.mdx). It generates groups of individual blocks scattered
+around on a surface, like small plants and flowers.
 
 
 Options
 -------
 
 When using this feature type, the following values must be added to the [feature
-type configuration](../../feature-format/#feature-type-configuration).
+type configuration](../feature-format.mdx#feature-type-configuration).
 
 <div class="table-scroll">
     <table>
@@ -26,7 +26,7 @@ type configuration](../../feature-format/#feature-type-configuration).
         <tbody>
             <tr>
                 <td>`block`</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>-</td>
                 <td>The type(s) of block to generate in groups. When specified as an array, a block
                   type is selected randomly for each generated block.</td>
@@ -39,7 +39,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`surface` (optional)</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>Grass block</td>
                 <td>The type(s) of block that blocks in a group may generate on top of.</td>
             </tr>
@@ -60,14 +60,14 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`stack-height` (optional)</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>`1`</td>
                 <td>How many times to vertically stack each block in a group, like cacti and sugar
                   cane. Evaluated once per bottom block.</td>
             </tr>
             <tr>
                 <td>`x-variance` (optional)</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>`8`</td>
                 <td>The maximum amount of blocks that may be randomly added to the X coordinate of
                   the position of a group to place the blocks in the group. Evaluated once per
@@ -75,7 +75,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`y-variance` (optional)</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>`4`</td>
                 <td>The maximum amount of blocks that may be randomly added to the Y coordinate of
                   the position of a group to place the blocks in the group. Note that non-zero
@@ -84,7 +84,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`z-variance` (optional)</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>`8`</td>
                 <td>The maximum amount of blocks that may be randomly added to the Z coordinate of
                   the position of a group to place the blocks in the group. Evaluated once per

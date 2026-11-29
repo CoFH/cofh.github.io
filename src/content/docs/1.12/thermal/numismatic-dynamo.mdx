@@ -17,7 +17,7 @@ export const subject = [te.numismaticDynamo];
 > it, just insert coins.
 
 
-A **numismatic dynamo** is a [dynamo](../dynamos/) fueled by currency, like
+A **numismatic dynamo** is a [dynamo](dynamos.mdx) fueled by currency, like
 [emeralds](https://minecraft.wiki/w/Emerald) and coins.
 
 
@@ -25,17 +25,17 @@ Obtaining
 ---------
 
 A placed numismatic dynamo can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.numismaticDynamo]} noResult />
 
 ### Upgrading
 A numismatic dynamo is initially at the lowest [tier](#tiers) (basic). It can be
-upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
-kits](../conversion-kits/).
+upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and [conversion
+kits](conversion-kits.mdx).
 
 
 Usage
@@ -44,12 +44,13 @@ Usage
 ### Placement
 When placed, a numismatic dynamo faces up. When placed while sneaking, it faces
 away from the player. A numismatic dynamo can face any direction, and can be
-rotated using a [wrench](../../wrenches/).
+rotated using a [wrench](../wrenches.mdx).
 
 ### Energy generation
 When [fuel](#fuels) is placed in a numismatic dynamo's fuel slot, it will start
-consuming it to generate [Redstone Flux](/faq/#what-is-redstone-flux-rf). Every unit of
-fuel yields a certain amount of energy when consumed.
+consuming it to generate [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). Every unit of fuel yields
+a certain amount of energy when consumed.
 
 The speed at which energy is generated and fuel is consumed depends on how much
 power can be emitted, and on the dynamo's maximum power output. A basic
@@ -60,15 +61,15 @@ by upgrading the dynamo to a higher [tier](#tiers), and by installing certain
 When an active numismatic dynamo cannot emit the energy it generates, it will
 keep working at its minimum power output (a tenth of its maximum power output).
 Any more energy that is generated in this case is lost. This can be resolved by
-installing an [excitation field
-limiter](../augment-excitation-field-limiter/).
+installing an [excitation field limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
-A numismatic dynamo emits [Redstone Flux](/faq/#what-is-redstone-flux-rf) from its coil,
-which points in the direction the dynamo is facing. It only emits energy when it
-is active. Items can enter a numismatic dynamo through its sides. They cannot
-enter it through the coil, unless [transmission coil
-ducting](../augment-transmission-coil-ducting/) is installed.
+A numismatic dynamo emits [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) from its coil, which points
+in the direction the dynamo is facing. It only emits energy when it is active.
+Items can enter a numismatic dynamo through its sides. They cannot enter it
+through the coil, unless [transmission coil
+ducting](augment-transmission-coil-ducting.mdx) is installed.
 
 ### Redstone control
 A numismatic dynamo ignores
@@ -82,10 +83,10 @@ from that unit of fuel first.
 
 ### Security
 A numismatic dynamo can have a [signalum security
-lock](../signalum-security-lock/) installed to restrict who can access it.
+lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
-A numismatic dynamo's configuration can be saved on a [redprint](../redprint/)
+A numismatic dynamo's configuration can be saved on a [redprint](redprint.mdx)
 to be copied to other dynamos.
 
 ### Light source
@@ -95,7 +96,7 @@ When a numismatic dynamo is active, it emits a light level of 7.
 Tiers
 -----
 
-Numismatic dynamos come in six [tiers](../tiers/).
+Numismatic dynamos come in six [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -116,7 +117,7 @@ Numismatic dynamos come in six [tiers](../tiers/).
 Augmentation
 ------------
 
-A numismatic dynamo can have [augments](../augments/) installed to improve
+A numismatic dynamo can have [augments](augments.mdx) installed to improve
 certain properties or to change how it works. The amount of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic numismatic dynamo
 cannot be augmented.
@@ -154,79 +155,79 @@ amounts of energy.
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>[Iron Coin](../iron-coin/)</td>
+        <td>[Iron Coin](iron-coin.mdx)</td>
         <td>30,000 RF</td>
       </tr>
       <tr>
-        <td>[Gold Coin](../gold-coin/)</td>
+        <td>[Gold Coin](gold-coin.mdx)</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Copper Coin](../copper-coin/)</td>
+        <td>[Copper Coin](copper-coin.mdx)</td>
         <td>30,000 RF</td>
       </tr>
       <tr>
-        <td>[Tin Coin](../tin-coin/)</td>
+        <td>[Tin Coin](tin-coin.mdx)</td>
         <td>30,000 RF</td>
       </tr>
       <tr>
-        <td>[Silver Coin](../silver-coin/)</td>
+        <td>[Silver Coin](silver-coin.mdx)</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Lead Coin](../lead-coin/)</td>
+        <td>[Lead Coin](lead-coin.mdx)</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Aluminum Coin](../aluminum-coin/)</td>
+        <td>[Aluminum Coin](aluminum-coin.mdx)</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Nickel Coin](../nickel-coin/)</td>
+        <td>[Nickel Coin](nickel-coin.mdx)</td>
         <td>60,000 RF</td>
       </tr>
       <tr>
-        <td>[Platinum Coin](../platinum-coin/)</td>
+        <td>[Platinum Coin](platinum-coin.mdx)</td>
         <td>80,000 RF</td>
       </tr>
       <tr>
-        <td>[Iridium Coin](../iridium-coin/)</td>
+        <td>[Iridium Coin](iridium-coin.mdx)</td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Mana Infused Coin](../mana-infused-coin/)</td>
+        <td>[Mana Infused Coin](mana-infused-coin.mdx)</td>
         <td>150,000 RF</td>
       </tr>
       <tr>
-        <td>[Steel Coin](../steel-coin/)</td>
+        <td>[Steel Coin](steel-coin.mdx)</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Electrum Coin](../electrum-coin/)</td>
+        <td>[Electrum Coin](electrum-coin.mdx)</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Invar Coin](../invar-coin/)</td>
+        <td>[Invar Coin](invar-coin.mdx)</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Bronze Coin](../bronze-coin/)</td>
+        <td>[Bronze Coin](bronze-coin.mdx)</td>
         <td>30,000 RF</td>
       </tr>
       <tr>
-        <td>[Constantan Coin](../constantan-coin/)</td>
+        <td>[Constantan Coin](constantan-coin.mdx)</td>
         <td>45,000 RF</td>
       </tr>
       <tr>
-        <td>[Signalum Coin](../signalum-coin/)</td>
+        <td>[Signalum Coin](signalum-coin.mdx)</td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Lumium Coin](../lumium-coin/)</td>
+        <td>[Lumium Coin](lumium-coin.mdx)</td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Enderium Coin](../enderium-coin/)</td>
+        <td>[Enderium Coin](enderium-coin.mdx)</td>
         <td>150,000 RF</td>
       </tr>
     </tbody>

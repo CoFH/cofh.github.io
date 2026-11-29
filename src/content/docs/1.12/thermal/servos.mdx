@@ -19,9 +19,9 @@ export const subject = [td.servo0, td.servo1, td.servo2, td.servo3, td.servo4];
   ]}
 />
 
-**Servos** are items that can be installed on [itemduct](../itemduct/) and
-[fluiduct](../fluiduct/) connections. They extract items or fluids from
-adjacent blocks and insert them into the ducts.
+**Servos** are items that can be installed on [itemduct](itemduct.mdx) and
+[fluiduct](fluiduct.mdx) connections. They extract items or fluids from adjacent
+blocks and insert them into the ducts.
 
 
 Obtaining
@@ -47,20 +47,20 @@ Usage
 -----
 
 ### Installation
-A servo can be installed on an [itemduct](../itemduct/) or
-[fluiduct](../fluiduct/) connection by using it on the connection. It can be
-removed by using a [wrench](../../wrenches/) on it.
+A servo can be installed on an [itemduct](itemduct.mdx) or
+[fluiduct](fluiduct.mdx) connection by using it on the connection. It can be
+removed by using a [wrench](../wrenches.mdx) on it.
 
 ### Configuration
 An installed servo can be configured by using it. The available options depend
-on whether the servo is installed on an [itemduct](../itemduct/) or on a
-[fluiduct](../fluiduct/).
+on whether the servo is installed on an [itemduct](itemduct.mdx) or on a
+[fluiduct](fluiduct.mdx).
 
 A servo's configuration also affects items or fluids that are inserted into the
 duct by the connected block.
 
-A servo's configuration can be saved on a [redprint](../redprint/) to be copied
-to other servos, [filters](../filters/) or [retrievers](../retrievers/).
+A servo's configuration can be saved on a [redprint](redprint.mdx) to be copied
+to other servos, [filters](filters.mdx) or [retrievers](retrievers.mdx).
 
 ### Redstone control
 A servo is only active when powered with
@@ -69,7 +69,7 @@ configured to ignore redstone signals or to be active only when unpowered using
 the Redstone Control tab in the servo's GUI.
 
 ### Item transfer
-When installed on an [itemduct](../itemduct/) connection, an active servo
+When installed on an [itemduct](itemduct.mdx) connection, an active servo
 extracts items from the block it is connected to.
 
 Items are extracted from a block in stacks. The maximum size of each stack and
@@ -108,12 +108,12 @@ certain blocks in the network.
 
 Nearest-First
 : Items are sent to the connected block that has the shortest path to it first,
-taking into account [dense and vacuum itemducts](../itemduct/#item-transfer).
+taking into account [dense and vacuum itemducts](itemduct.mdx#item-transfer).
 This is the default mode.
 
 Furthest-First
 : Items are sent to the connected block that has the longest path to it first,
-taking into account [dense and vacuum itemducts](../itemduct/#item-transfer).
+taking into account [dense and vacuum itemducts](itemduct.mdx#item-transfer).
 
 Random
 : Each item is sent to a random connected block.
@@ -122,7 +122,7 @@ Round Robin
 : Items are sent to each connected block in a repeating order.
 
 ### Fluid transfer
-When installed on a [fluiduct](../fluiduct/) connection, an active servo
+When installed on a [fluiduct](fluiduct.mdx) connection, an active servo
 extracts fluids from the block it is connected to. The rate at which fluids are
 extracted depends on the servo's [tier](#tiers).
 
@@ -143,7 +143,7 @@ NBT
 Tiers
 -----
 
-Servos come in five [tiers](../tiers/).
+Servos come in five [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>

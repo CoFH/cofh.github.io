@@ -17,7 +17,7 @@ export const subject = [te.igneousExtruder, extruder];
 > Minecraft physics are fun!
 
 
-An **igneous extruder**, or **extruder** for short, is a [machine](../machines/)
+An **igneous extruder**, or **extruder** for short, is a [machine](machines.mdx)
 that mixes [lava](https://minecraft.wiki/w/Lava) and
 [water](https://minecraft.wiki/w/Water) to create items.
 
@@ -26,17 +26,17 @@ Obtaining
 ---------
 
 A placed igneous extruder can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.igneousExtruder]} noResult />
 
 ### Upgrading
 An igneous extruder is initially at the lowest [tier](#tiers) (basic). It can be
-upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
-kits](../conversion-kits/).
+upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and [conversion
+kits](conversion-kits.mdx).
 
 
 Usage
@@ -44,7 +44,7 @@ Usage
 
 ### Placement
 When placed, an igneous extruder faces the player. It can face any of the four
-cardinal directions, and can be rotated using a [wrench](../../wrenches/).
+cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Processing
 An igneous extruder can be configured to mix a certain pair of fluids into a
@@ -52,10 +52,10 @@ certain item following one of its available [recipes](#recipes).
 
 When an igneous extruder's input tanks are filled with at least 1,000 mB of the
 fluids corresponding to the configured recipe, the machine will start consuming
-[Redstone Flux](/faq/#what-is-redstone-flux-rf) to produce the recipe's output item. Every
-produced item requires certain amounts of energy and the two fluids. When enough
-energy has been consumed for an item, the input is consumed and the output is
-placed in the output slot.
+[Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to produce the
+recipe's output item. Every produced item requires certain amounts of energy and
+the two fluids. When enough energy has been consumed for an item, the input is
+consumed and the output is placed in the output slot.
 
 The speed at which an igneous extruder produces items depends on how much energy
 it can use per tick. This in turn depends on how much power is being supplied,
@@ -87,10 +87,10 @@ Control tab in the machine's GUI.
 
 ### Security
 An igneous extruder can have a [signalum security
-lock](../signalum-security-lock/) installed to restrict who can access it.
+lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
-An igneous extruder's configuration can be saved on a [redprint](../redprint/)
+An igneous extruder's configuration can be saved on a [redprint](redprint.mdx)
 to be copied to other extruders.
 
 ### Light source
@@ -100,7 +100,7 @@ When an igneous extruder is active, it emits a light level of 14.
 Tiers
 -----
 
-Igneous extruders come in five [tiers](../tiers/).
+Igneous extruders come in five [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -151,7 +151,7 @@ Igneous extruders come in five [tiers](../tiers/).
 Augmentation
 ------------
 
-An igneous extruder can have [augments](../augments/) installed to improve
+An igneous extruder can have [augments](augments.mdx) installed to improve
 certain properties or to change how it works. The amount of augments that can be
 installed depends on the machine's [tier](#tiers). A basic extruder cannot be
 augmented.

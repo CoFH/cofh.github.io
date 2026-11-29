@@ -13,7 +13,7 @@ export const subject = [te.steamDynamo, te.steamDynamoBoilerConversion];
 
 <PageImage images={[{ item: te.steamDynamo }, { item: te.steamDynamoBoilerConversion }]} />
 
-A **steam dynamo** is a [dynamo](../dynamos/) fueled by
+A **steam dynamo** is a [dynamo](dynamos.mdx) fueled by
 [water](https://minecraft.wiki/w/Water) and solid fuel.
 
 
@@ -21,17 +21,17 @@ Obtaining
 ---------
 
 A placed steam dynamo can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.steamDynamo]} noResult />
 
 ### Upgrading
 A steam dynamo is initially at the lowest [tier](#tiers) (basic). It can be
-upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
-kits](../conversion-kits/).
+upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and [conversion
+kits](conversion-kits.mdx).
 
 
 Usage
@@ -40,15 +40,15 @@ Usage
 ### Placement
 When placed, a steam dynamo faces up. When placed while sneaking, it faces away
 from the player. A steam dynamo can face any direction, and can be rotated using
-a [wrench](../../wrenches/).
+a [wrench](../wrenches.mdx).
 
 ### Energy generation
-A steam dynamo has a fuel slot and a
-[water](https://minecraft.wiki/w/Water) tank. When [fuel](#fuels) is
-placed in its fuel slot and the tank is filled with water, the dynamo will start
-consuming both to generate [Redstone Flux](/faq/#what-is-redstone-flux-rf). Every unit of
-fuel yields a certain amount of energy when consumed. Water is consumed in
-batches of 100 mB to generate 25,000 RF at a time.
+A steam dynamo has a fuel slot and a [water](https://minecraft.wiki/w/Water)
+tank. When [fuel](#fuels) is placed in its fuel slot and the tank is filled with
+water, the dynamo will start consuming both to generate [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). Every unit of fuel yields
+a certain amount of energy when consumed. Water is consumed in batches of 100 mB
+to generate 25,000 RF at a time.
 
 The speed at which energy is generated and fuel is consumed depends on how much
 power can be emitted, and on the dynamo's maximum power output. A basic steam
@@ -59,15 +59,15 @@ the dynamo to a higher [tier](#tiers), and by installing certain
 When an active steam dynamo cannot emit the energy it generates, it will keep
 working at its minimum power output (a tenth of its maximum power output). Any
 more energy that is generated in this case is lost. This can be resolved by
-installing an [excitation field
-limiter](../augment-excitation-field-limiter/).
+installing an [excitation field limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
-A steam dynamo emits [Redstone Flux](/faq/#what-is-redstone-flux-rf) from its coil, which
-points in the direction the dynamo is facing. It only emits energy when it is
-active. Fuel and water can enter a steam dynamo through its sides. They cannot
-enter it through the coil, unless [transmission coil
-ducting](../augment-transmission-coil-ducting/) is installed.
+A steam dynamo emits [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) from its coil, which points
+in the direction the dynamo is facing. It only emits energy when it is active.
+Fuel and water can enter a steam dynamo through its sides. They cannot enter it
+through the coil, unless [transmission coil
+ducting](augment-transmission-coil-ducting.mdx) is installed.
 
 ### Redstone control
 A steam dynamo ignores [redstone](https://minecraft.wiki/w/Redstone_mechanics)
@@ -79,22 +79,23 @@ energy from a consumed unit of fuel and batch of water, it will keep generating
 energy until either of them runs out.
 
 ### Security
-A steam dynamo can have a [signalum security lock](../signalum-security-lock/)
+A steam dynamo can have a [signalum security lock](signalum-security-lock.mdx)
 installed to restrict who can access it.
 
 ### Redprints
-A steam dynamo's configuration can be saved on a [redprint](../redprint/) to be
+A steam dynamo's configuration can be saved on a [redprint](redprint.mdx) to be
 copied to other dynamos.
 
 ### Light source
-When a steam dynamo that produces [Redstone Flux](/faq/#what-is-redstone-flux-rf) is
-active, it emits a light level of 7.
+When a steam dynamo that produces [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) is active, it emits a light
+level of 7.
 
 
 Tiers
 -----
 
-Steam dynamos come in six [tiers](../tiers/).
+Steam dynamos come in six [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -115,7 +116,7 @@ Steam dynamos come in six [tiers](../tiers/).
 Augmentation
 ------------
 
-A steam dynamo can have [augments](../augments/) installed to improve certain
+A steam dynamo can have [augments](augments.mdx) installed to improve certain
 properties or to change how it works. The amount of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic steam dynamo cannot be
 augmented.
@@ -160,7 +161,7 @@ buckets](https://minecraft.wiki/w/Lava_Bucket).
         <td>240,000 RF</td>
       </tr>
       <tr>
-        <td>[Pulverized Coal](../pulverized-coal/)</td>
+        <td>[Pulverized Coal](pulverized-coal.mdx)</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
@@ -168,19 +169,19 @@ buckets](https://minecraft.wiki/w/Lava_Bucket).
         <td>16,000 RF</td>
       </tr>
       <tr>
-        <td>[Block of Charcoal](../block-of-charcoal/)</td>
+        <td>[Block of Charcoal](block-of-charcoal.mdx)</td>
         <td>160,000 RF</td>
       </tr>
       <tr>
-        <td>[Pulverized Charcoal](../pulverized-charcoal/)</td>
+        <td>[Pulverized Charcoal](pulverized-charcoal.mdx)</td>
         <td>16,000 RF</td>
       </tr>
       <tr>
-        <td>[Coal Coke](../coal-coke/)</td>
+        <td>[Coal Coke](coal-coke.mdx)</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Block of Coal Coke](../block-of-coal-coke/)</td>
+        <td>[Block of Coal Coke](block-of-coal-coke.mdx)</td>
         <td>400,000 RF</td>
       </tr>
       <tr>

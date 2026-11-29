@@ -17,25 +17,25 @@ export const subject = [te.compactor, compactor];
 > More gentle than a pulverizer.
 
 
-A **compactor** is a [machine](../machines/) that applies pressure to items
-to change their form.
+A **compactor** is a [machine](machines.mdx) that applies pressure to items to
+change their form.
 
 
 Obtaining
 ---------
 
 A placed compactor can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.compactor]} noResult />
 
 ### Upgrading
 A compactor is initially at the lowest [tier](#tiers) (basic). It can be
-upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
-kits](../conversion-kits/).
+upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and [conversion
+kits](conversion-kits.mdx).
 
 
 Usage
@@ -43,14 +43,14 @@ Usage
 
 ### Placement
 When placed, a compactor faces the player. It can face any of the four cardinal
-directions, and can be rotated using a [wrench](../../wrenches/).
+directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Processing
 When items are placed in a compactor's input slot, the machine will start
-consuming [Redstone Flux](/faq/#what-is-redstone-flux-rf) to process them. Every item
-requires a certain amount of energy to process. When enough energy has been
-consumed for an item, the input is consumed and the output is placed in the
-output slot.
+consuming [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to
+process them. Every item requires a certain amount of energy to process. When
+enough energy has been consumed for an item, the input is consumed and the
+output is placed in the output slot.
 
 The speed at which a compactor processes items depends on how much energy it can
 use per tick. This in turn depends on how much power is being supplied, and on
@@ -82,18 +82,18 @@ signals by default. It can be configured to work only when powered or unpowered
 using the Redstone Control tab in the machine's GUI.
 
 ### Security
-A compactor can have a [signalum security lock](../signalum-security-lock/)
+A compactor can have a [signalum security lock](signalum-security-lock.mdx)
 installed to restrict who can access it.
 
 ### Redprints
-A compactor's configuration can be saved on a [redprint](../redprint/) to be
+A compactor's configuration can be saved on a [redprint](redprint.mdx) to be
 copied to other compactors.
 
 
 Tiers
 -----
 
-Compactors come in five [tiers](../tiers/).
+Compactors come in five [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -144,7 +144,7 @@ Compactors come in five [tiers](../tiers/).
 Augmentation
 ------------
 
-A compactor can have [augments](../augments/) installed to improve certain
+A compactor can have [augments](augments.mdx) installed to improve certain
 properties or to change how it works. The amount of augments that can be
 installed depends on the machine's [tier](#tiers). A basic compactor cannot be
 augmented.

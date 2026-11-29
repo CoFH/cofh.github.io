@@ -18,25 +18,25 @@ export const subject = [te.energeticInfuser, charger];
 
 
 An **energetic infuser** (also known as a **charger**) is a
-[machine](../machines/) that charges items with [Redstone
-Flux](/faq/#what-is-redstone-flux-rf).
+[machine](machines.mdx) that charges items with [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf).
 
 
 Obtaining
 ---------
 
 A placed energetic infuser can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.energeticInfuser]} noResult />
 
 ### Upgrading
 An energetic infuser is initially at the lowest [tier](#tiers) (basic). It can
-be upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and
-[conversion kits](../conversion-kits/).
+be upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and
+[conversion kits](conversion-kits.mdx).
 
 
 Usage
@@ -44,22 +44,23 @@ Usage
 
 ### Placement
 When placed, an energetic infuser faces the player. It can face any of the four
-cardinal directions, and can be rotated using a [wrench](../../wrenches/).
+cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Processing
 When items that hold energy are placed in an energetic infuser's input slot, the
-machine will start consuming [Redstone Flux](/faq/#what-is-redstone-flux-rf) to charge
-them. The machine will keep charging an item until it is fully charged. Once an
-item is fully charged, it is moved to the output slot.
+machine will start consuming [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to charge them. The machine
+will keep charging an item until it is fully charged. Once an item is fully
+charged, it is moved to the output slot.
 
 Some items that do not hold energy can be processed into different items by an
 energetic infuser. In this case, every item requires a certain amount of energy
 to process. When enough energy has been consumed for an item, the input is
 consumed and the output is placed in the output slot.
 
-When installed, a [flux reconstruction augment](../augment-flux-reconstruction/)
+When installed, a [flux reconstruction augment](augment-flux-reconstruction.mdx)
 allows an energetic infuser to consume [essence of
-knowledge](../essence-of-knowledge/), which is stored in an added input tank.
+knowledge](essence-of-knowledge.mdx), which is stored in an added input tank.
 
 The speed at which an energetic infuser charges items depends on how much energy
 it can use per tick. This in turn depends on how much power is being supplied,
@@ -99,10 +100,10 @@ Control tab in the machine's GUI.
 
 ### Security
 An energetic infuser can have a [signalum security
-lock](../signalum-security-lock/) installed to restrict who can access it.
+lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
-An energetic infuser's configuration can be saved on a [redprint](../redprint/)
+An energetic infuser's configuration can be saved on a [redprint](redprint.mdx)
 to be copied to other energetic infusers.
 
 ### Light source
@@ -112,7 +113,7 @@ When an energetic infuser is active, it emits a light level of 7.
 Tiers
 -----
 
-Energetic infusers come in five [tiers](../tiers/).
+Energetic infusers come in five [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -163,7 +164,7 @@ Energetic infusers come in five [tiers](../tiers/).
 Augmentation
 ------------
 
-An energetic infuser can have [augments](../augments/) installed to improve
+An energetic infuser can have [augments](augments.mdx) installed to improve
 certain properties or to change how it works. The amount of augments that can be
 installed depends on the machine's [tier](#tiers). A basic energetic infuser
 cannot be augmented.
@@ -184,6 +185,6 @@ Recipes
 -------
 
 An energetic infuser can process the following items that do not hold [Redstone
-Flux](/faq/#what-is-redstone-flux-rf) into different items.
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) into different items.
 
 <RecipeTable recipes={[teCharger.fluxedPhytoGro, teCharger.fluxedAquaChow]} />

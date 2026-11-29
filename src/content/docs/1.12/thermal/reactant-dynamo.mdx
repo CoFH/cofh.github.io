@@ -13,25 +13,25 @@ export const subject = [te.reactantDynamo];
 
 <PageImage images={[{ item: te.reactantDynamo }]} />
 
-A **reactant dynamo** is a [dynamo](../dynamos/) fueled by fluid fuel and
-solid reactant.
+A **reactant dynamo** is a [dynamo](dynamos.mdx) fueled by fluid fuel and solid
+reactant.
 
 
 Obtaining
 ---------
 
 A placed reactant dynamo can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.reactantDynamo]} noResult />
 
 ### Upgrading
 A reactant dynamo is initially at the lowest [tier](#tiers) (basic). It can be
-upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
-kits](../conversion-kits/).
+upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and [conversion
+kits](conversion-kits.mdx).
 
 
 Usage
@@ -40,14 +40,14 @@ Usage
 ### Placement
 When placed, a reactant dynamo faces up. When placed while sneaking, it faces
 away from the player. A reactant dynamo can face any direction, and can be
-rotated using a [wrench](../../wrenches/).
+rotated using a [wrench](../wrenches.mdx).
 
 ### Energy generation
 When a reactant dynamo is supplied a fluid fuel and a reactant item that can
 [react](#reactions) with one another, the dynamo will start consuming both to
-generate [Redstone Flux](/faq/#what-is-redstone-flux-rf). 100 mB of fluid fuel and one
-unit of reactant are consumed together at a time. Every reaction yields a
-certain amount of energy.
+generate [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). 100 mB
+of fluid fuel and one unit of reactant are consumed together at a time. Every
+reaction yields a certain amount of energy.
 
 The speed at which energy is generated and fuel and reactants are consumed
 depends on how much power can be emitted, and on the dynamo's maximum power
@@ -58,15 +58,15 @@ installing certain [augments](#augmentation).
 When an active reactant dynamo cannot emit the energy it generates, it will keep
 working at its minimum power output (a tenth of its maximum power output). Any
 more energy that is generated in this case is lost. This can be resolved by
-installing an [excitation field
-limiter](../augment-excitation-field-limiter/).
+installing an [excitation field limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
-A reactant dynamo emits [Redstone Flux](/faq/#what-is-redstone-flux-rf) from its coil,
-which points in the direction the dynamo is facing. It only emits energy when it
-is active. Fluids and items can enter a reactant dynamo through its sides. They
-cannot enter it through the coil, unless [transmission coil
-ducting](../augment-transmission-coil-ducting/) is installed.
+A reactant dynamo emits [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) from its coil, which points
+in the direction the dynamo is facing. It only emits energy when it is active.
+Fluids and items can enter a reactant dynamo through its sides. They cannot
+enter it through the coil, unless [transmission coil
+ducting](augment-transmission-coil-ducting.mdx) is installed.
 
 ### Redstone control
 A reactant dynamo ignores
@@ -80,10 +80,10 @@ reaction first.
 
 ### Security
 A reactant dynamo can have a [signalum security
-lock](../signalum-security-lock/) installed to restrict who can access it.
+lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
-A reactant dynamo's configuration can be saved on a [redprint](../redprint/) to
+A reactant dynamo's configuration can be saved on a [redprint](redprint.mdx) to
 be copied to other dynamos.
 
 ### Light source
@@ -93,7 +93,7 @@ When a reactant dynamo is active, it emits a light level of 7.
 Tiers
 -----
 
-Reactant dynamos come in six [tiers](../tiers/).
+Reactant dynamos come in six [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -114,8 +114,8 @@ Reactant dynamos come in six [tiers](../tiers/).
 Augmentation
 ------------
 
-A reactant dynamo can have [augments](../augments/) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+A reactant dynamo can have [augments](augments.mdx) installed to improve certain
+properties or to change how it works. The amount of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic reactant dynamo cannot
 be augmented.
 
@@ -149,73 +149,73 @@ to generate varying amounts of energy.
     </thead>
     <tbody>
       <tr>
-        <td>[Destabilized Redstone](../destabilized-redstone/)</td>
+        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
         <td>[Sugar](https://minecraft.wiki/w/Sugar)</td>
         <td>80,000 RF</td>
       </tr>
       <tr>
-        <td>[Destabilized Redstone](../destabilized-redstone/)</td>
+        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
         <td>[Nether Wart](https://minecraft.wiki/w/Nether_Wart)</td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Destabilized Redstone](../destabilized-redstone/)</td>
+        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
         <td>[Gunpowder](https://minecraft.wiki/w/Gunpowder)</td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Destabilized Redstone](../destabilized-redstone/)</td>
+        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
         <td>[Blaze Powder](https://minecraft.wiki/w/Blaze_Powder)</td>
         <td>150,000 RF</td>
       </tr>
       <tr>
-        <td>[Destabilized Redstone](../destabilized-redstone/)</td>
+        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
         <td>[Ghast Tear](https://minecraft.wiki/w/Ghast_Tear)</td>
         <td>150,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](../energized-glowstone/)</td>
+        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
         <td>[Sugar](https://minecraft.wiki/w/Sugar)</td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](../energized-glowstone/)</td>
+        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
         <td>[Nether Wart](https://minecraft.wiki/w/Nether_Wart)</td>
         <td>125,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](../energized-glowstone/)</td>
+        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
         <td>[Gunpowder](https://minecraft.wiki/w/Gunpowder)</td>
         <td>125,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](../energized-glowstone/)</td>
+        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
         <td>[Blaze Powder](https://minecraft.wiki/w/Blaze_Powder)</td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](../energized-glowstone/)</td>
+        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
         <td>[Ghast Tear](https://minecraft.wiki/w/Ghast_Tear)</td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>[Blazing Pyrotheum](../blazing-pyrotheum/)</td>
-        <td>[Cryotheum Dust](../cryotheum-dust/)</td>
+        <td>[Blazing Pyrotheum](blazing-pyrotheum.mdx)</td>
+        <td>[Cryotheum Dust](cryotheum-dust.mdx)</td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Gelid Cryotheum](../gelid-cryotheum/)</td>
-        <td>[Pyrotheum Dust](../pyrotheum-dust/)</td>
+        <td>[Gelid Cryotheum](gelid-cryotheum.mdx)</td>
+        <td>[Pyrotheum Dust](pyrotheum-dust.mdx)</td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Zephyrean Aerotheum](../zephyrean-aerotheum/)</td>
-        <td>[Petrotheum Dust](../petrotheum-dust/)</td>
+        <td>[Zephyrean Aerotheum](zephyrean-aerotheum.mdx)</td>
+        <td>[Petrotheum Dust](petrotheum-dust.mdx)</td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Tectonic Petrotheum](../tectonic-petrotheum/)</td>
-        <td>[Aerotheum Dust](../aerotheum-dust/)</td>
+        <td>[Tectonic Petrotheum](tectonic-petrotheum.mdx)</td>
+        <td>[Aerotheum Dust](aerotheum-dust.mdx)</td>
         <td>400,000 RF</td>
       </tr>
     </tbody>

@@ -2,17 +2,17 @@
 title: structure
 ---
 
-**`structure`** is one of the [feature types](../) provided by [CoFH
-World](../../../). It generates structures loaded from NBT files; the same files
-that [structure blocks](https://minecraft.wiki/w/Structure_Block) use.
-One structure is generated per chunk.
+**`structure`** is one of the [feature types](index.mdx) provided by [CoFH
+World](../../index.mdx). It generates structures loaded from NBT files; the same
+files that [structure blocks](https://minecraft.wiki/w/Structure_Block) use. One
+structure is generated per chunk.
 
 
 Options
 -------
 
 When using this feature type, the following value must be added to the [feature
-type configuration](../../feature-format/#feature-type-configuration).
+type configuration](../feature-format.mdx#feature-type-configuration).
 
 <div class="table-scroll">
     <table>
@@ -27,7 +27,7 @@ type configuration](../../feature-format/#feature-type-configuration).
         <tbody>
             <tr>
                 <td>`structure`</td>
-                <td>String / array of [weighted strings](../../common-formats/weighted-string/)</td>
+                <td>String / array of [weighted strings](../common-formats/weighted-string.mdx)</td>
                 <td>-</td>
                 <td>The path to the NBT file of the structure to generate. The path is relative to
                   the file that the feature is specified in. If specified as an array, a file is
@@ -35,7 +35,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`ignored-block` (optional)</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>(None)</td>
                 <td>A type of block in the structure that should not be generated. For example, this
                   can be set to air blocks to prevent structures that include air blocks from
@@ -51,7 +51,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`integrity` (optional)</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>`1`</td> {/* actually 2 but that doesn't make a difference */}
                 <td>If lower than `1`, the structure is generated with random blocks removed from
                   it. May be any value between `0` and `1`. Lower values will result in more blocks
@@ -59,7 +59,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`rotation` (optional)</td>
-                <td>String / array of [weighted strings](../../common-formats/weighted-string/)</td>
+                <td>String / array of [weighted strings](../common-formats/weighted-string.mdx)</td>
                 <td>(All rotations)</td>
                 <td>The possible rotations of the generated structure. Possible values are `"NONE"`,
                   `"CLOCKWISE_90"`, `"CLOCKWISE_180"` and `"COUNTERCLOCKWISE_90"`. When specified as
@@ -67,7 +67,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`mirror` (optional)</td>
-                <td>String / array of [weighted strings](../../common-formats/weighted-string/)</td>
+                <td>String / array of [weighted strings](../common-formats/weighted-string.mdx)</td>
                 <td>`"NONE"`</td>
                 <td>The possible ways in which the generated structure may be mirrored. Possible
                   values are `"NONE"`, `"LEFT_RIGHT"` and `"FRONT_BACK"`. When specified as an

@@ -11,9 +11,9 @@ export const subject = [te.augmentBoilerConversion];
 
 <PageImage images={[{ item: te.augmentBoilerConversion }]} />
 
-A **boiler conversion** is an [augment](../augments/) that converts a
-[steam](../steam-dynamo/), [magmatic](../magmatic-dynamo/) or [compression
-dynamo](../compression-dynamo/) into a [steam](../steam/) boiler.
+A **boiler conversion** is an [augment](augments.mdx) that converts a
+[steam](steam-dynamo.mdx), [magmatic](magmatic-dynamo.mdx) or [compression
+dynamo](compression-dynamo.mdx) into a [steam](steam.mdx) boiler.
 
 
 Obtaining
@@ -28,17 +28,17 @@ Usage
 
 ### Installation
 A boiler conversion can be installed in the Augmentation tab in a
-[steam](../steam-dynamo/), [magmatic](../magmatic-dynamo/) or [compression
-dynamo](../compression-dynamo/)'s GUI. It is a specialization that cannot be
+[steam](steam-dynamo.mdx), [magmatic](magmatic-dynamo.mdx) or [compression
+dynamo](compression-dynamo.mdx)'s GUI. It is a specialization that cannot be
 installed together with other specialization augments.
 
 ### Effects
-A [steam](../steam-dynamo/), [magmatic](../magmatic-dynamo/) or [compression
-dynamo](../compression-dynamo/) with a boiler conversion installed uses fuel to
-convert [water](https://minecraft.wiki/w/Water) into [steam](../steam/) instead
-of generating [Redstone Flux](/faq/#what-is-redstone-flux-rf). It produces and
-outputs steam at the same rates at which it would normally generate and emit
-energy, replacing the energy unit RF with the fluid unit mB.
+A [steam](steam-dynamo.mdx), [magmatic](magmatic-dynamo.mdx) or [compression
+dynamo](compression-dynamo.mdx) with a boiler conversion installed uses fuel to
+convert [water](https://minecraft.wiki/w/Water) into [steam](steam.mdx) instead
+of generating [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). It
+produces and outputs steam at the same rates at which it would normally generate
+and emit energy, replacing the energy unit RF with the fluid unit mB.
 
 A dynamo with a boiler conversion installed always produces steam at its maximum
 power output, even if it cannot output the steam it produces. This can cause
@@ -61,21 +61,21 @@ differs depending on the type of dynamo.
     </thead>
     <tbody>
       <tr>
-        <td>[Steam Dynamo](../steam-dynamo/)</td>
+        <td>[Steam Dynamo](steam-dynamo.mdx)</td>
         <td>× 4</td>
         <td>+ 15%</td>
         <td>+ 130%</td>
         <td></td>
       </tr>
       <tr>
-        <td>[Magmatic Dynamo](../magmatic-dynamo/)</td>
+        <td>[Magmatic Dynamo](magmatic-dynamo.mdx)</td>
         <td>× 2</td>
         <td>- 40%</td>
         <td>+ 20%</td>
         <td></td>
       </tr>
       <tr>
-        <td>[Compression Dynamo](../compression-dynamo/)</td>
+        <td>[Compression Dynamo](compression-dynamo.mdx)</td>
         <td>× 2</td>
         <td>- 40%</td>
         <td>+ 20%</td>
@@ -91,7 +91,7 @@ increase/decrease percentages are added together before being applied to the
 amount of energy.
 
 Generating energy using boiler conversions and [turbine
-conversions](../augment-turbine-conversion/) is usually more fuel efficient than
+conversions](augment-turbine-conversion.mdx) is usually more fuel efficient than
 using dynamos to generate energy directly. The exception is a compression dynamo
-using a powerful [coolant](../coolants/), which generates as much energy or more
+using a powerful [coolant](coolants.mdx), which generates as much energy or more
 directly.

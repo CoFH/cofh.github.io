@@ -3,9 +3,9 @@ title: Feature format
 ---
 
 This page describes the [JSON](http://www.json.org/) format that [CoFH
-World](../../) uses for describing features to generate in the world. Features
-are described inside the `populate` value of [world generation
-files](../files/).
+World](../index.mdx) uses for describing features to generate in the world.
+Features are described inside the `populate` value of [world generation
+files](files.mdx).
 
 
 Features
@@ -36,13 +36,13 @@ Features are described as objects with the following values.
                 <td>`distribution`</td>
                 <td>String</td>
                 <td>-</td>
-                <td>The [distribution type](../distribution-types/) used to distribute the feature
-                  in the world. The used distribution type may require additional values to be added
-                  to the feature entry.</td>
+                <td>The [distribution type](distribution-types/index.mdx) used to distribute the
+                  feature in the world. The used distribution type may require additional values to
+                  be added to the feature entry.</td>
             </tr>
             <tr>
                 <td>`cluster-count`</td>
-                <td>Number / [number provider](../common-formats/number-provider/)</td>
+                <td>Number / [number provider](common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>How many attempts to generate the feature are done in a chunk. Evaluated once
                   per chunk.</td>
@@ -93,7 +93,7 @@ Features are described as objects with the following values.
 ### Feature type configuration
 A feature type configuration specifies and configures the type of feature to
 generate. It is an object with the following values. The used [feature
-type](../feature-types/) may require additional values to be added.
+type](feature-types/index.mdx) may require additional values to be added.
 
 <div class="table-scroll">
     <table>
@@ -109,13 +109,13 @@ type](../feature-types/) may require additional values to be added.
             <tr>
                 <td>`type` (optional)</td>
                 <td>String</td>
-                <td>(Set by [distribution type](../distribution-types/))</td>
-                <td>The [feature type](../feature-types/) to generate.</td>
+                <td>(Set by [distribution type](distribution-types/index.mdx))</td>
+                <td>The [feature type](feature-types/index.mdx) to generate.</td>
             </tr>
             <tr>
                 <td>`material` (optional)</td>
-                <td>[Block ID](../common-formats/block-id/) / array of block IDs</td>
-                <td>(Set by [distribution type](../distribution-types/))</td>
+                <td>[Block ID](common-formats/block-id.mdx) / array of block IDs</td>
+                <td>(Set by [distribution type](distribution-types/index.mdx))</td>
                 <td>The type(s) of block that may be replaced to generate the feature, such as stone
                   for ore blocks.</td>
             </tr>

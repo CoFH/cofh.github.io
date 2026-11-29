@@ -2,24 +2,23 @@
 title: uniform
 ---
 
-**`uniform`** is one of the [distribution types](../) provided by [CoFH
-World](../../../). It distributes features evenly between a minimum and maximum
-altitude. Most [ores](https://minecraft.wiki/w/Ore) are distributed like
+**`uniform`** is one of the [distribution types](index.mdx) provided by [CoFH
+World](../../index.mdx). It distributes features evenly between a minimum and
+maximum altitude. Most [ores](https://minecraft.wiki/w/Ore) are distributed like
 this.
 
 When using this distribution type, the feature type
-[`cluster`](../../feature-types/cluster/) is used by default, and the value
+[`cluster`](../feature-types/cluster.mdx) is used by default, and the value
 `material` of [feature type
-configurations](../../feature-format/#feature-type-configuration) is set to
-[stone](https://minecraft.wiki/w/Stone) (and all of its variations) by
-default.
+configurations](../feature-format.mdx#feature-type-configuration) is set to
+[stone](https://minecraft.wiki/w/Stone) (and all of its variations) by default.
 
 
 Options
 -------
 
 When using this distribution type, the following values must be added to the
-[feature entry](../../feature-format/#features).
+[feature entry](../feature-format.mdx#features).
 
 <div class="table-scroll">
     <table>
@@ -34,13 +33,13 @@ When using this distribution type, the following values must be added to the
         <tbody>
             <tr>
                 <td>`min-height`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The minimum altitude to place features at. Evaluated once per chunk.</td>
             </tr>
             <tr>
                 <td>`max-height`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The maximum altitude to place features at. Evaulated once per chunk.</td>
             </tr>

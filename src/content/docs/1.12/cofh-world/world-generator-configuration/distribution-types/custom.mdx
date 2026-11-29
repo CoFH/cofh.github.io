@@ -2,23 +2,22 @@
 title: custom
 ---
 
-**`custom`** is one of the [distribution types](../) provided by [CoFH
-World](../../../). It distributes features at user-specified coordinates in each
-chunk.
+**`custom`** is one of the [distribution types](index.mdx) provided by [CoFH
+World](../../index.mdx). It distributes features at user-specified coordinates
+in each chunk.
 
 When using this distribution type, the feature type
-[`cluster`](../../feature-types/cluster/) is used by default, and the value
+[`cluster`](../feature-types/cluster.mdx) is used by default, and the value
 `material` of [feature type
-configurations](../../feature-format/#feature-type-configuration) is set to
-[stone](https://minecraft.wiki/w/Stone) (and all of its variations) by
-default.
+configurations](../feature-format.mdx#feature-type-configuration) is set to
+[stone](https://minecraft.wiki/w/Stone) (and all of its variations) by default.
 
 
 Options
 -------
 
 When using this distribution type, the following values must be added to the
-[feature entry](../../feature-format/#features).
+[feature entry](../feature-format.mdx#features).
 
 <div class="table-scroll">
     <table>
@@ -33,20 +32,20 @@ When using this distribution type, the following values must be added to the
         <tbody>
             <tr>
                 <td>`x-offset`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The X coordinate at which to place features, relative to the center of each
                   chunk. Evaluated once per feature.</td>
             </tr>
             <tr>
                 <td>`y-offset`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The Y coordinate at which to place features. Evaluated once per feature.</td>
             </tr>
             <tr>
                 <td>`z-offset`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The Z coordinate at which to place features, relative to the center of each
                   chunk. Evaluated once per feature.</td>

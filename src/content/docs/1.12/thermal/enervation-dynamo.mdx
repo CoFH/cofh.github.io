@@ -13,25 +13,26 @@ export const subject = [te.enervationDynamo];
 
 <PageImage images={[{ item: te.enervationDynamo }]} />
 
-An **enervation dynamo** is a [dynamo](../dynamos/) that extracts [Redstone
-Flux](/faq/#what-is-redstone-flux-rf) from natural sources and from items that store it.
+An **enervation dynamo** is a [dynamo](dynamos.mdx) that extracts [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) from natural sources and
+from items that store it.
 
 
 Obtaining
 ---------
 
 A placed enervation dynamo can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.enervationDynamo]} noResult />
 
 ### Upgrading
 An enervation dynamo is initially at the lowest [tier](#tiers) (basic). It can
-be upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and
-[conversion kits](../conversion-kits/).
+be upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and
+[conversion kits](conversion-kits.mdx).
 
 
 Usage
@@ -40,13 +41,13 @@ Usage
 ### Placement
 When placed, an enervation dynamo faces up. When placed while sneaking, it faces
 away from the player. An enervation dynamo can face any direction, and can be
-rotated using a [wrench](../../wrenches/).
+rotated using a [wrench](../wrenches.mdx).
 
 ### Energy generation
-When [fuel](/faq/#what-is-redstone-flux-rf)
-is placed in an enervation dynamo's fuel slot, the dynamo will start extracting
-energy from it. Every unit of fuel yields a certain amount of energy when
-consumed. Items that hold energy are not consumed, only drained.
+When [fuel](/src/content/faq.mdx#what-is-redstone-flux-rf) is placed in an
+enervation dynamo's fuel slot, the dynamo will start extracting energy from it.
+Every unit of fuel yields a certain amount of energy when consumed. Items that
+hold energy are not consumed, only drained.
 
 The speed at which energy is extracted from items depends on how much power can
 be emitted, and on the dynamo's maximum power output. A basic enervation dynamo
@@ -57,15 +58,15 @@ dynamo to a higher [tier](#tiers), and by installing certain
 When an active enervation dynamo cannot emit the energy it generates, it will
 keep working at its minimum power output (a tenth of its maximum power output).
 Any more energy that is extracted in this case is lost. This can be resolved by
-installing an [excitation field
-limiter](../augment-excitation-field-limiter/).
+installing an [excitation field limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
-An enervation dynamo emits [Redstone Flux](/faq/#what-is-redstone-flux-rf) from its coil,
-which points in the direction the dynamo is facing. It only emits energy when it
-is active. Items can enter an enervation dynamo through its sides. They cannot
-enter it through the coil, unless [transmission coil
-ducting](../augment-transmission-coil-ducting/) is installed.
+An enervation dynamo emits [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) from its coil, which points
+in the direction the dynamo is facing. It only emits energy when it is active.
+Items can enter an enervation dynamo through its sides. They cannot enter it
+through the coil, unless [transmission coil
+ducting](augment-transmission-coil-ducting.mdx) is installed.
 
 ### Redstone control
 An enervation dynamo ignores
@@ -79,10 +80,10 @@ from that unit of fuel first.
 
 ### Security
 An enervation dynamo can have a [signalum security
-lock](../signalum-security-lock/) installed to restrict who can access it.
+lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
-An enervation dynamo's configuration can be saved on a [redprint](../redprint/)
+An enervation dynamo's configuration can be saved on a [redprint](redprint.mdx)
 to be copied to other dynamos.
 
 ### Light source
@@ -92,7 +93,7 @@ When an enervation dynamo is active, it emits a light level of 7.
 Tiers
 -----
 
-Enervation dynamos come in six [tiers](../tiers/).
+Enervation dynamos come in six [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -113,7 +114,7 @@ Enervation dynamos come in six [tiers](../tiers/).
 Augmentation
 ------------
 
-An enervation dynamo can have [augments](../augments/) installed to improve
+An enervation dynamo can have [augments](augments.mdx) installed to improve
 certain properties or to change how it works. The amount of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic enervation dynamo
 cannot be augmented.

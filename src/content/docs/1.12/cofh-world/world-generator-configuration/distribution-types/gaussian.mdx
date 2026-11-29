@@ -2,25 +2,24 @@
 title: gaussian
 ---
 
-**`gaussian`** is one of the [distribution types](../) provided by [CoFH
-World](../../../). It distributes features spread around a certain altitude. The
-features are the most common at that altitude and gradually become less common
-further away from it. [Lapis lazuli
+**`gaussian`** is one of the [distribution types](index.mdx) provided by [CoFH
+World](../../index.mdx). It distributes features spread around a certain
+altitude. The features are the most common at that altitude and gradually become
+less common further away from it. [Lapis lazuli
 ore](https://minecraft.wiki/w/Lapis_Lazuli_Ore) is distributed like this.
 
 When using this distribution type, the feature type
-[`cluster`](../../feature-types/cluster/) is used by default, and the value
+[`cluster`](../feature-types/cluster.mdx) is used by default, and the value
 `material` of [feature type
-configurations](../../feature-format/#feature-type-configuration) is set to
-[stone](https://minecraft.wiki/w/Stone) (and all of its variations) by
-default.
+configurations](../feature-format.mdx#feature-type-configuration) is set to
+[stone](https://minecraft.wiki/w/Stone) (and all of its variations) by default.
 
 
 Options
 -------
 
 When using this distribution type, the following values must be added to the
-[feature entry](../../feature-format/#features).
+[feature entry](../feature-format.mdx#features).
 
 <div class="table-scroll">
     <table>
@@ -35,20 +34,20 @@ When using this distribution type, the following values must be added to the
         <tbody>
             <tr>
                 <td>`center-height`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The altitude to place features around. Evaluated once per feature.</td>
             </tr>
             <tr>
                 <td>`spread`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The maximum distance from the center altitude at which features may be placed,
                   in blocks. Evaluated once per feature.</td>
             </tr>
             <tr>
                 <td>`smoothness` (optional)</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>`2`</td>
                 <td>Determines how smoothly the amount of features declines when further from the
                   center altitude. Must be greater than zero. The default value makes the decline

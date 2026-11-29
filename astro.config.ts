@@ -5,6 +5,7 @@ import { defineConfig, sharpImageService } from 'astro/config';
 import pagefind from 'astro-pagefind';
 
 import { REDIRECTS } from './redirects.ts';
+import { fileLinks } from './src/plugins/file-links.ts';
 import { headingAnchors } from './src/plugins/heading-anchors.ts';
 import { linkCheck } from './src/plugins/link-check.ts';
 import { recipeCheck } from './src/plugins/recipe-check/index.ts';
@@ -21,7 +22,7 @@ export default defineConfig({
     syntaxHighlight: false,
     processor: satteri({
       features: { definitionList: true },
-      hastPlugins: [satteriHeadingIdsPlugin(), headingAnchors],
+      hastPlugins: [satteriHeadingIdsPlugin(), headingAnchors, fileLinks],
     }),
   },
   integrations: [

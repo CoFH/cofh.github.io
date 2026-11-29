@@ -13,7 +13,7 @@ export const subject = [te.magmaticDynamo, te.magmaticDynamoBoilerConversion];
 
 <PageImage images={[{ item: te.magmaticDynamo }, { item: te.magmaticDynamoBoilerConversion }]} />
 
-A **magmatic dynamo** is a [dynamo](../dynamos/) fueled by hot fluids like
+A **magmatic dynamo** is a [dynamo](dynamos.mdx) fueled by hot fluids like
 [lava](https://minecraft.wiki/w/Lava).
 
 
@@ -21,17 +21,17 @@ Obtaining
 ---------
 
 A placed magmatic dynamo can be instantly picked up by dismantling it with a
-[wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+[wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.magmaticDynamo]} noResult />
 
 ### Upgrading
 A magmatic dynamo is initially at the lowest [tier](#tiers) (basic). It can be
-upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
-kits](../conversion-kits/).
+upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and [conversion
+kits](conversion-kits.mdx).
 
 
 Usage
@@ -40,12 +40,13 @@ Usage
 ### Placement
 When placed, a magmatic dynamo faces up. When placed while sneaking, it faces
 away from the player. A magmatic dynamo can face any direction, and can be
-rotated using a [wrench](../../wrenches/).
+rotated using a [wrench](../wrenches.mdx).
 
 ### Energy generation
 When a magmatic dynamo is filled with fluid [fuel](#fuels), it will start
-consuming it to generate [Redstone Flux](/faq/#what-is-redstone-flux-rf). Fuel is consumed
-in batches of 100 mB. Every batch of fuel yields a certain amount of energy when
+consuming it to generate [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). Fuel is consumed in
+batches of 100 mB. Every batch of fuel yields a certain amount of energy when
 consumed.
 
 The speed at which energy is generated and fuel is consumed depends on how much
@@ -57,15 +58,15 @@ the dynamo to a higher [tier](#tiers), and by installing certain
 When an active magmatic dynamo cannot emit the energy it generates, it will keep
 working at its minimum power output (a tenth of its maximum power output). Any
 more energy that is generated in this case is lost. This can be resolved by
-installing an [excitation field
-limiter](../augment-excitation-field-limiter/).
+installing an [excitation field limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
-A magmatic dynamo emits [Redstone Flux](/faq/#what-is-redstone-flux-rf) from its coil,
-which points in the direction the dynamo is facing. It only emits energy when it
-is active. Fluids can enter a magmatic dynamo through its sides. They cannot
-enter it through the coil, unless [transmission coil
-ducting](../augment-transmission-coil-ducting/) is installed.
+A magmatic dynamo emits [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) from its coil, which points
+in the direction the dynamo is facing. It only emits energy when it is active.
+Fluids can enter a magmatic dynamo through its sides. They cannot enter it
+through the coil, unless [transmission coil
+ducting](augment-transmission-coil-ducting.mdx) is installed.
 
 ### Redstone control
 A magmatic dynamo ignores
@@ -79,10 +80,10 @@ energy from that batch first.
 
 ### Security
 A magmatic dynamo can have a [signalum security
-lock](../signalum-security-lock/) installed to restrict who can access it.
+lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
-A magmatic dynamo's configuration can be saved on a [redprint](../redprint/) to
+A magmatic dynamo's configuration can be saved on a [redprint](redprint.mdx) to
 be copied to other dynamos.
 
 ### Light source
@@ -92,7 +93,7 @@ When a magmatic dynamo is active, it emits a light level of 14.
 Tiers
 -----
 
-Magmatic dynamos come in six [tiers](../tiers/).
+Magmatic dynamos come in six [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -113,8 +114,8 @@ Magmatic dynamos come in six [tiers](../tiers/).
 Augmentation
 ------------
 
-A magmatic dynamo can have [augments](../augments/) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+A magmatic dynamo can have [augments](augments.mdx) installed to improve certain
+properties or to change how it works. The amount of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic magmatic dynamo cannot
 be augmented.
 
@@ -152,7 +153,7 @@ amounts of energy.
         <td>120,000 RF</td>
       </tr>
       <tr>
-        <td>[Blazing Pyrotheum](../blazing-pyrotheum/)</td>
+        <td>[Blazing Pyrotheum](blazing-pyrotheum.mdx)</td>
         <td>2,000,000 RF</td>
       </tr>
       <tr>

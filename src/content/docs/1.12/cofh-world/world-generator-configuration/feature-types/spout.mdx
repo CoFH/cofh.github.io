@@ -2,8 +2,8 @@
 title: spout
 ---
 
-**`spout`** is one of the [feature types](../) provided by [CoFH
-World](../../../). It generates columns of blocks of a certain height. The
+**`spout`** is one of the [feature types](index.mdx) provided by [CoFH
+World](../../index.mdx). It generates columns of blocks of a certain height. The
 columns are generated from the bottom up, starting from the coordinates where
 the features are placed. This can be used to generate 'spouts' of fluid that
 emerge from underground.
@@ -13,7 +13,7 @@ Options
 -------
 
 When using this feature type, the following values must be added to the [feature
-type configuration](../../feature-format/#feature-type-configuration).
+type configuration](../feature-format.mdx#feature-type-configuration).
 
 <div class="table-scroll">
     <table>
@@ -28,14 +28,14 @@ type configuration](../../feature-format/#feature-type-configuration).
         <tbody>
             <tr>
                 <td>`block`</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>-</td>
                 <td>The type(s) of block that the spouts consist of. When specified as an array, a
                   block type is selected randomly for each generated block.</td>
             </tr>
             <tr>
                 <td>`radius`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The radius of a spout, in blocks. A radius of `0` will cause spouts of one block
                   wide to be generated. May contain values up to 8. Evaluated once per layer in each
@@ -43,7 +43,7 @@ type configuration](../../feature-format/#feature-type-configuration).
             </tr>
             <tr>
                 <td>`height`</td>
-                <td>Number / [number provider](../../common-formats/number-provider/)</td>
+                <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
                 <td>-</td>
                 <td>The height of a spout, in blocks. Evaluated once per spout.</td>
             </tr>

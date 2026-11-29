@@ -18,24 +18,24 @@ export const subject = [te.glacialPrecipitator, precipitator];
 
 
 A **glacial precipitator**, or **precipitator** for short, is a
-[machine](../machines/) that freezes fluids into items.
+[machine](machines.mdx) that freezes fluids into items.
 
 
 Obtaining
 ---------
 
 A placed glacial precipitator can be instantly picked up by dismantling it with
-a [wrench](../../wrenches/). Its configuration is preserved in the item. It can
-also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
-this can be much slower.
+a [wrench](../wrenches.mdx). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though this
+can be much slower.
 
 ### Crafting
 <RecipeTable recipes={[teCrafting.glacialPrecipitator]} noResult />
 
 ### Upgrading
 A glacial precipitator is initially at the lowest [tier](#tiers) (basic). It can
-be upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and
-[conversion kits](../conversion-kits/).
+be upgraded to higher tiers using [upgrade kits](upgrade-kits.mdx) and
+[conversion kits](conversion-kits.mdx).
 
 
 Usage
@@ -43,7 +43,7 @@ Usage
 
 ### Placement
 When placed, a glacial precipitator faces the player. It can face any of the
-four cardinal directions, and can be rotated using a [wrench](../../wrenches/).
+four cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Processing
 A glacial precipitator can be configured to freeze a certain fluid into a
@@ -51,10 +51,10 @@ certain item following one of its available [recipes](#recipes).
 
 When a glacial precipitator's input tank is filled with the fluid corresponding
 to the configured recipe, the machine will start consuming [Redstone
-Flux](/faq/#what-is-redstone-flux-rf) to produce the recipe's output item. Every produced
-item requires a certain amount of energy and fluid. When enough energy has been
-consumed for an item, the input is consumed and the output is placed in the
-output slot.
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to produce the recipe's
+output item. Every produced item requires a certain amount of energy and fluid.
+When enough energy has been consumed for an item, the input is consumed and the
+output is placed in the output slot.
 
 The speed at which a glacial precipitator produces items depends on how much
 energy it can use per tick. This in turn depends on how much power is being
@@ -87,17 +87,17 @@ Control tab in the machine's GUI.
 
 ### Security
 A glacial precipitator can have a [signalum security
-lock](../signalum-security-lock/) installed to restrict who can access it.
+lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
 A glacial precipitator's configuration can be saved on a
-[redprint](../redprint/) to be copied to other precipitators.
+[redprint](redprint.mdx) to be copied to other precipitators.
 
 
 Tiers
 -----
 
-Glacial precipitators come in five [tiers](../tiers/).
+Glacial precipitators come in five [tiers](tiers.mdx).
 
 <div class="table-scroll">
   <table>
@@ -148,7 +148,7 @@ Glacial precipitators come in five [tiers](../tiers/).
 Augmentation
 ------------
 
-A glacial precipitator can have [augments](../augments/) installed to improve
+A glacial precipitator can have [augments](augments.mdx) installed to improve
 certain properties or to change how it works. The amount of augments that can be
 installed depends on the machine's [tier](#tiers). A basic precipitator cannot
 be augmented.

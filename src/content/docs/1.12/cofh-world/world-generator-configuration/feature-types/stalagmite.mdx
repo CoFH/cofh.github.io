@@ -2,15 +2,15 @@
 title: stalagmite
 ---
 
-**`stalagmite`** is one of the [feature types](../) provided by [CoFH
-World](../../../). It generates upwards pointing spikes. The shape of these
-spikes is different than those generated using [`spike`](../spike/).
+**`stalagmite`** is one of the [feature types](index.mdx) provided by [CoFH
+World](../../index.mdx). It generates upwards pointing spikes. The shape of
+these spikes is different than those generated using [`spike`](spike.mdx).
 
 Stalagmites are only generated on the surface or underground. They are never
 generated in midair.
 
 The value `material` of a [feature type
-configuration](../../feature-format/#feature-type-configuration) is only used to
+configuration](../feature-format.mdx#feature-type-configuration) is only used to
 determine the position of stalagmites. When generating the stalagmites
 themselves, the option `gen-body` is used instead.
 
@@ -19,7 +19,7 @@ Options
 -------
 
 When using this feature type, the following values must be added to the [feature
-type configuration](../../feature-format/#feature-type-configuration).
+type configuration](../feature-format.mdx#feature-type-configuration).
 
 <div class="table-scroll">
     <table>
@@ -34,14 +34,14 @@ type configuration](../../feature-format/#feature-type-configuration).
         <tbody>
             <tr>
                 <td>`block`</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>-</td>
                 <td>The type(s) of block that stalagmites consist of. When specified as an array, a
                   block type is selected randomly for each generated block.</td>
             </tr>
             <tr>
                 <td>`gen-body` (optional)</td>
-                <td>[Block ID](../../common-formats/block-id/) / array of block IDs</td>
+                <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
                 <td>Air</td>
                 <td>The type(s) of block that may be replaced to generate stalagmites.</td>
             </tr>
