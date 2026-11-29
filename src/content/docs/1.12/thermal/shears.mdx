@@ -1,0 +1,150 @@
+---
+title: Shears
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tfItemGroups from '@/mods/1.12/thermal-foundation/item-groups.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [
+  tf.woodenShears,
+  tf.stoneShears,
+  tf.goldShears,
+  tf.diamondShears,
+  tf.copperShears,
+  tf.tinShears,
+  tf.silverShears,
+  tf.leadShears,
+  tf.aluminumShears,
+  tf.nickelShears,
+  tf.platinumShears,
+  tf.steelShears,
+  tf.electrumShears,
+  tf.invarShears,
+  tf.bronzeShears,
+  tf.constantanShears,
+  tfItemGroups.metalShears,
+];
+
+<PageImage
+  images={[
+    { item: tf.woodenShears },
+    { item: tf.stoneShears },
+    { item: tf.goldShears },
+    { item: tf.diamondShears },
+    { item: tf.copperShears },
+    { item: tf.tinShears },
+    { item: tf.silverShears },
+    { item: tf.leadShears },
+    { item: tf.aluminumShears },
+    { item: tf.nickelShears },
+    { item: tf.platinumShears },
+    { item: tf.steelShears },
+    { item: tf.electrumShears },
+    { item: tf.invarShears },
+    { item: tf.bronzeShears },
+    { item: tf.constantanShears },
+  ]}
+/>
+
+
+**[Shears](https://minecraft.wiki/w/Shears)** are tools in vanilla Minecraft.
+[Thermal Foundation](../../thermal-foundation/) adds a set of shears made of
+various materials.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.woodenShears,
+    tfCrafting.stoneShears,
+    tfCrafting.goldShears,
+    tfCrafting.diamondShears,
+    tfCrafting.copperShears,
+    tfCrafting.tinShears,
+    tfCrafting.silverShears,
+    tfCrafting.leadShears,
+    tfCrafting.aluminumShears,
+    tfCrafting.nickelShears,
+    tfCrafting.platinumShears,
+    tfCrafting.steelShears,
+    tfCrafting.electrumShears,
+    tfCrafting.invarShears,
+    tfCrafting.bronzeShears,
+    tfCrafting.constantanShears,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Comparison
+{/*
+uses = mat.maxUses - 12
+*/}
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Material</th><th>Uses</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Iron (vanilla)</td><td>238</td></tr>
+    </tbody>
+    <tbody>
+      <tr><td>Wood</td><td>47</td></tr>
+      <tr><td>Stone</td><td>119</td></tr>
+      <tr><td>Gold</td><td>20</td></tr>
+      <tr><td>Diamond</td><td>1,549</td></tr>
+    </tbody>
+    <tbody>
+      <tr><td>Copper</td><td>163</td></tr>
+      <tr><td>Tin</td><td>138</td></tr>
+      <tr><td>Silver</td><td>63</td></tr>
+      <tr><td>Lead</td><td>88</td></tr>
+      <tr><td>Aluminum</td><td>213</td></tr>
+      <tr><td>Nickel</td><td>288</td></tr>
+      <tr><td>Platinum</td><td>1,388</td></tr>
+      <tr><td>Steel</td><td>388</td></tr>
+      <tr><td>Electrum</td><td>88</td></tr>
+      <tr><td>Invar</td><td>413</td></tr>
+      <tr><td>Bronze</td><td>313</td></tr>
+      <tr><td>Constantan</td><td>263</td></tr>
+    </tbody>
+  </table>
+</div>
+
+### Induction Smelter ingredient
+<RecipeTable
+  recipes={[
+    teSmelter.recycling.goldShears,
+    teSmelter.recycling.copperShears,
+    teSmelter.recycling.tinShears,
+    teSmelter.recycling.silverShears,
+    teSmelter.recycling.leadShears,
+    teSmelter.recycling.aluminumShears,
+    teSmelter.recycling.nickelShears,
+    teSmelter.recycling.platinumShears,
+    teSmelter.recycling.steelShears,
+    teSmelter.recycling.electrumShears,
+    teSmelter.recycling.invarShears,
+    teSmelter.recycling.bronzeShears,
+    teSmelter.recycling.constantanShears,
+  ]}
+/>
+
+### Pulverizer ingredient
+<RecipeTable
+  recipes={[
+    tePulverizer.recycling.woodenShears,
+    tePulverizer.recycling.diamondShears,
+  ]}
+/>

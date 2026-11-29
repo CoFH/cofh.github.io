@@ -1,0 +1,232 @@
+---
+title: Swords
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [
+  tf.copperSword,
+  tf.tinSword,
+  tf.silverSword,
+  tf.leadSword,
+  tf.aluminumSword,
+  tf.nickelSword,
+  tf.platinumSword,
+  tf.steelSword,
+  tf.electrumSword,
+  tf.invarSword,
+  tf.bronzeSword,
+  tf.constantanSword,
+];
+
+<PageImage
+  images={[
+    { item: tf.copperSword },
+    { item: tf.tinSword },
+    { item: tf.silverSword },
+    { item: tf.leadSword },
+    { item: tf.aluminumSword },
+    { item: tf.nickelSword },
+    { item: tf.platinumSword },
+    { item: tf.steelSword },
+    { item: tf.electrumSword },
+    { item: tf.invarSword },
+    { item: tf.bronzeSword },
+    { item: tf.constantanSword },
+  ]}
+/>
+
+
+**[Swords](https://minecraft.wiki/w/Sword)** are weapons in vanilla Minecraft.
+[Thermal Foundation](../../thermal-foundation/) adds a set of swords made of
+various metals.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.copperSword,
+    tfCrafting.tinSword,
+    tfCrafting.silverSword,
+    tfCrafting.leadSword,
+    tfCrafting.aluminumSword,
+    tfCrafting.nickelSword,
+    tfCrafting.platinumSword,
+    tfCrafting.steelSword,
+    tfCrafting.electrumSword,
+    tfCrafting.invarSword,
+    tfCrafting.bronzeSword,
+    tfCrafting.constantanSword,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Comparison
+{/*
+uses = mat.maxUses
+*/}
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Material</th>
+        <th>Uses</th>
+        <th>Attack speed</th>
+        <th>Attack damage</th>
+        <th>Enchantability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Wood</td>
+        <td>59</td>
+        <td>1.6</td>
+        <td>4</td>
+        <td>15</td>
+      </tr>
+      <tr>
+        <td>Stone</td>
+        <td>131</td>
+        <td>1.6</td>
+        <td>5</td>
+        <td>5</td>
+      </tr>
+      <tr>
+        <td>Iron</td>
+        <td>250</td>
+        <td>1.6</td>
+        <td>6</td>
+        <td>14</td>
+      </tr>
+      <tr>
+        <td>Gold</td>
+        <td>32</td>
+        <td>1.6</td>
+        <td>4</td>
+        <td>22</td>
+      </tr>
+      <tr>
+        <td>Diamond</td>
+        <td>1,561</td>
+        <td>1.6</td>
+        <td>7</td>
+        <td>10</td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td>Copper</td>
+        <td>175</td>
+        <td>1.6</td>
+        <td>5</td>
+        <td>7</td>
+      </tr>
+      <tr>
+        <td>Tin</td>
+        <td>150</td>
+        <td>1.6</td>
+        <td>5</td>
+        <td>7</td>
+      </tr>
+      <tr>
+        <td>Silver</td>
+        <td>75</td>
+        <td>1.6</td>
+        <td>5</td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>Lead</td>
+        <td>100</td>
+        <td>1.6</td>
+        <td>5</td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Aluminum</td>
+        <td>225</td>
+        <td>1.6</td>
+        <td>5</td>
+        <td>14</td>
+      </tr>
+      <tr>
+        <td>Nickel</td>
+        <td>300</td>
+        <td>1.6</td>
+        <td>6.5</td>
+        <td>18</td>
+      </tr>
+      <tr>
+        <td>Platinum</td>
+        <td>1,400</td>
+        <td>1.6</td>
+        <td>7.5</td>
+        <td>16</td>
+      </tr>
+      <tr>
+        <td>Steel</td>
+        <td>400</td>
+        <td>1.6</td>
+        <td>6.5</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Electrum</td>
+        <td>100</td>
+        <td>1.6</td>
+        <td>4.5</td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>Invar</td>
+        <td>425</td>
+        <td>1.6</td>
+        <td>6.5</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>Bronze</td>
+        <td>325</td>
+        <td>1.6</td>
+        <td>6</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Constantan</td>
+        <td>275</td>
+        <td>1.6</td>
+        <td>5.5</td>
+        <td>12</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### Induction Smelter ingredient
+<RecipeTable
+  recipes={[
+    teSmelter.recycling.copperSword,
+    teSmelter.recycling.tinSword,
+    teSmelter.recycling.silverSword,
+    teSmelter.recycling.leadSword,
+    teSmelter.recycling.aluminumSword,
+    teSmelter.recycling.nickelSword,
+    teSmelter.recycling.platinumSword,
+    teSmelter.recycling.steelSword,
+    teSmelter.recycling.electrumSword,
+    teSmelter.recycling.invarSword,
+    teSmelter.recycling.bronzeSword,
+    teSmelter.recycling.constantanSword,
+  ]}
+/>

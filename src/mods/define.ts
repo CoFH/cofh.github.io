@@ -1,5 +1,6 @@
 import type { ImageMetadata } from 'astro';
 
+import modList from './mod-list.ts';
 import type {
   Fluid,
   FluidDefinition,
@@ -28,6 +29,16 @@ function toWikiPage(name: string): string {
   return encodeURIComponent(name.replaceAll(' ', '_')).replaceAll("'", '%27');
 }
 
+export function getDocsPageHref(path: string, page: string): string {
+  const [mc, slug] = path.split('/');
+
+  const section = modList
+    .find((version) => version.mc === mc)
+    ?.sections.find((listSection) => listSection.mods.some((mod) => mod.slug === slug));
+
+  return `/docs/${mc}/${section?.docsFolder ?? slug}/${page}`;
+}
+
 function getHref(
   path: string,
   key: string,
@@ -45,7 +56,7 @@ function getHref(
     return page;
   }
 
-  return wiki ? `https://minecraft.wiki/w/${page}` : `/docs/${path}/${page}`;
+  return wiki ? `https://minecraft.wiki/w/${page}` : getDocsPageHref(path, page);
 }
 
 const images = import.meta.glob<ImageMetadata>('./*/*/images/*.{png,webp}', {
@@ -164,7 +175,7 @@ export function defineRecipeType(
       throw new Error(`Recipe type ${definition.name} has a relative URL but no path`);
     }
 
-    href = `/docs/${path}/${href}`;
+    href = getDocsPageHref(path, href);
   }
 
   return {

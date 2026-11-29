@@ -1,0 +1,52 @@
+---
+title: Pulverized Coal
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCrucible from '@/mods/1.12/thermal-expansion/recipes/crucible.ts';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tf.pulverizedCoal];
+
+<PageImage images={[{ item: tf.pulverizedCoal }]} />
+
+
+**Pulverized coal** is a raw material. It is the dust form of
+[coal](https://minecraft.wiki/w/Coal).
+
+
+Obtaining
+---------
+
+### Pulverizer
+<RecipeTable recipes={[tePulverizer.pulverizedCoal, tePulverizer.oreProcessing.coal]} noResult />
+
+### Crafting
+<RecipeTable recipes={[tfCrafting.petrotheum.coalOre]} noResult />
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable recipes={[tfCrafting.gunpowderUsingCoal]} />
+
+### Induction Smelter ingredient
+<RecipeTable
+  recipes={[
+    teSmelter.steelIngot.pulverizedIronAndPulverizedCoal,
+    teSmelter.steelIngot.ironIngotAndPulverizedCoal,
+  ]}
+/>
+
+### Magma Crucible ingredient
+<RecipeTable recipes={[teCrucible.liquifactedCoal]} />
+
+### Steam Dynamo fuel
+When used as fuel in a [steam dynamo](../steam-dynamo/), pulverized coal yields
+24,000 RF per piece. Unlike most steam dynamo fuels, pulverized coal cannot also
+be used as [furnace](https://minecraft.wiki/w/Furnace) fuel.

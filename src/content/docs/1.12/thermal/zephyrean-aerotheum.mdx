@@ -1,0 +1,71 @@
+---
+title: Zephyrean Aerotheum
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tdTransposerFill from '@/mods/1.12/thermal-dynamics/recipes/transposer-fill.ts';
+import teCrucible from '@/mods/1.12/thermal-expansion/recipes/crucible.ts';
+import teTransposerEmpty from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
+export const subject = [tfFluids.zephyreanAerotheum, tf.zephyreanAerotheumBucket];
+
+<PageImage images={[{ item: tfFluids.zephyreanAerotheum }]} />
+
+
+**Zephyrean aerotheum** is the air elemental fluid. It is obtained by melting
+[aerotheum dust](../aerotheum-dust/) in a [magma crucible](../magma-crucible/).
+It is lighter than air and vertically flows up instead of down.
+
+
+Obtaining
+---------
+
+### Magma Crucible
+<RecipeTable recipes={[teCrucible.zephyreanAerotheum]} />
+
+### Fluid Transposer
+<RecipeTable recipes={[teTransposerEmpty.zephyreanAerotheumBucket]} />
+
+
+Usage
+-----
+
+Zephyrean aerotheum can be placed as a block using a
+[bucket](https://minecraft.wiki/w/Bucket).
+
+### Flow
+Zephyrean aerotheum flows like other fluids, except it vertically flows up
+instead of down.
+
+Zephyrean aerotheum source blocks will gradually float upwards if there are no
+blocks above them. If they float at high levels (layers 120 and above by
+default) they will dissipate into the air. They will also dissipate at 80% of
+this height if the fluid has no space to flow.
+
+### Effects
+When touched by players and mobs, zephyrean aerotheum applies the effect
+[Levitation I](https://minecraft.wiki/w/Levitation) to them
+for 6 seconds.
+
+Projectiles that come into contact with zephyrean aerotheum are sent flying in a
+random direction away from the fluid.
+
+### Fluid Transposer ingredient
+<RecipeTable recipes={[teTransposerFill.zephyreanAerotheumBucket, tdTransposerFill.viaduct]} />
+
+### Reactant Dynamo fuel
+When used together with [petrotheum dust](../petrotheum-dust/) as fuel in a
+[reactant dynamo](../reactant-dynamo/), 100 mB of zephyrean aerotheum yields
+400,000 RF, or 500,000 RF if an [elemental
+catalyzer](../augment-elemental-catalyzer/) is installed.
+
+
+Trivia
+------
+
+* Like other fluids, zephyrean aerotheum produces dripping particles. However,
+  these particles form on top of blocks above the fluid, and 'fall' upwards.

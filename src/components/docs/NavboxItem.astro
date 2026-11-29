@@ -1,5 +1,5 @@
 ---
-import { findImage } from '../../mods/define.ts';
+import { findImage, getDocsPageHref } from '../../mods/define.ts';
 import type { DocNavItem } from '../../mods/types.ts';
 import NavboxIcon from './NavboxIcon.astro';
 import NavboxLink from './NavboxLink.astro';
@@ -15,7 +15,7 @@ const subitems = item.subitems ?? [];
 
 const title = item.title ?? item.item?.name ?? '';
 
-const href = item.url !== undefined ? `/docs/${path}/${item.url}` : item.item?.href;
+const href = item.url !== undefined ? getDocsPageHref(path, item.url) : item.item?.href;
 
 const icon =
   item.item !== undefined

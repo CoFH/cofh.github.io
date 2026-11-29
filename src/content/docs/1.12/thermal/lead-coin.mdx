@@ -1,0 +1,31 @@
+---
+title: Lead Coin
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCompactorCoin from '@/mods/1.12/thermal-expansion/recipes/compactor-coin.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
+export const subject = [tf.leadCoin];
+
+<PageImage images={[{ item: tf.leadCoin }]} />
+
+
+**Lead coins** are materials made of [lead](../lead-ingot/) that can be used as
+fuel in a [numismatic dynamo](../numismatic-dynamo/).
+
+
+Obtaining
+---------
+
+### Numismatic Press
+<RecipeTable recipes={[teCompactorCoin.leadCoin]} noResult />
+
+
+Usage
+-----
+
+### Numismatic Dynamo fuel
+When used as fuel in a [numismatic dynamo](../numismatic-dynamo/), lead coins
+yield 40,000 RF each.

@@ -1,0 +1,217 @@
+---
+title: Magma Crucible
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import augments from '@/mods/1.12/thermal-expansion/augments.ts';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import teCrucible, { crucible } from '@/mods/1.12/thermal-expansion/recipes/crucible.ts';
+
+export const subject = [te.magmaCrucible, crucible];
+
+<PageImage images={[{ item: te.magmaCrucible }]} />
+
+> Yes, it can make lava. You monster.
+
+
+A **magma crucible**, or **crucible** for short, is a [machine](../machines/)
+that melts items into fluids.
+
+
+Obtaining
+---------
+
+A placed magma crucible can be instantly picked up by dismantling it with a
+[wrench](../../wrenches/). Its configuration is preserved in the item. It can
+also be mined using a [pickaxe](https://minecraft.wiki/w/Pickaxe), though
+this can be much slower.
+
+### Crafting
+<RecipeTable recipes={[teCrafting.magmaCrucible]} noResult />
+
+### Upgrading
+A magma crucible is initially at the lowest [tier](#tiers) (basic). It can be
+upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
+kits](../conversion-kits/).
+
+
+Usage
+-----
+
+### Placement
+When placed, a magma crucible faces the player. It can face any of the four
+cardinal directions, and can be rotated using a [wrench](../../wrenches/).
+
+### Processing
+When items are placed in a magma crucible's input slot, the machine will start
+consuming [Redstone Flux](/faq/#what-is-redstone-flux-rf) to process them. Every item
+requires a certain amount of energy to process. When enough energy has been
+consumed for an item, the input is consumed and the output is placed in the
+output tank.
+
+The speed at which a magma crucible processes items depends on how much energy
+it can use per tick. This in turn depends on how much power is being supplied,
+and on the machine's maximum power usage. A basic crucible has a maximum power
+usage of 40 RF/t. This can be increased by upgrading the machine to a higher
+[tier](#tiers), and by installing certain [augments](#augmentation).
+
+### Input and output
+Items and fluids can enter and exit a magma crucible through its sides. Every
+side of a crucible may correspond to its input slot, its output tank, or both at
+the same time.
+
+A magma crucible can automatically transfer fluids out of any sides that
+directly correspond to its output tank. This is called auto-output. It can also
+transfer items from adjacent inventories into any sides that directly correspond
+to its input slot. This is called auto-input. Auto-output and auto-input occur
+whenever the machine finishes processing an item. Auto-output also occurs every
+4 ticks (0.2 seconds). Auto-input also occurs every 32 ticks (1.6 seconds) if
+the machine is inactive.
+
+A basic magma crucible can automatically transfer up to 16 items and up to 1,000
+mB of fluid at a time. These amounts can be increased by upgrading the machine
+to a higher [tier](#tiers).
+
+Which sides correspond to which slots/tanks and whether auto-output and
+auto-input are enabled can be configured using the Configuration tab in the
+machine's GUI.
+
+### Redstone control
+A magma crucible ignores [redstone](https://minecraft.wiki/w/Redstone_mechanics)
+signals by default. It can be configured to work only when powered or unpowered
+using the Redstone Control tab in the machine's GUI.
+
+### Security
+A magma crucible can have a [signalum security lock](../signalum-security-lock/)
+installed to restrict who can access it.
+
+### Redprints
+A magma crucible's configuration can be saved on a [redprint](../redprint/) to
+be copied to other crucibles.
+
+### Light source
+When a magma crucible is active, it emits a light level of 14.
+
+
+Tiers
+-----
+
+Magma crucibles come in five [tiers](../tiers/).
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Tier</th>
+        <th>Max. power usage</th>
+        <th>Augment slots</th>
+        <th>Max. items per auto-transfer</th>
+        <th>Max. fluid per auto-transfer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Basic</td>
+        <td>40 RF/t</td>
+        <td>0</td>
+        <td>16</td>
+        <td>1,000 mB</td>
+      </tr>
+      <tr>
+        <td>Hardened</td>
+        <td>60 RF/t</td>
+        <td>1</td>
+        <td>16</td>
+        <td>1,000 mB</td>
+      </tr>
+      <tr>
+        <td>Reinforced</td>
+        <td>80 RF/t</td>
+        <td>2</td>
+        <td>28</td>
+        <td>3,000 mB</td>
+      </tr>
+      <tr>
+        <td>Signalum</td>
+        <td>100 RF/t</td>
+        <td>3</td>
+        <td>44</td>
+        <td>6,000 mB</td>
+      </tr>
+      <tr>
+        <td>Resonant</td>
+        <td>120 RF/t</td>
+        <td>4</td>
+        <td>64</td>
+        <td>10,000 mB</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+Augmentation
+------------
+
+A magma crucible can have [augments](../augments/) installed to improve
+certain properties or to change how it works. The amount of augments that can be
+installed depends on the machine's [tier](#tiers). A basic crucible cannot be
+augmented.
+
+Augments can be installed in the Augmentation tab in a crucible's GUI.
+
+<AugmentTable
+  augments={[
+    augments.machinePower,
+    augments.machineCrucibleLava,
+  ]}
+/>
+
+
+Recipes
+-------
+
+<RecipeTable
+  recipes={[
+    teCrucible.lava.cobblestone,
+    teCrucible.lava.stone,
+    teCrucible.lava.granite,
+    teCrucible.lava.polishedGranite,
+    teCrucible.lava.diorite,
+    teCrucible.lava.polishedDiorite,
+    teCrucible.lava.andesite,
+    teCrucible.lava.polishedAndesite,
+    teCrucible.lava.obsidian,
+    teCrucible.lava.netherrack,
+    teCrucible.lava.magmaBlock,
+    teCrucible.water.snowball,
+    teCrucible.water.snow,
+    teCrucible.water.ice,
+    teCrucible.destabilizedRedstone.redstone,
+    teCrucible.destabilizedRedstone.block,
+    teCrucible.destabilizedRedstone.clathrate,
+    teCrucible.fluidOreProcessing.destabilizedRedstoneOre,
+    teCrucible.energizedGlowstone.glowstoneDust,
+    teCrucible.energizedGlowstone.block,
+    teCrucible.energizedGlowstone.clathrate,
+    teCrucible.fluidOreProcessing.energizedNetherrack,
+    teCrucible.resonantEnder,
+    teCrucible.resonantEnderFromClathrate,
+    teCrucible.fluidOreProcessing.resonantEndStone,
+    teCrucible.blazingPyrotheum,
+    teCrucible.gelidCryotheum,
+    teCrucible.zephyreanAerotheum,
+    teCrucible.tectonicPetrotheum,
+    teCrucible.liquifactedCoal,
+    teCrucible.crudeOilFromBitumen,
+    teCrucible.fluidOreProcessing.oilSand,
+    teCrucible.fluidOreProcessing.oilShale,
+    teCrucible.biocrude.pulpedBiomass,
+    teCrucible.biocrude.richBiomass,
+    teCrucible.biocrude.pulpedBioblend,
+    teCrucible.biocrude.richBioblend,
+  ]}
+/>

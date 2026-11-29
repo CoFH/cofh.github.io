@@ -190,6 +190,7 @@ export interface ModListVersion {
 
 export interface ModListSection {
   title: string;
+  docsFolder?: string;
   mods: ModListMod[];
 }
 

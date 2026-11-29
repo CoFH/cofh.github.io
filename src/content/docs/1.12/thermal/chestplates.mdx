@@ -1,0 +1,234 @@
+---
+title: Chestplates
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [
+  tf.copperChestplate,
+  tf.tinChestplate,
+  tf.silverChestplate,
+  tf.leadChestplate,
+  tf.aluminumChestplate,
+  tf.nickelChestplate,
+  tf.platinumChestplate,
+  tf.steelChestplate,
+  tf.electrumChestplate,
+  tf.invarChestplate,
+  tf.bronzeChestplate,
+  tf.constantanChestplate,
+];
+
+<PageImage
+  images={[
+    { item: tf.copperChestplate },
+    { item: tf.tinChestplate },
+    { item: tf.silverChestplate },
+    { item: tf.leadChestplate },
+    { item: tf.aluminumChestplate },
+    { item: tf.nickelChestplate },
+    { item: tf.platinumChestplate },
+    { item: tf.steelChestplate },
+    { item: tf.electrumChestplate },
+    { item: tf.invarChestplate },
+    { item: tf.bronzeChestplate },
+    { item: tf.constantanChestplate },
+  ]}
+/>
+
+
+**[Chestplates](https://minecraft.wiki/w/Chestplate)** are a type of
+[armor](https://minecraft.wiki/w/Armor) in vanilla Minecraft. [Thermal
+Foundation](../../thermal-foundation/) adds a set of chestplates made of various
+metals.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.copperChestplate,
+    tfCrafting.tinChestplate,
+    tfCrafting.silverChestplate,
+    tfCrafting.leadChestplate,
+    tfCrafting.aluminumChestplate,
+    tfCrafting.nickelChestplate,
+    tfCrafting.platinumChestplate,
+    tfCrafting.steelChestplate,
+    tfCrafting.electrumChestplate,
+    tfCrafting.invarChestplate,
+    tfCrafting.bronzeChestplate,
+    tfCrafting.constantanChestplate,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Comparison
+{/*
+durability = mat.durability * 16
+defense = mat.reductionAmounts[2]
+*/}
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Material</th>
+        <th>Durability</th>
+        <th>Defense</th>
+        <th>Toughness</th>
+        <th>Enchantability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Leather</td>
+        <td>80</td>
+        <td>3</td>
+        <td></td>
+        <td>15</td>
+      </tr>
+      <tr>
+        <td>Chain</td>
+        <td>240</td>
+        <td>5</td>
+        <td></td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>Iron</td>
+        <td>240</td>
+        <td>6</td>
+        <td></td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Gold</td>
+        <td>112</td>
+        <td>5</td>
+        <td></td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>Diamond</td>
+        <td>528</td>
+        <td>8</td>
+        <td>2</td>
+        <td>10</td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td>Copper</td>
+        <td>160</td>
+        <td>3</td>
+        <td></td>
+        <td>8</td>
+      </tr>
+      <tr>
+        <td>Tin</td>
+        <td>128</td>
+        <td>4</td>
+        <td></td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Silver</td>
+        <td>128</td>
+        <td>4</td>
+        <td></td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>Lead</td>
+        <td>192</td>
+        <td>5</td>
+        <td></td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Aluminum</td>
+        <td>192</td>
+        <td>4</td>
+        <td></td>
+        <td>14</td>
+      </tr>
+      <tr>
+        <td>Nickel</td>
+        <td>240</td>
+        <td>5</td>
+        <td></td>
+        <td>18</td>
+      </tr>
+      <tr>
+        <td>Platinum</td>
+        <td>560</td>
+        <td>8</td>
+        <td>2</td>
+        <td>16</td>
+      </tr>
+      <tr>
+        <td>Steel</td>
+        <td>352</td>
+        <td>7</td>
+        <td>1</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Electrum</td>
+        <td>128</td>
+        <td>4</td>
+        <td></td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>Invar</td>
+        <td>336</td>
+        <td>7</td>
+        <td>1</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>Bronze</td>
+        <td>288</td>
+        <td>6</td>
+        <td>1</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Constantan</td>
+        <td>208</td>
+        <td>4</td>
+        <td></td>
+        <td>12</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### Induction Smelter ingredient
+<RecipeTable
+  recipes={[
+    teSmelter.recycling.copperChestplate,
+    teSmelter.recycling.tinChestplate,
+    teSmelter.recycling.silverChestplate,
+    teSmelter.recycling.leadChestplate,
+    teSmelter.recycling.aluminumChestplate,
+    teSmelter.recycling.nickelChestplate,
+    teSmelter.recycling.platinumChestplate,
+    teSmelter.recycling.steelChestplate,
+    teSmelter.recycling.electrumChestplate,
+    teSmelter.recycling.invarChestplate,
+    teSmelter.recycling.bronzeChestplate,
+    teSmelter.recycling.constantanChestplate,
+  ]}
+/>

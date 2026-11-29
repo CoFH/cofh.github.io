@@ -1,7 +1,7 @@
 ---
 import { type CollectionEntry, getCollection } from 'astro:content';
 
-import { getDocsHref, getDocsSections, getModsHref } from '../../lib/mods.ts';
+import { getDocsSections, getModOverviewHref, getModsHref } from '../../lib/mods.ts';
 import modList from '../../mods/mod-list.ts';
 import type { ModListMod, ModListVersion } from '../../mods/types.ts';
 import Icon from '../Icon.astro';
@@ -9,10 +9,12 @@ import Icon from '../Icon.astro';
 interface Props {
   page: CollectionEntry<'docs'>;
   version: ModListVersion;
-  mod: ModListMod | undefined;
+  mods: ModListMod[];
 }
 
-const { page, version, mod } = Astro.props;
+const { page, version, mods } = Astro.props;
+
+const mod = mods.at(0);
 
 const entries = await getCollection('docs');
 
@@ -102,7 +104,7 @@ const folderPages = pagePath.slice(1, -1).map((folder, index) => {
             {mod.title}
           </span>
         ) : (
-          <a class="btn btn-sm btn-quiet" href={getDocsHref(version, mod)}>
+          <a class="btn btn-sm btn-quiet" href={getModOverviewHref(version, mod)}>
             {mod.title}
           </a>
         )}
@@ -126,10 +128,10 @@ const folderPages = pagePath.slice(1, -1).map((folder, index) => {
 
               {section.mods.map((sectionMod) => (
                 <a
-                  href={getDocsHref(version, sectionMod)}
-                  aria-current={sectionMod.slug === mod.slug ? 'true' : undefined}
+                  href={getModOverviewHref(version, sectionMod)}
+                  aria-current={mods.includes(sectionMod) ? 'true' : undefined}
                 >
-                  <span class="check">{sectionMod.slug === mod.slug && <Icon name="check" />}</span>
+                  <span class="check">{mods.includes(sectionMod) && <Icon name="check" />}</span>
                   <span>{sectionMod.title}</span>
                 </a>
               ))}

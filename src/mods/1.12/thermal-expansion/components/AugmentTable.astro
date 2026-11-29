@@ -1,4 +1,5 @@
 ---
+import { getDocsPageHref } from '../../../define.ts';
 import type { Augment } from '../../../types.ts';
 import GameImage from '../../../../components/docs/GameImage.astro';
 
@@ -15,7 +16,7 @@ if (missingIndex !== -1) {
 
 const rows = Astro.props.augments.map((augment) => ({
   augment,
-  url: `/docs/1.12/thermal-expansion/${augment.url}`,
+  url: getDocsPageHref('1.12/thermal-expansion', augment.url),
 }));
 
 const showSpecializations = rows.filter(({ augment }) => augment.specialization).length > 1;

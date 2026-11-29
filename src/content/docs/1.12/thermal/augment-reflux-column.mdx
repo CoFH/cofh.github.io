@@ -1,0 +1,40 @@
+---
+title: 'Augment: Reflux Column'
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [te.augmentRefluxColumn];
+
+<PageImage images={[{ item: te.augmentRefluxColumn }]} />
+
+A **reflux column** is an [augment](../augments/) that increases the
+conversion efficiency of a [fractionating still](../fractionating-still/)
+that processes fossil fuels.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[teCrafting.augmentRefluxColumn]} noResult />
+
+
+Usage
+-----
+
+### Installation
+A reflux column can be installed in the Augmentation tab in a [fractionating
+still](../fractionating-still/)'s GUI. It is a specialization that cannot be
+installed together with other specialization augments.
+
+### Effects
+A [fractionating still](../fractionating-still/) with a reflux column installed
+produces an additional 50 mB of the produced fluid per operation when processing
+fossil fuels ([liquifacted coal](../liquifacted-coal/), [crude
+oil](../crude-oil/) and [naphtha](../naphtha/)). Other fluids are processed as
+usual. However, the amount of energy required per operation is increased by
+100%.

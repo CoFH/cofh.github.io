@@ -1,0 +1,68 @@
+---
+title: Fluxed Phyto-Gro
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tcCrafting from '@/mods/1.12/thermal-cultivation/recipes/crafting.ts';
+import teCharger from '@/mods/1.12/thermal-expansion/recipes/charger.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import teInsolatorTree from '@/mods/1.12/thermal-expansion/recipes/insolator-tree.ts';
+import teInsolator from '@/mods/1.12/thermal-expansion/recipes/insolator.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
+export const subject = [tf.fluxedPhytoGro];
+
+<PageImage images={[{ item: tf.fluxedPhytoGro }]} />
+
+
+**Fluxed Phyto-Gro** is a type of fertilizer. It is the strongest of its kind,
+surpassing the [regular](../phyto-gro/) and [rich](../rich-phyto-gro/)
+versions.
+
+
+Obtaining
+---------
+
+### Energetic Infuser
+<RecipeTable recipes={[teCharger.fluxedPhytoGro]} noResult />
+
+
+Usage
+-----
+
+### Fertilizer
+When used on blocks, fluxed Phyto-Gro grows plants like [bone
+meal](https://minecraft.wiki/w/Bone_Meal), but in a 7x7 area.
+
+### Crafting ingredient
+<RecipeTable recipes={[teCrafting.augmentMonocultureCycle, tcCrafting.wateringCan4]} />
+
+### Phytogenic Insolator ingredient
+<RecipeTable
+  recipes={[
+    teInsolator.beetrootFluxed,
+    teInsolator.cactusFluxed,
+    teInsolator.carrotFluxed,
+    teInsolator.cocoaBeansFluxed,
+    teInsolator.flowerFluxed,
+    teInsolator.tallFlowerFluxed,
+    teInsolator.lilyPadFluxed,
+    teInsolator.melonFluxed,
+    teInsolator.potatoFluxed,
+    teInsolator.pumpkinFluxed,
+    teInsolator.sugarCanesFluxed,
+    teInsolator.vinesFluxed,
+    teInsolator.wheatFluxed,
+    teInsolator.mushroomFluxed,
+    teInsolator.netherWartFluxed,
+    teInsolator.chorusFruitFluxed,
+  ]}
+/>
+
+### Sapling Infuser ingredient
+<RecipeTable recipes={[teInsolatorTree.woodFluxed]} />
+
+### Arboreal Extractor
+When fluxed Phyto-Gro is used in an [arboreal
+extractor](../arboreal-extractor/), it produces four times as much fluid.

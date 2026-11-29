@@ -1,0 +1,186 @@
+---
+title: Energy Cell
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [
+  te.energyCellFrame,
+  te.energyCell0,
+  te.energyCell1,
+  te.energyCell2,
+  te.energyCell3,
+  te.energyCell4,
+  te.energyCellCreative,
+];
+
+<PageImage
+  images={[
+    { item: te.energyCell0 },
+    { item: te.energyCell1 },
+    { item: te.energyCell2 },
+    { item: te.energyCell3 },
+    { item: te.energyCell4 },
+    { item: te.energyCellCreative },
+  ]}
+/>
+
+An **energy cell** is a block that stores a large amount of [Redstone
+Flux](/faq/#what-is-redstone-flux-rf).
+
+
+Obtaining
+---------
+
+A placed energy cell can be instantly picked up by dismantling it with a
+[wrench](../../wrenches/). Its stored energy and configuration are preserved in
+the item. It can also be mined using a
+[pickaxe](https://minecraft.wiki/w/Pickaxe), though this can be much
+slower.
+
+### Crafting
+<RecipeTable recipes={[teCrafting.energyCellFrame, teCrafting.energyCell0]} />
+
+### Upgrading
+An energy cell is initially at the lowest [tier](#tiers) (basic). It can be
+upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
+kits](../conversion-kits/).
+
+
+Usage
+-----
+
+### Placement
+When placed, an energy cell faces the player. It can face any of the four
+cardinal directions, and can be rotated using a [wrench](../../wrenches/).
+
+The front of an energy cell displays roughly how full it is.
+
+### Input and output
+A placed energy cell can receive and emit [Redstone Flux](/faq/#what-is-redstone-flux-rf)
+through its sides. Which sides can receive or emit energy (or do neither) can be
+configured using the Configuration tab in the energy cell's GUI.
+
+The amount of energy that an energy cell can receive and emit per tick can be
+configured in its GUI. A basic energy cell has a maximum transfer rate of 1,000
+RF/t. This can be increased by upgrading the energy cell to a higher
+[tier](#tiers).
+
+When an energy cell is upgraded, or a [redprint](../redprint/)'s contents are
+copied onto it, the configured transmission rates scale with its tier.
+
+### Item form
+An energy cell in item form can be charged with [Redstone
+Flux](/faq/#what-is-redstone-flux-rf) using an [energetic
+infuser](../energetic-infuser/), a [flux capacitor](../flux-capacitor/) or
+similar. It can be placed in
+[machines](../machines/) or [enervation dynamos](../enervation-dynamo/) to
+provide them with energy.
+
+An energy cell item can be charged and discharged at the same rates it can
+receive and emit energy when placed.
+
+An energy cell item can store more energy than a [flux
+capacitor](../flux-capacitor/), but cannot charge items in a player's
+inventory.
+
+### Redstone control
+A placed energy cell ignores
+[redstone](https://minecraft.wiki/w/Redstone_mechanics) signals by default. It
+can be configured to emit energy only when powered or unpowered using the
+Redstone Control tab in the energy cell's GUI.
+
+### Security
+A placed energy cell can have a [signalum security
+lock](../signalum-security-lock/) installed to restrict who can access it.
+
+### Enchantments
+An energy cell can be enchanted with [Holding](../../cofh-core/holding/) to increase its
+capacity.
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Holding level</th><th>Capacity multiplier</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>I</td><td>× 1.5</td></tr>
+      <tr><td>II</td><td>× 2</td></tr>
+      <tr><td>III</td><td>× 2.5</td></tr>
+      <tr><td>IV</td><td>× 3</td></tr>
+    </tbody>
+  </table>
+</div>
+
+### Redprints
+An energy cell's configuration can be saved on a [redprint](../redprint/) to be
+copied to other energy cells.
+
+### Light source
+A placed energy cell that is holding [Redstone Flux](/faq/#what-is-redstone-flux-rf) emits
+a light level of between 1 and 8, depending on how full it is.
+
+### Redstone comparators
+When placed next to an energy cell, a [redstone
+comparator](https://minecraft.wiki/w/Redstone_Comparator) emits a signal
+strength of between 0 and 15, depending on how full the energy cell is.
+
+
+Tiers
+-----
+
+Energy cells come in six [tiers](../tiers/).
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Tier</th>
+        <th>Capacity</th>
+        <th>Max. transfer rate</th>
+        <th>Note</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Basic</td>
+        <td>2,000,000 RF</td>
+        <td>1,000 RF/t</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Hardened</td>
+        <td>8,000,000 RF</td>
+        <td>4,000 RF/t</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Reinforced</td>
+        <td>18,000,000 RF</td>
+        <td>9,000 RF/t</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Signalum</td>
+        <td>32,000,000 RF</td>
+        <td>16,000 RF/t</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Resonant</td>
+        <td>50,000,000 RF</td>
+        <td>25,000 RF/t</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Creative</td>
+        <td>N/A</td>
+        <td>25,000 RF/t</td>
+        <td>Provides an unlimited amount of energy.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

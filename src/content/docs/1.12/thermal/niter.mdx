@@ -1,0 +1,76 @@
+---
+title: Niter
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCentrifuge from '@/mods/1.12/thermal-expansion/recipes/centrifuge.ts';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tf.niter];
+
+<PageImage images={[{ item: tf.niter }]} />
+
+
+**Niter** is a byproduct of processing
+[sandstone](https://minecraft.wiki/w/Sandstone) or [blitz rods](../blitz-rod/)
+in a [pulverizer](../pulverizer/). It can be used to craft
+[gunpowder](https://minecraft.wiki/w/Gunpowder), [aerotheum
+dust](../aerotheum-dust/) and [Phyto-Gro](../phyto-gro/).
+
+
+Obtaining
+---------
+
+### Pulverizer
+<RecipeTable
+  recipes={[
+    tePulverizer.recycling.sandstone,
+    tePulverizer.recycling.sandstoneSlab,
+    tePulverizer.recycling.sandstoneStairs,
+    tePulverizer.recycling.redSandstone,
+    tePulverizer.recycling.redSandstoneSlab,
+    tePulverizer.recycling.redSandstoneStairs,
+    tePulverizer.blitzPowder,
+  ]}
+  noResult
+/>
+
+### Mob drops
+A [blitz](../blitz/) may drop up to two pieces of niter when killed by a
+player.
+
+### Centrifugal Separator
+<RecipeTable recipes={[teCentrifuge.aerotheumDust]} noResult />
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.gunpowderUsingCoal,
+    tfCrafting.gunpowderUsingCharcoal,
+    tfCrafting.aerotheumDust,
+    tfCrafting.phytoGroUsingSawdust,
+    tfCrafting.phytoGroUsingCharcoal,
+    tfCrafting.richPhytoGroUsingSawdust,
+    tfCrafting.richPhytoGroUsingCharcoal,
+  ]}
+/>
+
+### Fluid Transposer ingredient
+<RecipeTable recipes={[teTransposerFill.blitzPowder]} />
+
+
+Trivia
+------
+
+* Niter is internally registered as "saltpeter dust".
+* In real life, [niter](https://en.wikipedia.org/wiki/Niter) is the mineral form
+  of [potassium nitrate](https://en.wikipedia.org/wiki/Potassium_nitrate), also
+  known as saltpeter.

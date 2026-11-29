@@ -1,4 +1,5 @@
 ---
+import { getDocsPageHref } from '../../mods/define.ts';
 import type { DocNavGroup } from '../../mods/types.ts';
 import NavboxItem from './NavboxItem.astro';
 import NavboxLink from './NavboxLink.astro';
@@ -17,7 +18,7 @@ const items = group.items ?? [];
   {group.title !== undefined && (
     <th class="group-title">
       {group.url !== undefined ? (
-        <NavboxLink href={`/docs/${path}/${group.url}`} text={group.title} icon={undefined} />
+        <NavboxLink href={getDocsPageHref(path, group.url)} text={group.title} icon={undefined} />
       ) : (
         group.title
       )}

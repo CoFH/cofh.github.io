@@ -1,0 +1,143 @@
+---
+title: Platinum Ingot
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCompactorCoin from '@/mods/1.12/thermal-expansion/recipes/compactor-coin.ts';
+import teCompactorGear from '@/mods/1.12/thermal-expansion/recipes/compactor-gear.ts';
+import teCompactor from '@/mods/1.12/thermal-expansion/recipes/compactor.ts';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teRedstoneFurnace from '@/mods/1.12/thermal-expansion/recipes/redstone-furnace.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+import tfSmelting from '@/mods/1.12/thermal-foundation/recipes/smelting.ts';
+
+export const subject = [tf.platinumIngot];
+
+<PageImage images={[{ item: tf.platinumIngot }]} />
+
+
+**Platinum ingots** are raw materials obtained from [nickel
+ore](../nickel-ore/). They can also be obtained from [platinum
+ore](../platinum-ore/) and [iridium ore](../iridium-ore/), but those ores
+don't generate in the world by default.
+
+
+Obtaining
+---------
+
+Platinum can be obtained by processing [nickel ore](../nickel-ore/) in a
+[pulverizer](../pulverizer/), or in an [induction
+smelter](../induction-smelter/) with [cinnabar](../cinnabar/).
+
+### Smelting
+<RecipeTable
+  recipes={[
+    tfSmelting.platinumIngotFromDust,
+    tfSmelting.oreProcessing.platinum,
+  ]}
+  noResult
+/>
+
+### Redstone Furnace
+<RecipeTable recipes={[teRedstoneFurnace.platinumIngotFromDust]} noResult />
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.pyrotheum.pulverizedPlatinum,
+    tfCrafting.platinumIngot.nuggets,
+    tfCrafting.platinumIngot.block,
+    tfCrafting.pyrotheum.platinumOre,
+    tfCrafting.petrotheumPyrotheum.platinumOre,
+  ]}
+  noResult
+/>
+
+### Induction Smelter
+<RecipeTable
+  recipes={[
+    teSmelter.oreProcessingCinnabar.nickel,
+    teSmelter.dustSmelting.platinum,
+    teSmelter.oreProcessing.platinum,
+    teSmelter.oreProcessingRichSlag.platinum,
+    teSmelter.oreProcessingCinnabar.platinum,
+    teSmelter.oreProcessingCinnabar.iridium,
+    teSmelter.recycling.platinumGear,
+    teSmelter.recycling.platinumPlate,
+    teSmelter.recycling.platinumPickaxe,
+    teSmelter.recycling.platinumShovel,
+    teSmelter.recycling.platinumAxe,
+    teSmelter.recycling.platinumHoe,
+    teSmelter.recycling.platinumFishingRod,
+    teSmelter.recycling.platinumShears,
+    teSmelter.recycling.platinumHammer,
+    teSmelter.recycling.platinumExcavator,
+    teSmelter.recycling.platinumSickle,
+    teSmelter.recycling.platinumSword,
+    teSmelter.recycling.platinumReinforcedBow,
+    teSmelter.recycling.platinumShield,
+    teSmelter.recycling.platinumHelmet,
+    teSmelter.recycling.platinumChestplate,
+    teSmelter.recycling.platinumLeggings,
+    teSmelter.recycling.platinumBoots,
+    teSmelter.recycling.platinumHorseArmor,
+  ]}
+  noResult
+/>
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.petrotheum.platinumIngot,
+    tfCrafting.platinumNugget,
+    tfCrafting.platinumGear,
+    tfCrafting.blockOfPlatinum,
+    tfCrafting.platinumPickaxe,
+    tfCrafting.platinumShovel,
+    tfCrafting.platinumAxe,
+    tfCrafting.platinumHoe,
+    tfCrafting.platinumFishingRod,
+    tfCrafting.platinumShears,
+    tfCrafting.platinumHammer,
+    tfCrafting.platinumExcavator,
+    tfCrafting.platinumSickle,
+    tfCrafting.platinumSword,
+    tfCrafting.platinumReinforcedBow,
+    tfCrafting.platinumShield,
+    tfCrafting.platinumHelmet,
+    tfCrafting.platinumChestplate,
+    tfCrafting.platinumLeggings,
+    tfCrafting.platinumBoots,
+    tfCrafting.platinumHorseArmor,
+  ]}
+/>
+
+### Pulverizer ingredient
+<RecipeTable recipes={[tePulverizer.pulverizedPlatinum]} />
+
+### Compactor ingredient
+<RecipeTable recipes={[teCompactor.platinumPlate]} />
+
+### Numismatic Press ingredient
+<RecipeTable recipes={[teCompactorCoin.platinumCoin]} />
+
+### Gearworking Die ingredient
+<RecipeTable recipes={[teCompactorGear.platinumGear]} />
+
+
+Trivia
+------
+
+* If [Tinkers'
+  Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is
+  installed, platinum can be molten down in a smeltery. Molten platinum can also
+  be mixed with molten [lead](../lead-ingot/) and [resonant
+  ender](../resonant-ender/) to make molten
+  [enderium](../enderium-ingot/).

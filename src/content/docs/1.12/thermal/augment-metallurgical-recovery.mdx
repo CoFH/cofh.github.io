@@ -1,0 +1,66 @@
+---
+title: 'Augment: Metallurgical Recovery'
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [te.augmentMetallurgicalRecovery];
+
+<PageImage images={[{ item: te.augmentMetallurgicalRecovery }]} />
+
+A **metallurgical recovery** [augment](../augments/) provides a chance for an
+[induction smelter](../induction-smelter/) to not consume metallurgical fluxes
+like [sand](https://minecraft.wiki/w/Sand) and [rich slag](../rich-slag/).
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[teCrafting.augmentMetallurgicalRecovery]} noResult />
+
+
+Usage
+-----
+
+### Installation
+A metallurgical recovery augment can be installed in the Augmentation tab in an
+[induction smelter](../induction-smelter/)'s GUI. It can be installed
+multiple times, stacking its effects.
+
+### Effects
+Installed metallurgical recovery augments provide a chance for an [induction
+smelter](../induction-smelter/) to not consume a metallurgical flux after an
+operation. However, they also increase the amount of energy required per
+operation.
+
+Metallurgical fluxes are items that are commonly used in smelter recipes:
+[sand](https://minecraft.wiki/w/Sand), [soul
+sand](https://minecraft.wiki/w/Soul_Sand), [rich slag](../rich-slag/) and
+[cinnabar](../cinnabar/).
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Installed amount</th><th>Flux reuse chance</th><th>Energy increase</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>15%</td><td>+ 15%</td></tr>
+      <tr><td>2</td><td>30%</td><td>+ 30%</td></tr>
+      <tr><td>3</td><td>45%</td><td>+ 45%</td></tr>
+      <tr><td>4</td><td>60%</td><td>+ 60%</td></tr>
+      <tr><td>5</td><td>75%</td><td>+ 75%</td></tr>
+      <tr><td>6</td><td>90%</td><td>+ 90%</td></tr>
+      <tr><td>7</td><td>95%</td><td>+ 105%</td></tr>
+      <tr><td>8</td><td>95%</td><td>+ 120%</td></tr>
+      <tr><td>9</td><td>95%</td><td>+ 135%</td></tr>
+    </tbody>
+  </table>
+</div>
+
+If metallurgical recovery augments are installed together with other augments
+that increase the amount of energy required per operation, their energy increase
+percentages are added together before being applied to the amount of energy.

@@ -1,0 +1,69 @@
+---
+title: 'Augment: Pyrolytic Conversion'
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import teRedstoneFurnacePyrolysis, { redstoneFurnacePyrolysis } from '@/mods/1.12/thermal-expansion/recipes/redstone-furnace-pyrolysis.ts';
+
+export const subject = [te.augmentPyrolyticConversion, redstoneFurnacePyrolysis];
+
+<PageImage images={[{ item: te.augmentPyrolyticConversion }]} />
+
+A **pyrolytic conversion** [augment](../augments/) allows for a [redstone
+furnace](../redstone-furnace/) to process various plant-based materials into
+[charcoal](https://minecraft.wiki/w/Charcoal), and
+[coal](https://minecraft.wiki/w/Coal) into [coal coke](../coal-coke/), with
+[creosote oil](../creosote-oil/) as a byproduct.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[teCrafting.augmentPyrolyticConversion]} noResult />
+
+
+Usage
+-----
+
+### Installation
+A pyrolytic conversion augment can be installed in the Augmentation tab in a
+[redstone furnace](../redstone-furnace/)'s GUI. It is a specialization that
+cannot be installed together with other specialization augments.
+
+### Effects
+An installed pyrolytic conversion augment replaces a [redstone
+furnace](../redstone-furnace/)'s recipe set with [its own](#recipes). This
+recipe set consists of processing various plant-based materials into
+[charcoal](https://minecraft.wiki/w/Charcoal), and
+[coal](https://minecraft.wiki/w/Coal) into [coal coke](../coal-coke/). The
+redstone furnace also gains the ability to produce [creosote
+oil](../creosote-oil/) as a byproduct.
+
+However, an installed pyrolytic conversion augment decreases a redstone
+furnace's maximum power usage by a factor of 10, thereby greatly reducing its
+processing speed. It also increases the amount of energy required per operation
+by 50%. Note that the recipes listed below already account for this.
+
+If pyrolytic conversion is installed together with other augments that increase
+the amount of energy required per operation, their energy increase percentages
+are added together before being applied to the amount of energy.
+
+
+Recipes
+-------
+
+<RecipeTable
+  recipes={[
+    teRedstoneFurnacePyrolysis.coalCoke,
+    teRedstoneFurnacePyrolysis.blockOfCoalCoke,
+    teRedstoneFurnacePyrolysis.charcoal.wood,
+    teRedstoneFurnacePyrolysis.charcoal.hayBale,
+    teRedstoneFurnacePyrolysis.charcoal.cactus,
+    teRedstoneFurnacePyrolysis.charcoal.sugarCanes,
+    teRedstoneFurnacePyrolysis.charcoal.sawdust,
+  ]}
+/>

@@ -1,0 +1,54 @@
+---
+title: Seed Oil
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teTransposerEmpty from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
+export const subject = [tfFluids.seedOil, tf.seedOilBucket];
+
+<PageImage images={[{ item: tfFluids.seedOil }]} />
+
+**Seed oil** is a fluid obtained from various kinds of seeds. It can be used to
+turn [pulped biomass](../pulped-biomass/) into [rich biomass](../rich-biomass/)
+and [pulped bioblend](../pulped-bioblend/) into [rich
+bioblend](../rich-bioblend/). It can also be used as fuel in a [compression
+dynamo](../compression-dynamo/).
+
+
+Obtaining
+---------
+
+### Fluid Transposer
+<RecipeTable
+  recipes={[
+    teTransposerEmpty.seedOil.seeds,
+    teTransposerEmpty.seedOil.beetrootSeeds,
+    teTransposerEmpty.seedOil.pumpkinSeeds,
+    teTransposerEmpty.seedOil.melonSeeds,
+    teTransposerEmpty.seedOilBucket,
+  ]}
+/>
+
+
+Usage
+-----
+
+Seed oil cannot be placed as a block.
+
+### Fluid Transposer ingredient
+<RecipeTable
+  recipes={[
+    teTransposerFill.seedOilBucket,
+    teTransposerFill.richBiomass,
+    teTransposerFill.richBioblend,
+  ]}
+/>
+
+### Compression Dynamo fuel
+When used as fuel in a [compression dynamo](../compression-dynamo/), a bucket of
+seed oil yields 80,000 RF.

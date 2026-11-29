@@ -1,0 +1,31 @@
+---
+title: Iron Coin
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCompactorCoin from '@/mods/1.12/thermal-expansion/recipes/compactor-coin.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
+export const subject = [tf.ironCoin];
+
+<PageImage images={[{ item: tf.ironCoin }]} />
+
+
+**Iron coins** are materials made of [iron](https://minecraft.wiki/w/Iron_Ingot)
+that can be used as fuel in a [numismatic dynamo](../numismatic-dynamo/).
+
+
+Obtaining
+---------
+
+### Numismatic Press
+<RecipeTable recipes={[teCompactorCoin.ironCoin]} noResult />
+
+
+Usage
+-----
+
+### Numismatic Dynamo fuel
+When used as fuel in a [numismatic dynamo](../numismatic-dynamo/), iron coins
+yield 30,000 RF each.

@@ -1,0 +1,77 @@
+---
+title: Phyto-Gro
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tcCrafting from '@/mods/1.12/thermal-cultivation/recipes/crafting.ts';
+import teInsolatorTree from '@/mods/1.12/thermal-expansion/recipes/insolator-tree.ts';
+import teInsolator from '@/mods/1.12/thermal-expansion/recipes/insolator.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tf.phytoGro];
+
+<PageImage images={[{ item: tf.phytoGro }]} />
+
+
+**Phyto-Gro** is a type of fertilizer. It is the weakest of its kind, being
+surpassed by the [rich](../rich-phyto-gro/) and
+[fluxed](../fluxed-phyto-gro/) versions.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.phytoGroUsingSawdust,
+    tfCrafting.phytoGroUsingCharcoal,
+  ]}
+  noResult
+/>
+
+
+Usage
+-----
+
+### Fertilizer
+When used on blocks, Phyto-Gro grows plants like [bone
+meal](https://minecraft.wiki/w/Bone_Meal), but in a 3x3 area.
+
+### Phytogenic Insolator ingredient
+<RecipeTable
+  recipes={[
+    teInsolator.beetroot,
+    teInsolator.cactus,
+    teInsolator.carrot,
+    teInsolator.cocoaBeans,
+    teInsolator.flower,
+    teInsolator.tallFlower,
+    teInsolator.lilyPad,
+    teInsolator.melon,
+    teInsolator.potato,
+    teInsolator.pumpkin,
+    teInsolator.sugarCanes,
+    teInsolator.vines,
+    teInsolator.wheat,
+    teInsolator.mushroom,
+    teInsolator.netherWart,
+    teInsolator.chorusFruit,
+  ]}
+/>
+
+### Sapling Infuser ingredient
+<RecipeTable recipes={[teInsolatorTree.wood]} />
+
+### Crafting ingredient
+<RecipeTable recipes={[tcCrafting.wateringCan2]} />
+
+### Fluid Transposer ingredient
+<RecipeTable recipes={[teTransposerFill.richPhytoGro]} />
+
+### Arboreal Extractor
+When Phyto-Gro is used in an [arboreal extractor](../arboreal-extractor/), it
+produces twice as much fluid.

@@ -1,0 +1,44 @@
+---
+title: Refined Fuel
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teRefinery from '@/mods/1.12/thermal-expansion/recipes/refinery.ts';
+import teTransposerEmpty from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
+export const subject = [tfFluids.refinedFuel, tf.refinedFuelBucket];
+
+<PageImage images={[{ item: tfFluids.refinedFuel }]} />
+
+
+**Refined fuel** is a fluid obtained by processing [naphtha](../naphtha/) in a
+[fractionating still](../fractionating-still/). It can be used as fuel in a
+[compression dynamo](../compression-dynamo/).
+
+
+Obtaining
+---------
+
+### Fractionating Still
+<RecipeTable recipes={[teRefinery.refinedFuel]} />
+
+### Fluid Transposer
+<RecipeTable recipes={[teTransposerEmpty.refinedFuelBucket]} />
+
+
+Usage
+-----
+
+Refined fuel cannot be placed as a block.
+
+### Fluid Transposer ingredient
+<RecipeTable recipes={[teTransposerFill.refinedFuelBucket]} />
+
+### Compression Dynamo fuel
+When used as fuel in a [compression dynamo](../compression-dynamo/), a bucket of
+refined fuel yields 1,500,000 RF, or 2,250,000 RF if [ignition
+plugs](../augment-ignition-plugs/) are installed.

@@ -1,0 +1,51 @@
+---
+title: 'Augment: Turbine Conversion'
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [te.augmentTurbineConversion];
+
+<PageImage images={[{ item: te.augmentTurbineConversion }]} />
+
+A **turbine conversion** is an [augment](../augments/) that changes a [steam
+dynamo](../steam-dynamo/) to work on [steam](../steam/) supplied from an
+external source.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[teCrafting.augmentTurbineConversion]} noResult />
+
+
+Usage
+-----
+
+### Installation
+A turbine conversion can be installed in the Augmentation tab in a [steam
+dynamo](../steam-dynamo/)'s GUI. It is a specialization that cannot be
+installed together with other specialization augments.
+
+### Effects
+A [steam dynamo](../steam-dynamo/) with a turbine conversion installed generates
+[Redstone Flux](/faq/#what-is-redstone-flux-rf) using [steam](../steam/) instead
+of [water](https://minecraft.wiki/w/Water) and solid fuel. It generates 2 RF of
+energy per mB of steam, regardless of other installed [augments](../augments/).
+
+When the dynamo is inactive, any steam stored inside gradually dissipates. This
+can cause energy loss when steam is being supplied while the dynamo is inactive.
+
+An installed turbine conversion quadruples the maximum power output of a steam
+dynamo.
+
+Generating energy using [boiler conversions](../augment-boiler-conversion/) and
+turbine conversions is usually more fuel efficient than using dynamos to
+generate energy directly, since a boiler conversion produces 1 mB of steam for
+each RF the dynamo would normally generate, and a turbine conversion generates 2
+RF per mB, doubling it. The exception is a compression dynamo using a powerful
+[coolant](../coolants/), which generates as much energy or more directly.

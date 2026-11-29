@@ -1,0 +1,256 @@
+---
+title: Reinforced Bows
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tfItemGroups from '@/mods/1.12/thermal-foundation/item-groups.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [
+  tf.stoneReinforcedBow,
+  tf.ironReinforcedBow,
+  tf.goldReinforcedBow,
+  tf.diamondReinforcedBow,
+  tf.copperReinforcedBow,
+  tf.tinReinforcedBow,
+  tf.silverReinforcedBow,
+  tf.leadReinforcedBow,
+  tf.aluminumReinforcedBow,
+  tf.nickelReinforcedBow,
+  tf.platinumReinforcedBow,
+  tf.steelReinforcedBow,
+  tf.electrumReinforcedBow,
+  tf.invarReinforcedBow,
+  tf.bronzeReinforcedBow,
+  tf.constantanReinforcedBow,
+  tfItemGroups.metalReinforcedBow,
+];
+
+<PageImage
+  images={[
+    { item: tf.stoneReinforcedBow },
+    { item: tf.ironReinforcedBow },
+    { item: tf.goldReinforcedBow },
+    { item: tf.diamondReinforcedBow },
+    { item: tf.copperReinforcedBow },
+    { item: tf.tinReinforcedBow },
+    { item: tf.silverReinforcedBow },
+    { item: tf.leadReinforcedBow },
+    { item: tf.aluminumReinforcedBow },
+    { item: tf.nickelReinforcedBow },
+    { item: tf.platinumReinforcedBow },
+    { item: tf.steelReinforcedBow },
+    { item: tf.electrumReinforcedBow },
+    { item: tf.invarReinforcedBow },
+    { item: tf.bronzeReinforcedBow },
+    { item: tf.constantanReinforcedBow },
+  ]}
+/>
+
+
+**[Bows](https://minecraft.wiki/w/Bow)** are weapons in vanilla Minecraft.
+[Thermal Foundation](../../thermal-foundation/) adds a set of **reinforced
+bows**, which are bows made with various materials.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.stoneReinforcedBow,
+    tfCrafting.ironReinforcedBow,
+    tfCrafting.goldReinforcedBow,
+    tfCrafting.diamondReinforcedBow,
+    tfCrafting.copperReinforcedBow,
+    tfCrafting.tinReinforcedBow,
+    tfCrafting.silverReinforcedBow,
+    tfCrafting.leadReinforcedBow,
+    tfCrafting.aluminumReinforcedBow,
+    tfCrafting.nickelReinforcedBow,
+    tfCrafting.platinumReinforcedBow,
+    tfCrafting.steelReinforcedBow,
+    tfCrafting.electrumReinforcedBow,
+    tfCrafting.invarReinforcedBow,
+    tfCrafting.bronzeReinforcedBow,
+    tfCrafting.constantanReinforcedBow,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Comparison
+{/*
+uses = mat.maxUses + 325
+arrowDamage = 1 + (mat.attackDamage / 4)
+arrowSpeed = 1 + (mat.efficiency / 20)
+*/}
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Material</th>
+        <th>Uses</th>
+        <th>Arrow damage multiplier</th>
+        <th>Arrow speed multiplier</th>
+        <th>Enchantability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Wood (vanilla)</td>
+        <td>384</td>
+        <td>× 1</td>
+        <td>× 1</td>
+        <td>15</td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td>Stone</td>
+        <td>456</td>
+        <td>× 1.25</td>
+        <td>× 1.2</td>
+        <td>5</td>
+      </tr>
+      <tr>
+        <td>Iron</td>
+        <td>575</td>
+        <td>× 1.5</td>
+        <td>× 1.3</td>
+        <td>14</td>
+      </tr>
+      <tr>
+        <td>Gold</td>
+        <td>357</td>
+        <td>× 1</td>
+        <td>× 1.6</td>
+        <td>22</td>
+      </tr>
+      <tr>
+        <td>Diamond</td>
+        <td>1,886</td>
+        <td>× 1.75</td>
+        <td>× 1.4</td>
+        <td>10</td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td>Copper</td>
+        <td>500</td>
+        <td>× 1.25</td>
+        <td>× 1.2</td>
+        <td>7</td>
+      </tr>
+      <tr>
+        <td>Tin</td>
+        <td>475</td>
+        <td>× 1.25</td>
+        <td>× 1.23</td>
+        <td>7</td>
+      </tr>
+      <tr>
+        <td>Silver</td>
+        <td>400</td>
+        <td>× 1.25</td>
+        <td>× 1.3</td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>Lead</td>
+        <td>425</td>
+        <td>× 1.25</td>
+        <td>× 1.25</td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Aluminum</td>
+        <td>550</td>
+        <td>× 1.25</td>
+        <td>× 1.5</td>
+        <td>14</td>
+      </tr>
+      <tr>
+        <td>Nickel</td>
+        <td>625</td>
+        <td>× 1.63</td>
+        <td>× 1.33</td>
+        <td>18</td>
+      </tr>
+      <tr>
+        <td>Platinum</td>
+        <td>1,725</td>
+        <td>× 1.88</td>
+        <td>× 1.45</td>
+        <td>16</td>
+      </tr>
+      <tr>
+        <td>Steel</td>
+        <td>725</td>
+        <td>× 1.63</td>
+        <td>× 1.33</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Electrum</td>
+        <td>425</td>
+        <td>× 1.13</td>
+        <td>× 1.7</td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>Invar</td>
+        <td>750</td>
+        <td>× 1.63</td>
+        <td>× 1.33</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>Bronze</td>
+        <td>650</td>
+        <td>× 1.5</td>
+        <td>× 1.3</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Constantan</td>
+        <td>600</td>
+        <td>× 1.38</td>
+        <td>× 1.3</td>
+        <td>12</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### Induction Smelter ingredient
+<RecipeTable
+  recipes={[
+    teSmelter.recycling.ironReinforcedBow,
+    teSmelter.recycling.goldReinforcedBow,
+    teSmelter.recycling.copperReinforcedBow,
+    teSmelter.recycling.tinReinforcedBow,
+    teSmelter.recycling.silverReinforcedBow,
+    teSmelter.recycling.leadReinforcedBow,
+    teSmelter.recycling.aluminumReinforcedBow,
+    teSmelter.recycling.nickelReinforcedBow,
+    teSmelter.recycling.platinumReinforcedBow,
+    teSmelter.recycling.steelReinforcedBow,
+    teSmelter.recycling.electrumReinforcedBow,
+    teSmelter.recycling.invarReinforcedBow,
+    teSmelter.recycling.bronzeReinforcedBow,
+    teSmelter.recycling.constantanReinforcedBow,
+  ]}
+/>
+
+### Pulverizer ingredient
+<RecipeTable recipes={[tePulverizer.recycling.diamondReinforcedBow]} />

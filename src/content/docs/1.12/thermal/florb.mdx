@@ -1,0 +1,43 @@
+---
+title: Florb
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [te.florb];
+
+<PageImage images={[{ item: te.florb }]} />
+
+A **florb** ('fluid orb') is a throwable item that contains a fluid.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[teCrafting.florbUsingSlime, teCrafting.florbUsingRosin]} noResult />
+
+
+Usage
+-----
+
+### Filling
+An empty florb can be filled with a
+[bucket](https://minecraft.wiki/w/Bucket) worth of fluid using a [fluid
+transposer](../fluid-transposer/) or similar. Florbs can only hold fluids
+that can be placed as blocks using buckets.
+
+A florb cannot hold hot fluids like
+[lava](https://minecraft.wiki/w/Lava). These fluids can only be put into
+[magmatic florbs](../magmatic-florb/).
+
+### Throwing
+A filled florb can be thrown by using it. On impact, it releases the fluid it
+holds into the world.
+
+Florbs that contain fluids that are lighter than air, like [energized
+glowstone](../energized-glowstone/) and [zephyrean
+aerotheum](../zephyrean-aerotheum/), can be thrown further.

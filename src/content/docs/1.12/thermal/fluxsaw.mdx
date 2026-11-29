@@ -1,0 +1,229 @@
+---
+title: Fluxsaw
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import ti from '@/mods/1.12/thermal-innovation/items.ts';
+import tiCrafting from '@/mods/1.12/thermal-innovation/recipes/crafting.ts';
+
+export const subject = [
+  ti.fluxsaw0,
+  ti.fluxsaw1,
+  ti.fluxsaw2,
+  ti.fluxsaw3,
+  ti.fluxsaw4,
+  ti.fluxsawCreative,
+];
+
+<PageImage
+  images={[
+    { item: ti.fluxsaw0 },
+    { item: ti.fluxsaw1 },
+    { item: ti.fluxsaw2 },
+    { item: ti.fluxsaw3 },
+    { item: ti.fluxsaw4 },
+    { item: ti.fluxsawCreative },
+  ]}
+/>
+
+A **fluxsaw**, or **saw** for short, is a tool that cuts blocks using [Redstone
+Flux](/faq/#what-is-redstone-flux-rf). It functions as an
+[axe](https://minecraft.wiki/w/Axe) and
+[shears](https://minecraft.wiki/w/Shears).
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tiCrafting.fluxsaw0,
+    tiCrafting.fluxsaw1,
+    tiCrafting.fluxsaw2,
+    tiCrafting.fluxsaw3,
+    tiCrafting.fluxsaw4,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Charging
+A fluxsaw can be charged with [Redstone Flux](/faq/#what-is-redstone-flux-rf)
+using an [energetic infuser](../energetic-infuser/), a [flux
+capacitor](../flux-capacitor/) or similar.
+
+A basic fluxsaw can hold up to 40,000 RF and can be charged at up to 1,000 RF/t.
+This can be increased by upgrading the fluxsaw to a higher [tier](#tiers).
+
+An uncharged fluxsaw is still usable and will not break when used, but it is
+very weak.
+
+### Chopping wood
+A fluxsaw can be used as an [axe](https://minecraft.wiki/w/Axe) to break
+wooden blocks quickly. It consumes 200 RF for each broken block.
+
+A charged basic fluxsaw is comparable to an [iron
+axe](https://minecraft.wiki/w/Iron_Axe). It becomes more powerful when
+upgraded to a higher [tier](#tiers).
+
+A charged fluxsaw can be configured to break multiple blocks at once in a
+certain area. When breaking multiple blocks, a fluxsaw works slightly slower.
+The current breaking area of a fluxsaw can be set by pressing "Cycle Item Mode"
+(V by default) while holding it. The following modes are available for breaking
+multiple blocks, in order of how powerful they are:
+
+* Tunnel: 1x3
+* Area: 3x3
+* Area: 3x3x3
+* Area: 5x5
+
+When sneaking, a fluxsaw always breaks only one block at a time.
+
+### Shearing
+A charged fluxsaw can be used as
+[shears](https://minecraft.wiki/w/Shears). When shearing, it consumes 200
+RF per use. However, it also deals 1 damage per use.
+
+### Weapon
+An uncharged fluxsaw has an attack speed of 0.8, and deals 1 damage. A charged
+fluxsaw has an attack speed of 2. When charged, a basic fluxsaw deals 5 damage.
+The damage when charged can be increased by upgrading the fluxsaw to a higher
+[tier](#tiers).
+
+A charged fluxsaw consumes 400 RF per hit.
+
+### Dyeing
+A fluxsaw can be dyed by combining it with a
+[dye](https://minecraft.wiki/w/Dye) in a crafting grid. The dye can be
+removed by placing the fluxsaw in a crafting grid.
+
+### Enchantments
+A fluxsaw can receive all the enchantments that
+[axes](https://minecraft.wiki/w/Axe) can receive.
+
+A basic fluxsaw has an
+[enchantability](https://minecraft.wiki/w/Enchanting_table_mechanics#Enchantability) of 10. This can
+be increased by upgrading the fluxsaw to a higher [tier](#tiers).
+
+When enchanted with [Unbreaking](https://minecraft.wiki/w/Unbreaking), a
+fluxsaw has a chance to not consume [Redstone Flux](/faq/#what-is-redstone-flux-rf) when
+used.
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Unbreaking level</th><th>No energy use chance</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>I</td><td>33%</td></tr>
+      <tr><td>II</td><td>50%</td></tr>
+      <tr><td>III</td><td>60%</td></tr>
+    </tbody>
+  </table>
+</div>
+
+A fluxsaw can also be enchanted with [Holding](../../cofh-core/holding/) to increase its
+energy capacity.
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Holding level</th><th>Capacity multiplier</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>I</td><td>× 1.5</td></tr>
+      <tr><td>II</td><td>× 2</td></tr>
+      <tr><td>III</td><td>× 2.5</td></tr>
+      <tr><td>IV</td><td>× 3</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+Tiers
+-----
+
+Fluxsaws come in six [tiers](../tiers/).
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Tier</th>
+        <th>Capacity</th>
+        <th>Max. charge rate</th>
+        <th>Breaking speed</th>
+        <th>Max. area breaking mode</th>
+        <th>Attack damage</th>
+        <th>Enchantability</th>
+        <th>Note</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Basic</td>
+        <td>40,000 RF</td>
+        <td>1,000 RF/t</td>
+        <td>6</td>
+        <td>Tunnel: 1x3</td>
+        <td>5</td>
+        <td>10</td>
+        <td>Comparable to an iron axe.</td>
+      </tr>
+      <tr>
+        <td>Hardened</td>
+        <td>120,000 RF</td>
+        <td>4,000 RF/t</td>
+        <td>7.5</td>
+        <td>Area: 3x3</td>
+        <td>5.5</td>
+        <td>10</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Reinforced</td>
+        <td>240,000 RF</td>
+        <td>9,000 RF/t</td>
+        <td>9</td>
+        <td>Area: 3x3</td>
+        <td>6</td>
+        <td>15</td>
+        <td>Comparable to a diamond axe.</td>
+      </tr>
+      <tr>
+        <td>Signalum</td>
+        <td>400,000 RF</td>
+        <td>16,000 RF/t</td>
+        <td>10.5</td>
+        <td>Area: 3x3x3</td>
+        <td>6.5</td>
+        <td>15</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Resonant</td>
+        <td>600,000 RF</td>
+        <td>25,000 RF/t</td>
+        <td>12</td>
+        <td>Area: 5x5</td>
+        <td>7</td>
+        <td>20</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Creative</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>12</td>
+        <td>Area: 5x5</td>
+        <td>7</td>
+        <td>20</td>
+        <td>Does not consume energy.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

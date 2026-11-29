@@ -1,0 +1,38 @@
+---
+title: 'Augment: Flux Reconstruction'
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [te.augmentFluxReconstruction];
+
+<PageImage images={[{ item: te.augmentFluxReconstruction }]} />
+
+A **flux reconstruction** [augment](../augments/) allows for an [energetic
+infuser](../energetic-infuser/) to repair damaged items using [essence of
+knowledge](../essence-of-knowledge/).
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[teCrafting.augmentFluxReconstruction]} noResult />
+
+
+Usage
+-----
+
+### Installation
+A flux reconstruction augment can be installed in the Augmentation tab in an
+[energetic infuser](../energetic-infuser/)'s GUI. It is a specialization that
+cannot be installed together with other specialization augments.
+
+### Effects
+An [energetic infuser](../energetic-infuser/) with flux reconstruction installed
+repairs damaged items instead of charging items with [Redstone
+Flux](/faq/#what-is-redstone-flux-rf). It uses 500 RF and 5 mB of [essence of
+knowledge](../essence-of-knowledge/) per restored durability point.

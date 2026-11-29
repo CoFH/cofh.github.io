@@ -1,0 +1,89 @@
+---
+title: Rich Phyto-Gro
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tcCrafting from '@/mods/1.12/thermal-cultivation/recipes/crafting.ts';
+import teCharger from '@/mods/1.12/thermal-expansion/recipes/charger.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import teInsolatorTree from '@/mods/1.12/thermal-expansion/recipes/insolator-tree.ts';
+import teInsolator from '@/mods/1.12/thermal-expansion/recipes/insolator.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tf.richPhytoGro];
+
+<PageImage images={[{ item: tf.richPhytoGro }]} />
+
+
+**Rich Phyto-Gro** is a type of fertilizer. It is stronger than the
+[regular](../phyto-gro/) version, but weaker than the
+[fluxed](../fluxed-phyto-gro/) version.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.richPhytoGroUsingSawdust,
+    tfCrafting.richPhytoGroUsingCharcoal,
+  ]}
+  noResult
+/>
+
+### Fluid Transposer
+<RecipeTable recipes={[teTransposerFill.richPhytoGro]} noResult />
+
+
+Usage
+-----
+
+### Fertilizer
+When used on blocks, rich Phyto-Gro grows plants like [bone
+meal](https://minecraft.wiki/w/Bone_Meal), but in a 5x5 area.
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.podzolUsingPhytoGro,
+    tfCrafting.myceliumUsingPhytoGro,
+    teCrafting.augmentNutrientRecovery,
+    tcCrafting.wateringCan3,
+  ]}
+/>
+
+### Phytogenic Insolator ingredient
+<RecipeTable
+  recipes={[
+    teInsolator.beetrootRich,
+    teInsolator.cactusRich,
+    teInsolator.carrotRich,
+    teInsolator.cocoaBeansRich,
+    teInsolator.flowerRich,
+    teInsolator.tallFlowerRich,
+    teInsolator.lilyPadRich,
+    teInsolator.melonRich,
+    teInsolator.potatoRich,
+    teInsolator.pumpkinRich,
+    teInsolator.sugarCanesRich,
+    teInsolator.vinesRich,
+    teInsolator.wheatRich,
+    teInsolator.mushroomRich,
+    teInsolator.netherWartRich,
+    teInsolator.chorusFruitRich,
+  ]}
+/>
+
+### Sapling Infuser ingredient
+<RecipeTable recipes={[teInsolatorTree.woodRich]} />
+
+### Energetic Infuser ingredient
+<RecipeTable recipes={[teCharger.fluxedPhytoGro]} />
+
+### Arboreal Extractor
+When rich Phyto-Gro is used in an [arboreal extractor](../arboreal-extractor/),
+it produces three times as much fluid.

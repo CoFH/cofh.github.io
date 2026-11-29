@@ -1,0 +1,111 @@
+---
+title: Signalum Ingot
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tcCrafting from '@/mods/1.12/thermal-cultivation/recipes/crafting.ts';
+import tdCrafting from '@/mods/1.12/thermal-dynamics/recipes/crafting.ts';
+import teCompactorCoin from '@/mods/1.12/thermal-expansion/recipes/compactor-coin.ts';
+import teCompactorGear from '@/mods/1.12/thermal-expansion/recipes/compactor-gear.ts';
+import teCompactor from '@/mods/1.12/thermal-expansion/recipes/compactor.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+import tiCrafting from '@/mods/1.12/thermal-innovation/recipes/crafting.ts';
+
+export const subject = [tf.signalumIngot];
+
+<PageImage images={[{ item: tf.signalumIngot }]} />
+
+
+**Signalum ingots** are raw materials made from [copper](../copper-ingot/),
+[silver](../silver-ingot/) and [destabilized
+redstone](../destabilized-redstone/).
+
+
+Obtaining
+---------
+
+Signalum is an advanced alloy that can be obtained by crafting [signalum
+blend](../signalum-blend/). The blend can only be smelted into ingots in an
+[induction smelter](../induction-smelter/).
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.signalumIngot.nuggets,
+    tfCrafting.signalumIngot.block,
+  ]}
+  noResult
+/>
+
+### Induction Smelter
+<RecipeTable
+  recipes={[
+    teSmelter.dustSmelting.signalum,
+    teSmelter.recycling.signalumGear,
+    teSmelter.recycling.signalumPlate,
+  ]}
+  noResult
+/>
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.signalumNugget,
+    tfCrafting.signalumGear,
+    tfCrafting.blockOfSignalum,
+    tfCrafting.upgradeKit3,
+    teCrafting.fluxCapacitor3,
+    teCrafting.reservoir3,
+    teCrafting.reservoir4,
+    teCrafting.satchel3,
+    tdCrafting.signalumFluxductEmptyThree,
+    tdCrafting.signalumFluxductThree,
+    tdCrafting.signalumPlatedFluiductThree,
+    tdCrafting.signalumPlatedItemductThree,
+    tdCrafting.signalumPlatedImpulseItemductThree,
+    tdCrafting.servo3,
+    tdCrafting.servo3Upgrade,
+    tdCrafting.filter3,
+    tdCrafting.filter3Upgrade,
+    tdCrafting.retriever3,
+    tdCrafting.retriever3Upgrade,
+    tcCrafting.wateringCan3,
+    tiCrafting.fluxbore3,
+    tiCrafting.fluxsaw3,
+    tiCrafting.fluxomagnet3,
+    tiCrafting.hypoinfuser3,
+    tiCrafting.alchemicalQuiver3,
+  ]}
+/>
+
+### Pulverizer ingredient
+<RecipeTable recipes={[tePulverizer.signalumBlend]} />
+
+### Compactor ingredient
+<RecipeTable recipes={[teCompactor.signalumPlate]} />
+
+### Numismatic Press ingredient
+<RecipeTable recipes={[teCompactorCoin.signalumCoin]} />
+
+### Gearworking Die ingredient
+<RecipeTable recipes={[teCompactorGear.signalumGear]} />
+
+
+Trivia
+------
+
+* If [Tinkers'
+  Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is
+  installed, signalum can be molten down in a smeltery. Molten signalum can also
+  be made by mixing molten [copper](../copper-ingot/), molten
+  [silver](../silver-ingot/) and [destabilized
+  redstone](../destabilized-redstone/).

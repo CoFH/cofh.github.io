@@ -1,0 +1,79 @@
+---
+title: 'Augment: Tectonic Initiator'
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [te.augmentTectonicInitiator];
+
+<PageImage images={[{ item: te.augmentTectonicInitiator }]} />
+
+A **tectonic initiator** is an [augment](../augments/) that allows for a
+[pulverizer](../pulverizer/) to process [ores](../pulverizer/#ore-processing)
+more efficiently using [tectonic petrotheum](../tectonic-petrotheum/).
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[teCrafting.augmentTectonicInitiator]} noResult />
+
+
+Usage
+-----
+
+### Installation
+A tectonic initiator can be installed in the Augmentation tab in a
+[pulverizer](../pulverizer/)'s GUI. It is a specialization that cannot be
+installed together with other specialization augments.
+
+### Effects
+A [pulverizer](../pulverizer/) with a tectonic initiator installed produces 1.5
+times as much of the primary product of any [ore](../pulverizer/#ore-processing)
+it processes (amounts are rounded down when necessary). However, it consumes 100
+mB of [tectonic petrotheum](../tectonic-petrotheum/) per ore to do so, and the
+amount of energy required per operation is increased by 50%.
+
+An installed tectonic initiator also increases the chances of a pulverizer
+producing a secondary product. This effect stacks with those of any installed
+[auxiliary sieves](../augment-auxiliary-sieve/).
+
+{/*
+modifiedChance = 100 - amount * 15 - 25   (minimum is 5)
+multiplier = 100 / modifiedChance
+*/}
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Installed auxiliary sieves</th><th>Chance multiplier</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>0</td><td>× 1.33</td></tr>
+      <tr><td>1</td><td>× 1.67</td></tr>
+      <tr><td>2</td><td>× 2.22</td></tr>
+      <tr><td>3</td><td>× 3.33</td></tr>
+      <tr><td>4</td><td>× 6.67</td></tr>
+      <tr><td>5</td><td>× 20</td></tr>
+      <tr><td>6</td><td>× 20</td></tr>
+      <tr><td>7</td><td>× 20</td></tr>
+      <tr><td>8</td><td>× 20</td></tr>
+    </tbody>
+  </table>
+</div>
+
+If a tectonic initiator is installed together with other augments that increase
+the amount of energy required per operation, their energy increase percentages
+are added together before being applied to the amount of energy.
+
+
+See also
+--------
+
+- [Augment: Pyro-Concentrator](../augment-pyro-concentrator/): a similar
+  [augment](../augments/) for [induction smelters](../induction-smelter/), using
+  [blazing pyrotheum](../blazing-pyrotheum/)

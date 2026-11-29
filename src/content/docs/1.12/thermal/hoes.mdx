@@ -1,0 +1,124 @@
+---
+title: Hoes
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [
+  tf.copperHoe,
+  tf.tinHoe,
+  tf.silverHoe,
+  tf.leadHoe,
+  tf.aluminumHoe,
+  tf.nickelHoe,
+  tf.platinumHoe,
+  tf.steelHoe,
+  tf.electrumHoe,
+  tf.invarHoe,
+  tf.bronzeHoe,
+  tf.constantanHoe,
+];
+
+<PageImage
+  images={[
+    { item: tf.copperHoe },
+    { item: tf.tinHoe },
+    { item: tf.silverHoe },
+    { item: tf.leadHoe },
+    { item: tf.aluminumHoe },
+    { item: tf.nickelHoe },
+    { item: tf.platinumHoe },
+    { item: tf.steelHoe },
+    { item: tf.electrumHoe },
+    { item: tf.invarHoe },
+    { item: tf.bronzeHoe },
+    { item: tf.constantanHoe },
+  ]}
+/>
+
+
+**[Hoes](https://minecraft.wiki/w/Hoe)** are tools in vanilla Minecraft.
+[Thermal Foundation](../../thermal-foundation/) adds a set of hoes made of
+various metals.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.copperHoe,
+    tfCrafting.tinHoe,
+    tfCrafting.silverHoe,
+    tfCrafting.leadHoe,
+    tfCrafting.aluminumHoe,
+    tfCrafting.nickelHoe,
+    tfCrafting.platinumHoe,
+    tfCrafting.steelHoe,
+    tfCrafting.electrumHoe,
+    tfCrafting.invarHoe,
+    tfCrafting.bronzeHoe,
+    tfCrafting.constantanHoe,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Comparison
+{/*
+uses = mat.maxUses
+*/}
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Material</th><th>Uses</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Wood</td><td>59</td></tr>
+      <tr><td>Stone</td><td>131</td></tr>
+      <tr><td>Iron</td><td>250</td></tr>
+      <tr><td>Gold</td><td>32</td></tr>
+      <tr><td>Diamond</td><td>1,561</td></tr>
+    </tbody>
+    <tbody>
+      <tr><td>Copper</td><td>175</td></tr>
+      <tr><td>Tin</td><td>150</td></tr>
+      <tr><td>Silver</td><td>75</td></tr>
+      <tr><td>Lead</td><td>100</td></tr>
+      <tr><td>Aluminum</td><td>225</td></tr>
+      <tr><td>Nickel</td><td>300</td></tr>
+      <tr><td>Platinum</td><td>1,400</td></tr>
+      <tr><td>Steel</td><td>400</td></tr>
+      <tr><td>Electrum</td><td>100</td></tr>
+      <tr><td>Invar</td><td>425</td></tr>
+      <tr><td>Bronze</td><td>325</td></tr>
+      <tr><td>Constantan</td><td>275</td></tr>
+    </tbody>
+  </table>
+</div>
+
+### Induction Smelter ingredient
+<RecipeTable
+  recipes={[
+    teSmelter.recycling.copperHoe,
+    teSmelter.recycling.tinHoe,
+    teSmelter.recycling.silverHoe,
+    teSmelter.recycling.leadHoe,
+    teSmelter.recycling.aluminumHoe,
+    teSmelter.recycling.nickelHoe,
+    teSmelter.recycling.platinumHoe,
+    teSmelter.recycling.steelHoe,
+    teSmelter.recycling.electrumHoe,
+    teSmelter.recycling.invarHoe,
+    teSmelter.recycling.bronzeHoe,
+    teSmelter.recycling.constantanHoe,
+  ]}
+/>

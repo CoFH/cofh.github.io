@@ -319,8 +319,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation',
     '/docs/thermal-foundation-2',
   ],
-  '/docs/1.12/thermal-foundation/copper-ore/': [
+  '/docs/1.12/thermal/copper-ore/': [
     '/docs/1.12/thermal-foundation-2/copper-ore',
+    '/docs/1.12/thermal-foundation/copper-ore',
     '/docs/copper-ore',
     '/docs/thermal-foundation-2/copper-ore',
     '/docs/thermal-foundation/blocks/ores',
@@ -328,136 +329,153 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/ores/copper-ore',
     '/docs/thermal-foundation/world/ores/copper-ore',
   ],
-  '/docs/1.12/thermal-foundation/tin-ore/': [
+  '/docs/1.12/thermal/tin-ore/': [
     '/docs/1.12/thermal-foundation-2/tin-ore',
+    '/docs/1.12/thermal-foundation/tin-ore',
     '/docs/thermal-foundation-2/tin-ore',
     '/docs/thermal-foundation/ores/tin-ore',
     '/docs/thermal-foundation/tin-ore',
     '/docs/thermal-foundation/world/ores/tin-ore',
     '/docs/tin-ore',
   ],
-  '/docs/1.12/thermal-foundation/silver-ore/': [
+  '/docs/1.12/thermal/silver-ore/': [
     '/docs/1.12/thermal-foundation-2/silver-ore',
+    '/docs/1.12/thermal-foundation/silver-ore',
     '/docs/silver-ore',
     '/docs/thermal-foundation-2/silver-ore',
     '/docs/thermal-foundation/ores/silver-ore',
     '/docs/thermal-foundation/silver-ore',
     '/docs/thermal-foundation/world/ores/silver-ore',
   ],
-  '/docs/1.12/thermal-foundation/lead-ore/': [
+  '/docs/1.12/thermal/lead-ore/': [
     '/docs/1.12/thermal-foundation-2/lead-ore',
+    '/docs/1.12/thermal-foundation/lead-ore',
     '/docs/lead-ore',
     '/docs/thermal-foundation-2/lead-ore',
     '/docs/thermal-foundation/lead-ore',
     '/docs/thermal-foundation/ores/lead-ore',
     '/docs/thermal-foundation/world/ores/lead-ore',
   ],
-  '/docs/1.12/thermal-foundation/aluminum-ore/': [
+  '/docs/1.12/thermal/aluminum-ore/': [
     '/docs/1.12/thermal-foundation-2/aluminum-ore',
+    '/docs/1.12/thermal-foundation/aluminum-ore',
     '/docs/aluminum-ore',
     '/docs/thermal-foundation-2/aluminum-ore',
     '/docs/thermal-foundation/aluminum-ore',
     '/docs/thermal-foundation/ores/aluminum-ore',
     '/docs/thermal-foundation/world/ores/aluminum-ore',
   ],
-  '/docs/1.12/thermal-foundation/nickel-ore/': [
+  '/docs/1.12/thermal/nickel-ore/': [
     '/docs/1.12/thermal-foundation-2/nickel-ore',
+    '/docs/1.12/thermal-foundation/nickel-ore',
     '/docs/nickel-ore',
     '/docs/thermal-foundation-2/nickel-ore',
     '/docs/thermal-foundation/nickel-ore',
     '/docs/thermal-foundation/ores/nickel-ore',
     '/docs/thermal-foundation/world/ores/nickel-ore',
   ],
-  '/docs/1.12/thermal-foundation/platinum-ore/': [
+  '/docs/1.12/thermal/platinum-ore/': [
     '/docs/1.12/thermal-foundation-2/platinum-ore',
+    '/docs/1.12/thermal-foundation/platinum-ore',
     '/docs/platinum-ore',
     '/docs/thermal-foundation-2/platinum-ore',
     '/docs/thermal-foundation/ores/platinum-ore',
     '/docs/thermal-foundation/platinum-ore',
     '/docs/thermal-foundation/world/ores/platinum-ore',
   ],
-  '/docs/1.12/thermal-foundation/iridium-ore/': [
+  '/docs/1.12/thermal/iridium-ore/': [
     '/docs/1.12/thermal-foundation-2/iridium-ore',
+    '/docs/1.12/thermal-foundation/iridium-ore',
     '/docs/iridium-ore',
     '/docs/thermal-foundation-2/iridium-ore',
     '/docs/thermal-foundation/iridium-ore',
     '/docs/thermal-foundation/ores/iridium-ore',
     '/docs/thermal-foundation/world/ores/iridium-ore',
   ],
-  '/docs/1.12/thermal-foundation/mana-infused-ore/': [
+  '/docs/1.12/thermal/mana-infused-ore/': [
     '/docs/1.12/thermal-foundation-2/mana-infused-ore',
+    '/docs/1.12/thermal-foundation/mana-infused-ore',
     '/docs/mana-infused-ore',
     '/docs/thermal-foundation-2/mana-infused-ore',
     '/docs/thermal-foundation/mana-infused-ore',
     '/docs/thermal-foundation/ores/mana-infused-ore',
     '/docs/thermal-foundation/world/ores/mana-infused-ore',
   ],
-  '/docs/1.12/thermal-foundation/oil-sand/': [
+  '/docs/1.12/thermal/oil-sand/': [
     '/docs/1.12/thermal-foundation-2/oil-sand',
+    '/docs/1.12/thermal-foundation/oil-sand',
     '/docs/oil-sand',
     '/docs/thermal-foundation-2/oil-sand',
     '/docs/thermal-foundation/oil-sand',
     '/docs/thermal-foundation/ores/oil-sand',
     '/docs/thermal-foundation/world/fluid-ores/oil-sand',
   ],
-  '/docs/1.12/thermal-foundation/oil-shale/': [
+  '/docs/1.12/thermal/oil-shale/': [
     '/docs/1.12/thermal-foundation-2/oil-shale',
+    '/docs/1.12/thermal-foundation/oil-shale',
     '/docs/oil-shale',
     '/docs/thermal-foundation-2/oil-shale',
     '/docs/thermal-foundation/oil-shale',
     '/docs/thermal-foundation/ores/oil-shale',
     '/docs/thermal-foundation/world/fluid-ores/oil-shale',
   ],
-  '/docs/1.12/thermal-foundation/destabilized-redstone-ore/': [
+  '/docs/1.12/thermal/destabilized-redstone-ore/': [
     '/docs/1.12/thermal-foundation-2/destabilized-redstone-ore',
+    '/docs/1.12/thermal-foundation/destabilized-redstone-ore',
     '/docs/destabilized-redstone-ore',
     '/docs/thermal-foundation-2/destabilized-redstone-ore',
     '/docs/thermal-foundation/destabilized-redstone-ore',
     '/docs/thermal-foundation/ores/destabilized-redstone-ore',
     '/docs/thermal-foundation/world/fluid-ores/destabilized-redstone-ore',
   ],
-  '/docs/1.12/thermal-foundation/energized-netherrack/': [
+  '/docs/1.12/thermal/energized-netherrack/': [
     '/docs/1.12/thermal-foundation-2/energized-netherrack',
+    '/docs/1.12/thermal-foundation/energized-netherrack',
     '/docs/energized-netherrack',
     '/docs/thermal-foundation-2/energized-netherrack',
     '/docs/thermal-foundation/energized-netherrack',
     '/docs/thermal-foundation/ores/energized-netherrack',
     '/docs/thermal-foundation/world/fluid-ores/energized-netherrack',
   ],
-  '/docs/1.12/thermal-foundation/resonant-end-stone/': [
+  '/docs/1.12/thermal/resonant-end-stone/': [
     '/docs/1.12/thermal-foundation-2/resonant-end-stone',
+    '/docs/1.12/thermal-foundation/resonant-end-stone',
     '/docs/resonant-end-stone',
     '/docs/thermal-foundation-2/resonant-end-stone',
     '/docs/thermal-foundation/ores/resonant-end-stone',
     '/docs/thermal-foundation/resonant-end-stone',
     '/docs/thermal-foundation/world/fluid-ores/resonant-end-stone',
   ],
-  '/docs/1.12/thermal-foundation/blizz/': [
+  '/docs/1.12/thermal/blizz/': [
     '/docs/1.12/thermal-foundation-2/blizz',
+    '/docs/1.12/thermal-foundation/blizz',
     '/docs/blizz',
     '/docs/thermal-foundation-2/blizz',
     '/docs/thermal-foundation/blizz',
     '/docs/thermal-foundation/mobs/blizz',
     '/docs/thermal-foundation/world/mobs/blizz',
   ],
-  '/docs/1.12/thermal-foundation/blitz/': [
+  '/docs/1.12/thermal/blitz/': [
     '/docs/1.12/thermal-foundation-2/blitz',
+    '/docs/1.12/thermal-foundation/blitz',
     '/docs/blitz',
     '/docs/thermal-foundation-2/blitz',
     '/docs/thermal-foundation/blitz',
     '/docs/thermal-foundation/mobs/blitz',
     '/docs/thermal-foundation/world/mobs/blitz',
   ],
-  '/docs/1.12/thermal-foundation/basalz/': [
+  '/docs/1.12/thermal/basalz/': [
     '/docs/1.12/thermal-foundation-2/basalz',
+    '/docs/1.12/thermal-foundation/basalz',
     '/docs/basalz',
     '/docs/thermal-foundation-2/basalz',
     '/docs/thermal-foundation/basalz',
     '/docs/thermal-foundation/mobs/basalz',
     '/docs/thermal-foundation/world/mobs/basalz',
   ],
-  '/docs/1.12/thermal-foundation/copper-ingot/': [
+  '/docs/1.12/thermal/copper-ingot/': [
     '/docs/1.12/thermal-foundation-2/copper-ingot',
+    '/docs/1.12/thermal-foundation/copper-ingot',
     '/docs/copper-ingot',
     '/docs/thermal-foundation-2/copper-ingot',
     '/docs/thermal-foundation/copper-ingot',
@@ -465,32 +483,36 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/materials/ingots',
     '/docs/thermal-foundation/metals-and-alloys/copper',
   ],
-  '/docs/1.12/thermal-foundation/tin-ingot/': [
+  '/docs/1.12/thermal/tin-ingot/': [
     '/docs/1.12/thermal-foundation-2/tin-ingot',
+    '/docs/1.12/thermal-foundation/tin-ingot',
     '/docs/thermal-foundation-2/tin-ingot',
     '/docs/thermal-foundation/items/materials/ingots/tin-ingot',
     '/docs/thermal-foundation/metals-and-alloys/tin',
     '/docs/thermal-foundation/tin-ingot',
     '/docs/tin-ingot',
   ],
-  '/docs/1.12/thermal-foundation/silver-ingot/': [
+  '/docs/1.12/thermal/silver-ingot/': [
     '/docs/1.12/thermal-foundation-2/silver-ingot',
+    '/docs/1.12/thermal-foundation/silver-ingot',
     '/docs/silver-ingot',
     '/docs/thermal-foundation-2/silver-ingot',
     '/docs/thermal-foundation/items/materials/ingots/silver-ingot',
     '/docs/thermal-foundation/metals-and-alloys/silver',
     '/docs/thermal-foundation/silver-ingot',
   ],
-  '/docs/1.12/thermal-foundation/lead-ingot/': [
+  '/docs/1.12/thermal/lead-ingot/': [
     '/docs/1.12/thermal-foundation-2/lead-ingot',
+    '/docs/1.12/thermal-foundation/lead-ingot',
     '/docs/lead-ingot',
     '/docs/thermal-foundation-2/lead-ingot',
     '/docs/thermal-foundation/items/materials/ingots/lead-ingot',
     '/docs/thermal-foundation/lead-ingot',
     '/docs/thermal-foundation/metals-and-alloys/lead',
   ],
-  '/docs/1.12/thermal-foundation/aluminum-ingot/': [
+  '/docs/1.12/thermal/aluminum-ingot/': [
     '/docs/1.12/thermal-foundation-2/aluminum-ingot',
+    '/docs/1.12/thermal-foundation/aluminum-ingot',
     '/docs/aluminum-ingot',
     '/docs/thermal-foundation-2/aluminum-ingot',
     '/docs/thermal-foundation/aluminum-ingot',
@@ -498,8 +520,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/items/materials/ingots/aluminum-ingot',
     '/docs/thermal-foundation/metals-and-alloys/aluminum',
   ],
-  '/docs/1.12/thermal-foundation/nickel-ingot/': [
+  '/docs/1.12/thermal/nickel-ingot/': [
     '/docs/1.12/thermal-foundation-2/nickel-ingot',
+    '/docs/1.12/thermal-foundation/nickel-ingot',
     '/docs/nickel-ingot',
     '/docs/thermal-foundation-2/nickel-ingot',
     '/docs/thermal-foundation/base-metals/nickel',
@@ -508,8 +531,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/metals-and-alloys/nickel',
     '/docs/thermal-foundation/nickel-ingot',
   ],
-  '/docs/1.12/thermal-foundation/platinum-ingot/': [
+  '/docs/1.12/thermal/platinum-ingot/': [
     '/docs/1.12/thermal-foundation-2/platinum-ingot',
+    '/docs/1.12/thermal-foundation/platinum-ingot',
     '/docs/platinum-ingot',
     '/docs/thermal-foundation-2/platinum-ingot',
     '/docs/thermal-foundation/base-metals/platinum',
@@ -518,931 +542,1063 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/metals-and-alloys/shiny-metal',
     '/docs/thermal-foundation/platinum-ingot',
   ],
-  '/docs/1.12/thermal-foundation/iridium-ingot/': [
+  '/docs/1.12/thermal/iridium-ingot/': [
     '/docs/1.12/thermal-foundation-2/iridium-ingot',
+    '/docs/1.12/thermal-foundation/iridium-ingot',
     '/docs/iridium-ingot',
     '/docs/thermal-foundation-2/iridium-ingot',
     '/docs/thermal-foundation/iridium-ingot',
     '/docs/thermal-foundation/items/materials/ingots/iridium-ingot',
   ],
-  '/docs/1.12/thermal-foundation/mana-infused-ingot/': [
+  '/docs/1.12/thermal/mana-infused-ingot/': [
     '/docs/1.12/thermal-foundation-2/mana-infused-ingot',
+    '/docs/1.12/thermal-foundation/mana-infused-ingot',
     '/docs/mana-infused-ingot',
     '/docs/thermal-foundation-2/mana-infused-ingot',
     '/docs/thermal-foundation/items/materials/ingots/mana-infused-ingot',
     '/docs/thermal-foundation/mana-infused-ingot',
     '/docs/thermal-foundation/metals-and-alloys/mana-infused-metal',
   ],
-  '/docs/1.12/thermal-foundation/steel-ingot/': [
+  '/docs/1.12/thermal/steel-ingot/': [
     '/docs/1.12/thermal-foundation-2/steel-ingot',
+    '/docs/1.12/thermal-foundation/steel-ingot',
     '/docs/steel-ingot',
     '/docs/thermal-foundation-2/steel-ingot',
     '/docs/thermal-foundation/items/materials/ingots/steel-ingot',
     '/docs/thermal-foundation/steel-ingot',
   ],
-  '/docs/1.12/thermal-foundation/electrum-ingot/': [
+  '/docs/1.12/thermal/electrum-ingot/': [
     '/docs/1.12/thermal-foundation-2/electrum-ingot',
+    '/docs/1.12/thermal-foundation/electrum-ingot',
     '/docs/electrum-ingot',
     '/docs/thermal-foundation-2/electrum-ingot',
     '/docs/thermal-foundation/electrum-ingot',
     '/docs/thermal-foundation/items/materials/ingots/electrum-ingot',
     '/docs/thermal-foundation/metals-and-alloys/electrum',
   ],
-  '/docs/1.12/thermal-foundation/invar-ingot/': [
+  '/docs/1.12/thermal/invar-ingot/': [
     '/docs/1.12/thermal-foundation-2/invar-ingot',
+    '/docs/1.12/thermal-foundation/invar-ingot',
     '/docs/invar-ingot',
     '/docs/thermal-foundation-2/invar-ingot',
     '/docs/thermal-foundation/invar-ingot',
     '/docs/thermal-foundation/items/materials/ingots/invar-ingot',
     '/docs/thermal-foundation/metals-and-alloys/invar',
   ],
-  '/docs/1.12/thermal-foundation/bronze-ingot/': [
+  '/docs/1.12/thermal/bronze-ingot/': [
     '/docs/1.12/thermal-foundation-2/bronze-ingot',
+    '/docs/1.12/thermal-foundation/bronze-ingot',
     '/docs/bronze-ingot',
     '/docs/thermal-foundation-2/bronze-ingot',
     '/docs/thermal-foundation/bronze-ingot',
     '/docs/thermal-foundation/items/materials/ingots/bronze-ingot',
     '/docs/thermal-foundation/metals-and-alloys/bronze',
   ],
-  '/docs/1.12/thermal-foundation/constantan-ingot/': [
+  '/docs/1.12/thermal/constantan-ingot/': [
     '/docs/1.12/thermal-foundation-2/constantan-ingot',
+    '/docs/1.12/thermal-foundation/constantan-ingot',
     '/docs/constantan-ingot',
     '/docs/thermal-foundation-2/constantan-ingot',
     '/docs/thermal-foundation/constantan-ingot',
     '/docs/thermal-foundation/items/materials/ingots/constantan-ingot',
   ],
-  '/docs/1.12/thermal-foundation/signalum-ingot/': [
+  '/docs/1.12/thermal/signalum-ingot/': [
     '/docs/1.12/thermal-foundation-2/signalum-ingot',
+    '/docs/1.12/thermal-foundation/signalum-ingot',
     '/docs/signalum-ingot',
     '/docs/thermal-foundation-2/signalum-ingot',
     '/docs/thermal-foundation/items/materials/ingots/signalum-ingot',
     '/docs/thermal-foundation/metals-and-alloys/signalum',
     '/docs/thermal-foundation/signalum-ingot',
   ],
-  '/docs/1.12/thermal-foundation/lumium-ingot/': [
+  '/docs/1.12/thermal/lumium-ingot/': [
     '/docs/1.12/thermal-foundation-2/lumium-ingot',
+    '/docs/1.12/thermal-foundation/lumium-ingot',
     '/docs/lumium-ingot',
     '/docs/thermal-foundation-2/lumium-ingot',
     '/docs/thermal-foundation/items/materials/ingots/lumium-ingot',
     '/docs/thermal-foundation/lumium-ingot',
     '/docs/thermal-foundation/metals-and-alloys/lumium',
   ],
-  '/docs/1.12/thermal-foundation/enderium-ingot/': [
+  '/docs/1.12/thermal/enderium-ingot/': [
     '/docs/1.12/thermal-foundation-2/enderium-ingot',
+    '/docs/1.12/thermal-foundation/enderium-ingot',
     '/docs/enderium-ingot',
     '/docs/thermal-foundation-2/enderium-ingot',
     '/docs/thermal-foundation/enderium-ingot',
     '/docs/thermal-foundation/items/materials/ingots/enderium-ingot',
     '/docs/thermal-foundation/metals-and-alloys/enderium',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-iron/': [
+  '/docs/1.12/thermal/pulverized-iron/': [
     '/docs/1.12/thermal-foundation-2/pulverized-iron',
+    '/docs/1.12/thermal-foundation/pulverized-iron',
     '/docs/pulverized-iron',
     '/docs/thermal-foundation-2/pulverized-iron',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-iron',
     '/docs/thermal-foundation/materials/pulverized-materials-and-blends',
     '/docs/thermal-foundation/pulverized-iron',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-gold/': [
+  '/docs/1.12/thermal/pulverized-gold/': [
     '/docs/1.12/thermal-foundation-2/pulverized-gold',
+    '/docs/1.12/thermal-foundation/pulverized-gold',
     '/docs/pulverized-gold',
     '/docs/thermal-foundation-2/pulverized-gold',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-gold',
     '/docs/thermal-foundation/pulverized-gold',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-copper/': [
+  '/docs/1.12/thermal/pulverized-copper/': [
     '/docs/1.12/thermal-foundation-2/pulverized-copper',
+    '/docs/1.12/thermal-foundation/pulverized-copper',
     '/docs/pulverized-copper',
     '/docs/thermal-foundation-2/pulverized-copper',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-copper',
     '/docs/thermal-foundation/pulverized-copper',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-tin/': [
+  '/docs/1.12/thermal/pulverized-tin/': [
     '/docs/1.12/thermal-foundation-2/pulverized-tin',
+    '/docs/1.12/thermal-foundation/pulverized-tin',
     '/docs/pulverized-tin',
     '/docs/thermal-foundation-2/pulverized-tin',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-tin',
     '/docs/thermal-foundation/pulverized-tin',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-silver/': [
+  '/docs/1.12/thermal/pulverized-silver/': [
     '/docs/1.12/thermal-foundation-2/pulverized-silver',
+    '/docs/1.12/thermal-foundation/pulverized-silver',
     '/docs/pulverized-silver',
     '/docs/thermal-foundation-2/pulverized-silver',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-silver',
     '/docs/thermal-foundation/pulverized-silver',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-lead/': [
+  '/docs/1.12/thermal/pulverized-lead/': [
     '/docs/1.12/thermal-foundation-2/pulverized-lead',
+    '/docs/1.12/thermal-foundation/pulverized-lead',
     '/docs/pulverized-lead',
     '/docs/thermal-foundation-2/pulverized-lead',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-lead',
     '/docs/thermal-foundation/pulverized-lead',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-aluminum/': [
+  '/docs/1.12/thermal/pulverized-aluminum/': [
     '/docs/1.12/thermal-foundation-2/pulverized-aluminum',
+    '/docs/1.12/thermal-foundation/pulverized-aluminum',
     '/docs/pulverized-aluminum',
     '/docs/thermal-foundation-2/pulverized-aluminum',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-aluminum',
     '/docs/thermal-foundation/pulverized-aluminum',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-nickel/': [
+  '/docs/1.12/thermal/pulverized-nickel/': [
     '/docs/1.12/thermal-foundation-2/pulverized-nickel',
+    '/docs/1.12/thermal-foundation/pulverized-nickel',
     '/docs/pulverized-nickel',
     '/docs/thermal-foundation-2/pulverized-nickel',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-nickel',
     '/docs/thermal-foundation/pulverized-nickel',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-platinum/': [
+  '/docs/1.12/thermal/pulverized-platinum/': [
     '/docs/1.12/thermal-foundation-2/pulverized-platinum',
+    '/docs/1.12/thermal-foundation/pulverized-platinum',
     '/docs/pulverized-platinum',
     '/docs/thermal-foundation-2/pulverized-platinum',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-platinum',
     '/docs/thermal-foundation/pulverized-platinum',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-iridium/': [
+  '/docs/1.12/thermal/pulverized-iridium/': [
     '/docs/1.12/thermal-foundation-2/pulverized-iridium',
+    '/docs/1.12/thermal-foundation/pulverized-iridium',
     '/docs/pulverized-iridium',
     '/docs/thermal-foundation-2/pulverized-iridium',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-iridium',
     '/docs/thermal-foundation/pulverized-iridium',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-mana-infused-metal/': [
+  '/docs/1.12/thermal/pulverized-mana-infused-metal/': [
     '/docs/1.12/thermal-foundation-2/pulverized-mana-infused-metal',
+    '/docs/1.12/thermal-foundation/pulverized-mana-infused-metal',
     '/docs/pulverized-mana-infused-metal',
     '/docs/thermal-foundation-2/pulverized-mana-infused-metal',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-mana-infused-metal',
     '/docs/thermal-foundation/pulverized-mana-infused-metal',
   ],
-  '/docs/1.12/thermal-foundation/steel-blend/': [
+  '/docs/1.12/thermal/steel-blend/': [
     '/docs/1.12/thermal-foundation-2/steel-blend',
+    '/docs/1.12/thermal-foundation/steel-blend',
     '/docs/steel-blend',
     '/docs/thermal-foundation-2/steel-blend',
     '/docs/thermal-foundation/items/materials/dusts/steel-blend',
     '/docs/thermal-foundation/steel-blend',
   ],
-  '/docs/1.12/thermal-foundation/electrum-blend/': [
+  '/docs/1.12/thermal/electrum-blend/': [
     '/docs/1.12/thermal-foundation-2/electrum-blend',
+    '/docs/1.12/thermal-foundation/electrum-blend',
     '/docs/electrum-blend',
     '/docs/thermal-foundation-2/electrum-blend',
     '/docs/thermal-foundation/electrum-blend',
     '/docs/thermal-foundation/items/materials/dusts/electrum-blend',
   ],
-  '/docs/1.12/thermal-foundation/invar-blend/': [
+  '/docs/1.12/thermal/invar-blend/': [
     '/docs/1.12/thermal-foundation-2/invar-blend',
+    '/docs/1.12/thermal-foundation/invar-blend',
     '/docs/invar-blend',
     '/docs/thermal-foundation-2/invar-blend',
     '/docs/thermal-foundation/invar-blend',
     '/docs/thermal-foundation/items/materials/dusts/invar-blend',
   ],
-  '/docs/1.12/thermal-foundation/bronze-blend/': [
+  '/docs/1.12/thermal/bronze-blend/': [
     '/docs/1.12/thermal-foundation-2/bronze-blend',
+    '/docs/1.12/thermal-foundation/bronze-blend',
     '/docs/bronze-blend',
     '/docs/thermal-foundation-2/bronze-blend',
     '/docs/thermal-foundation/bronze-blend',
     '/docs/thermal-foundation/items/materials/dusts/bronze-blend',
   ],
-  '/docs/1.12/thermal-foundation/constantan-blend/': [
+  '/docs/1.12/thermal/constantan-blend/': [
     '/docs/1.12/thermal-foundation-2/constantan-blend',
+    '/docs/1.12/thermal-foundation/constantan-blend',
     '/docs/constantan-blend',
     '/docs/thermal-foundation-2/constantan-blend',
     '/docs/thermal-foundation/constantan-blend',
     '/docs/thermal-foundation/items/materials/dusts/constantan-blend',
   ],
-  '/docs/1.12/thermal-foundation/signalum-blend/': [
+  '/docs/1.12/thermal/signalum-blend/': [
     '/docs/1.12/thermal-foundation-2/signalum-blend',
+    '/docs/1.12/thermal-foundation/signalum-blend',
     '/docs/signalum-blend',
     '/docs/thermal-foundation-2/signalum-blend',
     '/docs/thermal-foundation/items/materials/dusts/signalum-blend',
     '/docs/thermal-foundation/signalum-blend',
   ],
-  '/docs/1.12/thermal-foundation/lumium-blend/': [
+  '/docs/1.12/thermal/lumium-blend/': [
     '/docs/1.12/thermal-foundation-2/lumium-blend',
+    '/docs/1.12/thermal-foundation/lumium-blend',
     '/docs/lumium-blend',
     '/docs/thermal-foundation-2/lumium-blend',
     '/docs/thermal-foundation/items/materials/dusts/lumium-blend',
     '/docs/thermal-foundation/lumium-blend',
   ],
-  '/docs/1.12/thermal-foundation/enderium-blend/': [
+  '/docs/1.12/thermal/enderium-blend/': [
     '/docs/1.12/thermal-foundation-2/enderium-blend',
+    '/docs/1.12/thermal-foundation/enderium-blend',
     '/docs/enderium-blend',
     '/docs/thermal-foundation-2/enderium-blend',
     '/docs/thermal-foundation/enderium-blend',
     '/docs/thermal-foundation/items/materials/dusts/enderium-blend',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-coal/': [
+  '/docs/1.12/thermal/pulverized-coal/': [
     '/docs/1.12/thermal-foundation-2/pulverized-coal',
+    '/docs/1.12/thermal-foundation/pulverized-coal',
     '/docs/pulverized-coal',
     '/docs/thermal-foundation-2/pulverized-coal',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-coal',
     '/docs/thermal-foundation/pulverized-coal',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-charcoal/': [
+  '/docs/1.12/thermal/pulverized-charcoal/': [
     '/docs/1.12/thermal-foundation-2/pulverized-charcoal',
+    '/docs/1.12/thermal-foundation/pulverized-charcoal',
     '/docs/pulverized-charcoal',
     '/docs/thermal-foundation-2/pulverized-charcoal',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-charcoal',
     '/docs/thermal-foundation/pulverized-charcoal',
   ],
-  '/docs/1.12/thermal-foundation/pulverized-obsidian/': [
+  '/docs/1.12/thermal/pulverized-obsidian/': [
     '/docs/1.12/thermal-foundation-2/pulverized-obsidian',
+    '/docs/1.12/thermal-foundation/pulverized-obsidian',
     '/docs/pulverized-obsidian',
     '/docs/thermal-foundation-2/pulverized-obsidian',
     '/docs/thermal-foundation/items/materials/dusts/pulverized-obsidian',
     '/docs/thermal-foundation/pulverized-obsidian',
   ],
-  '/docs/1.12/thermal-foundation/copper-nugget/': [
+  '/docs/1.12/thermal/copper-nugget/': [
     '/docs/1.12/thermal-foundation-2/copper-nugget',
+    '/docs/1.12/thermal-foundation/copper-nugget',
     '/docs/copper-nugget',
     '/docs/thermal-foundation-2/copper-nugget',
     '/docs/thermal-foundation/copper-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/copper-nugget',
     '/docs/thermal-foundation/materials/nuggets',
   ],
-  '/docs/1.12/thermal-foundation/tin-nugget/': [
+  '/docs/1.12/thermal/tin-nugget/': [
     '/docs/1.12/thermal-foundation-2/tin-nugget',
+    '/docs/1.12/thermal-foundation/tin-nugget',
     '/docs/thermal-foundation-2/tin-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/tin-nugget',
     '/docs/thermal-foundation/tin-nugget',
     '/docs/tin-nugget',
   ],
-  '/docs/1.12/thermal-foundation/silver-nugget/': [
+  '/docs/1.12/thermal/silver-nugget/': [
     '/docs/1.12/thermal-foundation-2/silver-nugget',
+    '/docs/1.12/thermal-foundation/silver-nugget',
     '/docs/silver-nugget',
     '/docs/thermal-foundation-2/silver-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/silver-nugget',
     '/docs/thermal-foundation/silver-nugget',
   ],
-  '/docs/1.12/thermal-foundation/lead-nugget/': [
+  '/docs/1.12/thermal/lead-nugget/': [
     '/docs/1.12/thermal-foundation-2/lead-nugget',
+    '/docs/1.12/thermal-foundation/lead-nugget',
     '/docs/lead-nugget',
     '/docs/thermal-foundation-2/lead-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/lead-nugget',
     '/docs/thermal-foundation/lead-nugget',
   ],
-  '/docs/1.12/thermal-foundation/aluminum-nugget/': [
+  '/docs/1.12/thermal/aluminum-nugget/': [
     '/docs/1.12/thermal-foundation-2/aluminum-nugget',
+    '/docs/1.12/thermal-foundation/aluminum-nugget',
     '/docs/aluminum-nugget',
     '/docs/thermal-foundation-2/aluminum-nugget',
     '/docs/thermal-foundation/aluminum-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/aluminum-nugget',
   ],
-  '/docs/1.12/thermal-foundation/nickel-nugget/': [
+  '/docs/1.12/thermal/nickel-nugget/': [
     '/docs/1.12/thermal-foundation-2/nickel-nugget',
+    '/docs/1.12/thermal-foundation/nickel-nugget',
     '/docs/nickel-nugget',
     '/docs/thermal-foundation-2/nickel-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/nickel-nugget',
     '/docs/thermal-foundation/nickel-nugget',
   ],
-  '/docs/1.12/thermal-foundation/platinum-nugget/': [
+  '/docs/1.12/thermal/platinum-nugget/': [
     '/docs/1.12/thermal-foundation-2/platinum-nugget',
+    '/docs/1.12/thermal-foundation/platinum-nugget',
     '/docs/platinum-nugget',
     '/docs/thermal-foundation-2/platinum-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/platinum-nugget',
     '/docs/thermal-foundation/platinum-nugget',
   ],
-  '/docs/1.12/thermal-foundation/iridium-nugget/': [
+  '/docs/1.12/thermal/iridium-nugget/': [
     '/docs/1.12/thermal-foundation-2/iridium-nugget',
+    '/docs/1.12/thermal-foundation/iridium-nugget',
     '/docs/iridium-nugget',
     '/docs/thermal-foundation-2/iridium-nugget',
     '/docs/thermal-foundation/iridium-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/iridium-nugget',
   ],
-  '/docs/1.12/thermal-foundation/mana-infused-nugget/': [
+  '/docs/1.12/thermal/mana-infused-nugget/': [
     '/docs/1.12/thermal-foundation-2/mana-infused-nugget',
+    '/docs/1.12/thermal-foundation/mana-infused-nugget',
     '/docs/mana-infused-nugget',
     '/docs/thermal-foundation-2/mana-infused-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/mana-infused-nugget',
     '/docs/thermal-foundation/mana-infused-nugget',
   ],
-  '/docs/1.12/thermal-foundation/steel-nugget/': [
+  '/docs/1.12/thermal/steel-nugget/': [
     '/docs/1.12/thermal-foundation-2/steel-nugget',
+    '/docs/1.12/thermal-foundation/steel-nugget',
     '/docs/steel-nugget',
     '/docs/thermal-foundation-2/steel-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/steel-nugget',
     '/docs/thermal-foundation/steel-nugget',
   ],
-  '/docs/1.12/thermal-foundation/electrum-nugget/': [
+  '/docs/1.12/thermal/electrum-nugget/': [
     '/docs/1.12/thermal-foundation-2/electrum-nugget',
+    '/docs/1.12/thermal-foundation/electrum-nugget',
     '/docs/electrum-nugget',
     '/docs/thermal-foundation-2/electrum-nugget',
     '/docs/thermal-foundation/electrum-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/electrum-nugget',
   ],
-  '/docs/1.12/thermal-foundation/invar-nugget/': [
+  '/docs/1.12/thermal/invar-nugget/': [
     '/docs/1.12/thermal-foundation-2/invar-nugget',
+    '/docs/1.12/thermal-foundation/invar-nugget',
     '/docs/invar-nugget',
     '/docs/thermal-foundation-2/invar-nugget',
     '/docs/thermal-foundation/invar-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/invar-nugget',
   ],
-  '/docs/1.12/thermal-foundation/bronze-nugget/': [
+  '/docs/1.12/thermal/bronze-nugget/': [
     '/docs/1.12/thermal-foundation-2/bronze-nugget',
+    '/docs/1.12/thermal-foundation/bronze-nugget',
     '/docs/bronze-nugget',
     '/docs/thermal-foundation-2/bronze-nugget',
     '/docs/thermal-foundation/bronze-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/bronze-nugget',
   ],
-  '/docs/1.12/thermal-foundation/constantan-nugget/': [
+  '/docs/1.12/thermal/constantan-nugget/': [
     '/docs/1.12/thermal-foundation-2/constantan-nugget',
+    '/docs/1.12/thermal-foundation/constantan-nugget',
     '/docs/constantan-nugget',
     '/docs/thermal-foundation-2/constantan-nugget',
     '/docs/thermal-foundation/constantan-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/constantan-nugget',
   ],
-  '/docs/1.12/thermal-foundation/signalum-nugget/': [
+  '/docs/1.12/thermal/signalum-nugget/': [
     '/docs/1.12/thermal-foundation-2/signalum-nugget',
+    '/docs/1.12/thermal-foundation/signalum-nugget',
     '/docs/signalum-nugget',
     '/docs/thermal-foundation-2/signalum-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/signalum-nugget',
     '/docs/thermal-foundation/signalum-nugget',
   ],
-  '/docs/1.12/thermal-foundation/lumium-nugget/': [
+  '/docs/1.12/thermal/lumium-nugget/': [
     '/docs/1.12/thermal-foundation-2/lumium-nugget',
+    '/docs/1.12/thermal-foundation/lumium-nugget',
     '/docs/lumium-nugget',
     '/docs/thermal-foundation-2/lumium-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/lumium-nugget',
     '/docs/thermal-foundation/lumium-nugget',
   ],
-  '/docs/1.12/thermal-foundation/enderium-nugget/': [
+  '/docs/1.12/thermal/enderium-nugget/': [
     '/docs/1.12/thermal-foundation-2/enderium-nugget',
+    '/docs/1.12/thermal-foundation/enderium-nugget',
     '/docs/enderium-nugget',
     '/docs/thermal-foundation-2/enderium-nugget',
     '/docs/thermal-foundation/enderium-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/enderium-nugget',
   ],
-  '/docs/1.12/thermal-foundation/diamond-nugget/': [
+  '/docs/1.12/thermal/diamond-nugget/': [
     '/docs/1.12/thermal-foundation-2/diamond-nugget',
+    '/docs/1.12/thermal-foundation/diamond-nugget',
     '/docs/diamond-nugget',
     '/docs/thermal-foundation-2/diamond-nugget',
     '/docs/thermal-foundation/diamond-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/diamond-nugget',
   ],
-  '/docs/1.12/thermal-foundation/emerald-nugget/': [
+  '/docs/1.12/thermal/emerald-nugget/': [
     '/docs/1.12/thermal-foundation-2/emerald-nugget',
+    '/docs/1.12/thermal-foundation/emerald-nugget',
     '/docs/emerald-nugget',
     '/docs/thermal-foundation-2/emerald-nugget',
     '/docs/thermal-foundation/emerald-nugget',
     '/docs/thermal-foundation/items/materials/nuggets/emerald-nugget',
   ],
-  '/docs/1.12/thermal-foundation/iron-gear/': [
+  '/docs/1.12/thermal/iron-gear/': [
     '/docs/1.12/thermal-foundation-2/iron-gear',
+    '/docs/1.12/thermal-foundation/iron-gear',
     '/docs/iron-gear',
     '/docs/thermal-foundation-2/iron-gear',
     '/docs/thermal-foundation/iron-gear',
     '/docs/thermal-foundation/items/materials/gears/iron-gear',
     '/docs/thermal-foundation/materials/gears',
   ],
-  '/docs/1.12/thermal-foundation/gold-gear/': [
+  '/docs/1.12/thermal/gold-gear/': [
     '/docs/1.12/thermal-foundation-2/gold-gear',
+    '/docs/1.12/thermal-foundation/gold-gear',
     '/docs/gold-gear',
     '/docs/thermal-foundation-2/gold-gear',
     '/docs/thermal-foundation/gold-gear',
     '/docs/thermal-foundation/items/materials/gears/gold-gear',
   ],
-  '/docs/1.12/thermal-foundation/copper-gear/': [
+  '/docs/1.12/thermal/copper-gear/': [
     '/docs/1.12/thermal-foundation-2/copper-gear',
+    '/docs/1.12/thermal-foundation/copper-gear',
     '/docs/copper-gear',
     '/docs/thermal-foundation-2/copper-gear',
     '/docs/thermal-foundation/copper-gear',
     '/docs/thermal-foundation/items/materials/gears/copper-gear',
   ],
-  '/docs/1.12/thermal-foundation/tin-gear/': [
+  '/docs/1.12/thermal/tin-gear/': [
     '/docs/1.12/thermal-foundation-2/tin-gear',
+    '/docs/1.12/thermal-foundation/tin-gear',
     '/docs/thermal-foundation-2/tin-gear',
     '/docs/thermal-foundation/items/materials/gears/tin-gear',
     '/docs/thermal-foundation/tin-gear',
     '/docs/tin-gear',
   ],
-  '/docs/1.12/thermal-foundation/silver-gear/': [
+  '/docs/1.12/thermal/silver-gear/': [
     '/docs/1.12/thermal-foundation-2/silver-gear',
+    '/docs/1.12/thermal-foundation/silver-gear',
     '/docs/silver-gear',
     '/docs/thermal-foundation-2/silver-gear',
     '/docs/thermal-foundation/items/materials/gears/silver-gear',
     '/docs/thermal-foundation/silver-gear',
   ],
-  '/docs/1.12/thermal-foundation/lead-gear/': [
+  '/docs/1.12/thermal/lead-gear/': [
     '/docs/1.12/thermal-foundation-2/lead-gear',
+    '/docs/1.12/thermal-foundation/lead-gear',
     '/docs/lead-gear',
     '/docs/thermal-foundation-2/lead-gear',
     '/docs/thermal-foundation/items/materials/gears/lead-gear',
     '/docs/thermal-foundation/lead-gear',
   ],
-  '/docs/1.12/thermal-foundation/aluminum-gear/': [
+  '/docs/1.12/thermal/aluminum-gear/': [
     '/docs/1.12/thermal-foundation-2/aluminum-gear',
+    '/docs/1.12/thermal-foundation/aluminum-gear',
     '/docs/aluminum-gear',
     '/docs/thermal-foundation-2/aluminum-gear',
     '/docs/thermal-foundation/aluminum-gear',
     '/docs/thermal-foundation/items/materials/gears/aluminum-gear',
   ],
-  '/docs/1.12/thermal-foundation/nickel-gear/': [
+  '/docs/1.12/thermal/nickel-gear/': [
     '/docs/1.12/thermal-foundation-2/nickel-gear',
+    '/docs/1.12/thermal-foundation/nickel-gear',
     '/docs/nickel-gear',
     '/docs/thermal-foundation-2/nickel-gear',
     '/docs/thermal-foundation/items/materials/gears/nickel-gear',
     '/docs/thermal-foundation/nickel-gear',
   ],
-  '/docs/1.12/thermal-foundation/platinum-gear/': [
+  '/docs/1.12/thermal/platinum-gear/': [
     '/docs/1.12/thermal-foundation-2/platinum-gear',
+    '/docs/1.12/thermal-foundation/platinum-gear',
     '/docs/platinum-gear',
     '/docs/thermal-foundation-2/platinum-gear',
     '/docs/thermal-foundation/items/materials/gears/platinum-gear',
     '/docs/thermal-foundation/platinum-gear',
   ],
-  '/docs/1.12/thermal-foundation/iridium-gear/': [
+  '/docs/1.12/thermal/iridium-gear/': [
     '/docs/1.12/thermal-foundation-2/iridium-gear',
+    '/docs/1.12/thermal-foundation/iridium-gear',
     '/docs/iridium-gear',
     '/docs/thermal-foundation-2/iridium-gear',
     '/docs/thermal-foundation/iridium-gear',
     '/docs/thermal-foundation/items/materials/gears/iridium-gear',
   ],
-  '/docs/1.12/thermal-foundation/mana-infused-gear/': [
+  '/docs/1.12/thermal/mana-infused-gear/': [
     '/docs/1.12/thermal-foundation-2/mana-infused-gear',
+    '/docs/1.12/thermal-foundation/mana-infused-gear',
     '/docs/mana-infused-gear',
     '/docs/thermal-foundation-2/mana-infused-gear',
     '/docs/thermal-foundation/items/materials/gears/mana-infused-gear',
     '/docs/thermal-foundation/mana-infused-gear',
   ],
-  '/docs/1.12/thermal-foundation/steel-gear/': [
+  '/docs/1.12/thermal/steel-gear/': [
     '/docs/1.12/thermal-foundation-2/steel-gear',
+    '/docs/1.12/thermal-foundation/steel-gear',
     '/docs/steel-gear',
     '/docs/thermal-foundation-2/steel-gear',
     '/docs/thermal-foundation/items/materials/gears/steel-gear',
     '/docs/thermal-foundation/steel-gear',
   ],
-  '/docs/1.12/thermal-foundation/electrum-gear/': [
+  '/docs/1.12/thermal/electrum-gear/': [
     '/docs/1.12/thermal-foundation-2/electrum-gear',
+    '/docs/1.12/thermal-foundation/electrum-gear',
     '/docs/electrum-gear',
     '/docs/thermal-foundation-2/electrum-gear',
     '/docs/thermal-foundation/electrum-gear',
     '/docs/thermal-foundation/items/materials/gears/electrum-gear',
   ],
-  '/docs/1.12/thermal-foundation/invar-gear/': [
+  '/docs/1.12/thermal/invar-gear/': [
     '/docs/1.12/thermal-foundation-2/invar-gear',
+    '/docs/1.12/thermal-foundation/invar-gear',
     '/docs/invar-gear',
     '/docs/thermal-foundation-2/invar-gear',
     '/docs/thermal-foundation/invar-gear',
     '/docs/thermal-foundation/items/materials/gears/invar-gear',
   ],
-  '/docs/1.12/thermal-foundation/bronze-gear/': [
+  '/docs/1.12/thermal/bronze-gear/': [
     '/docs/1.12/thermal-foundation-2/bronze-gear',
+    '/docs/1.12/thermal-foundation/bronze-gear',
     '/docs/bronze-gear',
     '/docs/thermal-foundation-2/bronze-gear',
     '/docs/thermal-foundation/bronze-gear',
     '/docs/thermal-foundation/items/materials/gears/bronze-gear',
   ],
-  '/docs/1.12/thermal-foundation/constantan-gear/': [
+  '/docs/1.12/thermal/constantan-gear/': [
     '/docs/1.12/thermal-foundation-2/constantan-gear',
+    '/docs/1.12/thermal-foundation/constantan-gear',
     '/docs/constantan-gear',
     '/docs/thermal-foundation-2/constantan-gear',
     '/docs/thermal-foundation/constantan-gear',
     '/docs/thermal-foundation/items/materials/gears/constantan-gear',
   ],
-  '/docs/1.12/thermal-foundation/signalum-gear/': [
+  '/docs/1.12/thermal/signalum-gear/': [
     '/docs/1.12/thermal-foundation-2/signalum-gear',
+    '/docs/1.12/thermal-foundation/signalum-gear',
     '/docs/signalum-gear',
     '/docs/thermal-foundation-2/signalum-gear',
     '/docs/thermal-foundation/gears/signalum-gear',
     '/docs/thermal-foundation/items/materials/gears/signalum-gear',
     '/docs/thermal-foundation/signalum-gear',
   ],
-  '/docs/1.12/thermal-foundation/lumium-gear/': [
+  '/docs/1.12/thermal/lumium-gear/': [
     '/docs/1.12/thermal-foundation-2/lumium-gear',
+    '/docs/1.12/thermal-foundation/lumium-gear',
     '/docs/lumium-gear',
     '/docs/thermal-foundation-2/lumium-gear',
     '/docs/thermal-foundation/items/materials/gears/lumium-gear',
     '/docs/thermal-foundation/lumium-gear',
   ],
-  '/docs/1.12/thermal-foundation/enderium-gear/': [
+  '/docs/1.12/thermal/enderium-gear/': [
     '/docs/1.12/thermal-foundation-2/enderium-gear',
+    '/docs/1.12/thermal-foundation/enderium-gear',
     '/docs/enderium-gear',
     '/docs/thermal-foundation-2/enderium-gear',
     '/docs/thermal-foundation/enderium-gear',
     '/docs/thermal-foundation/items/materials/gears/enderium-gear',
   ],
-  '/docs/1.12/thermal-foundation/wooden-gear/': [
+  '/docs/1.12/thermal/wooden-gear/': [
     '/docs/1.12/thermal-foundation-2/wooden-gear',
+    '/docs/1.12/thermal-foundation/wooden-gear',
     '/docs/thermal-foundation-2/wooden-gear',
     '/docs/thermal-foundation/wooden-gear',
   ],
-  '/docs/1.12/thermal-foundation/stone-gear/': [
+  '/docs/1.12/thermal/stone-gear/': [
     '/docs/1.12/thermal-foundation-2/stone-gear',
+    '/docs/1.12/thermal-foundation/stone-gear',
     '/docs/thermal-foundation-2/stone-gear',
     '/docs/thermal-foundation/stone-gear',
   ],
-  '/docs/1.12/thermal-foundation/diamond-gear/': [
+  '/docs/1.12/thermal/diamond-gear/': [
     '/docs/1.12/thermal-foundation-2/diamond-gear',
+    '/docs/1.12/thermal-foundation/diamond-gear',
     '/docs/thermal-foundation-2/diamond-gear',
     '/docs/thermal-foundation/diamond-gear',
   ],
-  '/docs/1.12/thermal-foundation/emerald-gear/': [
+  '/docs/1.12/thermal/emerald-gear/': [
     '/docs/1.12/thermal-foundation-2/emerald-gear',
+    '/docs/1.12/thermal-foundation/emerald-gear',
     '/docs/thermal-foundation-2/emerald-gear',
     '/docs/thermal-foundation/emerald-gear',
   ],
-  '/docs/1.12/thermal-foundation/iron-plate/': [
+  '/docs/1.12/thermal/iron-plate/': [
     '/docs/1.12/thermal-foundation-2/iron-plate',
+    '/docs/1.12/thermal-foundation/iron-plate',
     '/docs/iron-plate',
     '/docs/thermal-foundation-2/iron-plate',
     '/docs/thermal-foundation/iron-plate',
     '/docs/thermal-foundation/items/materials/plates/iron-plate',
   ],
-  '/docs/1.12/thermal-foundation/gold-plate/': [
+  '/docs/1.12/thermal/gold-plate/': [
     '/docs/1.12/thermal-foundation-2/gold-plate',
+    '/docs/1.12/thermal-foundation/gold-plate',
     '/docs/gold-plate',
     '/docs/thermal-foundation-2/gold-plate',
     '/docs/thermal-foundation/gold-plate',
     '/docs/thermal-foundation/items/materials/plates/gold-plate',
   ],
-  '/docs/1.12/thermal-foundation/copper-plate/': [
+  '/docs/1.12/thermal/copper-plate/': [
     '/docs/1.12/thermal-foundation-2/copper-plate',
+    '/docs/1.12/thermal-foundation/copper-plate',
     '/docs/copper-plate',
     '/docs/thermal-foundation-2/copper-plate',
     '/docs/thermal-foundation/copper-plate',
     '/docs/thermal-foundation/items/materials/plates/copper-plate',
   ],
-  '/docs/1.12/thermal-foundation/tin-plate/': [
+  '/docs/1.12/thermal/tin-plate/': [
     '/docs/1.12/thermal-foundation-2/tin-plate',
+    '/docs/1.12/thermal-foundation/tin-plate',
     '/docs/thermal-foundation-2/tin-plate',
     '/docs/thermal-foundation/items/materials/plates/tin-plate',
     '/docs/thermal-foundation/tin-plate',
     '/docs/tin-plate',
   ],
-  '/docs/1.12/thermal-foundation/silver-plate/': [
+  '/docs/1.12/thermal/silver-plate/': [
     '/docs/1.12/thermal-foundation-2/silver-plate',
+    '/docs/1.12/thermal-foundation/silver-plate',
     '/docs/silver-plate',
     '/docs/thermal-foundation-2/silver-plate',
     '/docs/thermal-foundation/items/materials/plates/silver-plate',
     '/docs/thermal-foundation/silver-plate',
   ],
-  '/docs/1.12/thermal-foundation/lead-plate/': [
+  '/docs/1.12/thermal/lead-plate/': [
     '/docs/1.12/thermal-foundation-2/lead-plate',
+    '/docs/1.12/thermal-foundation/lead-plate',
     '/docs/lead-plate',
     '/docs/thermal-foundation-2/lead-plate',
     '/docs/thermal-foundation/items/materials/plates/lead-plate',
     '/docs/thermal-foundation/lead-plate',
   ],
-  '/docs/1.12/thermal-foundation/aluminum-plate/': [
+  '/docs/1.12/thermal/aluminum-plate/': [
     '/docs/1.12/thermal-foundation-2/aluminum-plate',
+    '/docs/1.12/thermal-foundation/aluminum-plate',
     '/docs/aluminum-plate',
     '/docs/thermal-foundation-2/aluminum-plate',
     '/docs/thermal-foundation/aluminum-plate',
     '/docs/thermal-foundation/items/materials/plates/aluminum-plate',
   ],
-  '/docs/1.12/thermal-foundation/nickel-plate/': [
+  '/docs/1.12/thermal/nickel-plate/': [
     '/docs/1.12/thermal-foundation-2/nickel-plate',
+    '/docs/1.12/thermal-foundation/nickel-plate',
     '/docs/nickel-plate',
     '/docs/thermal-foundation-2/nickel-plate',
     '/docs/thermal-foundation/items/materials/plates/nickel-plate',
     '/docs/thermal-foundation/nickel-plate',
   ],
-  '/docs/1.12/thermal-foundation/platinum-plate/': [
+  '/docs/1.12/thermal/platinum-plate/': [
     '/docs/1.12/thermal-foundation-2/platinum-plate',
+    '/docs/1.12/thermal-foundation/platinum-plate',
     '/docs/platinum-plate',
     '/docs/thermal-foundation-2/platinum-plate',
     '/docs/thermal-foundation/items/materials/plates/platinum-plate',
     '/docs/thermal-foundation/platinum-plate',
   ],
-  '/docs/1.12/thermal-foundation/iridium-plate/': [
+  '/docs/1.12/thermal/iridium-plate/': [
     '/docs/1.12/thermal-foundation-2/iridium-plate',
+    '/docs/1.12/thermal-foundation/iridium-plate',
     '/docs/iridium-plate',
     '/docs/thermal-foundation-2/iridium-plate',
     '/docs/thermal-foundation/iridium-plate',
     '/docs/thermal-foundation/items/materials/plates/iridium-plate',
   ],
-  '/docs/1.12/thermal-foundation/mana-infused-plate/': [
+  '/docs/1.12/thermal/mana-infused-plate/': [
     '/docs/1.12/thermal-foundation-2/mana-infused-plate',
+    '/docs/1.12/thermal-foundation/mana-infused-plate',
     '/docs/mana-infused-plate',
     '/docs/thermal-foundation-2/mana-infused-plate',
     '/docs/thermal-foundation/items/materials/plates/mana-infused-plate',
     '/docs/thermal-foundation/mana-infused-plate',
   ],
-  '/docs/1.12/thermal-foundation/steel-plate/': [
+  '/docs/1.12/thermal/steel-plate/': [
     '/docs/1.12/thermal-foundation-2/steel-plate',
+    '/docs/1.12/thermal-foundation/steel-plate',
     '/docs/steel-plate',
     '/docs/thermal-foundation-2/steel-plate',
     '/docs/thermal-foundation/items/materials/plates/steel-plate',
     '/docs/thermal-foundation/steel-plate',
   ],
-  '/docs/1.12/thermal-foundation/electrum-plate/': [
+  '/docs/1.12/thermal/electrum-plate/': [
     '/docs/1.12/thermal-foundation-2/electrum-plate',
+    '/docs/1.12/thermal-foundation/electrum-plate',
     '/docs/electrum-plate',
     '/docs/thermal-foundation-2/electrum-plate',
     '/docs/thermal-foundation/electrum-plate',
     '/docs/thermal-foundation/items/materials/plates/electrum-plate',
   ],
-  '/docs/1.12/thermal-foundation/invar-plate/': [
+  '/docs/1.12/thermal/invar-plate/': [
     '/docs/1.12/thermal-foundation-2/invar-plate',
+    '/docs/1.12/thermal-foundation/invar-plate',
     '/docs/invar-plate',
     '/docs/thermal-foundation-2/invar-plate',
     '/docs/thermal-foundation/invar-plate',
     '/docs/thermal-foundation/items/materials/plates/invar-plate',
   ],
-  '/docs/1.12/thermal-foundation/bronze-plate/': [
+  '/docs/1.12/thermal/bronze-plate/': [
     '/docs/1.12/thermal-foundation-2/bronze-plate',
+    '/docs/1.12/thermal-foundation/bronze-plate',
     '/docs/bronze-plate',
     '/docs/thermal-foundation-2/bronze-plate',
     '/docs/thermal-foundation/bronze-plate',
     '/docs/thermal-foundation/items/materials/plates/bronze-plate',
   ],
-  '/docs/1.12/thermal-foundation/constantan-plate/': [
+  '/docs/1.12/thermal/constantan-plate/': [
     '/docs/1.12/thermal-foundation-2/constantan-plate',
+    '/docs/1.12/thermal-foundation/constantan-plate',
     '/docs/constantan-plate',
     '/docs/thermal-foundation-2/constantan-plate',
     '/docs/thermal-foundation/constantan-plate',
     '/docs/thermal-foundation/items/materials/plates/constantan-plate',
   ],
-  '/docs/1.12/thermal-foundation/signalum-plate/': [
+  '/docs/1.12/thermal/signalum-plate/': [
     '/docs/1.12/thermal-foundation-2/signalum-plate',
+    '/docs/1.12/thermal-foundation/signalum-plate',
     '/docs/signalum-plate',
     '/docs/thermal-foundation-2/signalum-plate',
     '/docs/thermal-foundation/items/materials/plates/signalum-plate',
     '/docs/thermal-foundation/signalum-plate',
   ],
-  '/docs/1.12/thermal-foundation/lumium-plate/': [
+  '/docs/1.12/thermal/lumium-plate/': [
     '/docs/1.12/thermal-foundation-2/lumium-plate',
+    '/docs/1.12/thermal-foundation/lumium-plate',
     '/docs/lumium-plate',
     '/docs/thermal-foundation-2/lumium-plate',
     '/docs/thermal-foundation/items/materials/plates/lumium-plate',
     '/docs/thermal-foundation/lumium-plate',
   ],
-  '/docs/1.12/thermal-foundation/enderium-plate/': [
+  '/docs/1.12/thermal/enderium-plate/': [
     '/docs/1.12/thermal-foundation-2/enderium-plate',
+    '/docs/1.12/thermal-foundation/enderium-plate',
     '/docs/enderium-plate',
     '/docs/thermal-foundation-2/enderium-plate',
     '/docs/thermal-foundation/enderium-plate',
     '/docs/thermal-foundation/items/materials/plates/enderium-plate',
   ],
-  '/docs/1.12/thermal-foundation/iron-coin/': [
+  '/docs/1.12/thermal/iron-coin/': [
     '/docs/1.12/thermal-foundation-2/iron-coin',
+    '/docs/1.12/thermal-foundation/iron-coin',
     '/docs/iron-coin',
     '/docs/thermal-foundation-2/iron-coin',
     '/docs/thermal-foundation/iron-coin',
     '/docs/thermal-foundation/items/materials/coins/iron-coin',
   ],
-  '/docs/1.12/thermal-foundation/gold-coin/': [
+  '/docs/1.12/thermal/gold-coin/': [
     '/docs/1.12/thermal-foundation-2/gold-coin',
+    '/docs/1.12/thermal-foundation/gold-coin',
     '/docs/gold-coin',
     '/docs/thermal-foundation-2/gold-coin',
     '/docs/thermal-foundation/gold-coin',
     '/docs/thermal-foundation/items/materials/coins/gold-coin',
   ],
-  '/docs/1.12/thermal-foundation/copper-coin/': [
+  '/docs/1.12/thermal/copper-coin/': [
     '/docs/1.12/thermal-foundation-2/copper-coin',
+    '/docs/1.12/thermal-foundation/copper-coin',
     '/docs/copper-coin',
     '/docs/thermal-foundation-2/copper-coin',
     '/docs/thermal-foundation/copper-coin',
     '/docs/thermal-foundation/items/materials/coins/copper-coin',
   ],
-  '/docs/1.12/thermal-foundation/tin-coin/': [
+  '/docs/1.12/thermal/tin-coin/': [
     '/docs/1.12/thermal-foundation-2/tin-coin',
+    '/docs/1.12/thermal-foundation/tin-coin',
     '/docs/thermal-foundation-2/tin-coin',
     '/docs/thermal-foundation/items/materials/coins/tin-coin',
     '/docs/thermal-foundation/tin-coin',
     '/docs/tin-coin',
   ],
-  '/docs/1.12/thermal-foundation/silver-coin/': [
+  '/docs/1.12/thermal/silver-coin/': [
     '/docs/1.12/thermal-foundation-2/silver-coin',
+    '/docs/1.12/thermal-foundation/silver-coin',
     '/docs/silver-coin',
     '/docs/thermal-foundation-2/silver-coin',
     '/docs/thermal-foundation/items/materials/coins/silver-coin',
     '/docs/thermal-foundation/silver-coin',
   ],
-  '/docs/1.12/thermal-foundation/lead-coin/': [
+  '/docs/1.12/thermal/lead-coin/': [
     '/docs/1.12/thermal-foundation-2/lead-coin',
+    '/docs/1.12/thermal-foundation/lead-coin',
     '/docs/lead-coin',
     '/docs/thermal-foundation-2/lead-coin',
     '/docs/thermal-foundation/items/materials/coins/lead-coin',
     '/docs/thermal-foundation/lead-coin',
   ],
-  '/docs/1.12/thermal-foundation/aluminum-coin/': [
+  '/docs/1.12/thermal/aluminum-coin/': [
     '/docs/1.12/thermal-foundation-2/aluminum-coin',
+    '/docs/1.12/thermal-foundation/aluminum-coin',
     '/docs/aluminum-coin',
     '/docs/thermal-foundation-2/aluminum-coin',
     '/docs/thermal-foundation/aluminum-coin',
     '/docs/thermal-foundation/items/materials/coins/aluminum-coin',
   ],
-  '/docs/1.12/thermal-foundation/nickel-coin/': [
+  '/docs/1.12/thermal/nickel-coin/': [
     '/docs/1.12/thermal-foundation-2/nickel-coin',
+    '/docs/1.12/thermal-foundation/nickel-coin',
     '/docs/nickel-coin',
     '/docs/thermal-foundation-2/nickel-coin',
     '/docs/thermal-foundation/items/materials/coins/nickel-coin',
     '/docs/thermal-foundation/nickel-coin',
   ],
-  '/docs/1.12/thermal-foundation/platinum-coin/': [
+  '/docs/1.12/thermal/platinum-coin/': [
     '/docs/1.12/thermal-foundation-2/platinum-coin',
+    '/docs/1.12/thermal-foundation/platinum-coin',
     '/docs/platinum-coin',
     '/docs/thermal-foundation-2/platinum-coin',
     '/docs/thermal-foundation/items/materials/coins/platinum-coin',
     '/docs/thermal-foundation/platinum-coin',
   ],
-  '/docs/1.12/thermal-foundation/iridium-coin/': [
+  '/docs/1.12/thermal/iridium-coin/': [
     '/docs/1.12/thermal-foundation-2/iridium-coin',
+    '/docs/1.12/thermal-foundation/iridium-coin',
     '/docs/iridium-coin',
     '/docs/thermal-foundation-2/iridium-coin',
     '/docs/thermal-foundation/iridium-coin',
     '/docs/thermal-foundation/items/materials/coins/iridium-coin',
   ],
-  '/docs/1.12/thermal-foundation/mana-infused-coin/': [
+  '/docs/1.12/thermal/mana-infused-coin/': [
     '/docs/1.12/thermal-foundation-2/mana-infused-coin',
+    '/docs/1.12/thermal-foundation/mana-infused-coin',
     '/docs/mana-infused-coin',
     '/docs/thermal-foundation-2/mana-infused-coin',
     '/docs/thermal-foundation/items/materials/coins/mana-infused-coin',
     '/docs/thermal-foundation/mana-infused-coin',
   ],
-  '/docs/1.12/thermal-foundation/steel-coin/': [
+  '/docs/1.12/thermal/steel-coin/': [
     '/docs/1.12/thermal-foundation-2/steel-coin',
+    '/docs/1.12/thermal-foundation/steel-coin',
     '/docs/steel-coin',
     '/docs/thermal-foundation-2/steel-coin',
     '/docs/thermal-foundation/items/materials/coins/steel-coin',
     '/docs/thermal-foundation/steel-coin',
   ],
-  '/docs/1.12/thermal-foundation/electrum-coin/': [
+  '/docs/1.12/thermal/electrum-coin/': [
     '/docs/1.12/thermal-foundation-2/electrum-coin',
+    '/docs/1.12/thermal-foundation/electrum-coin',
     '/docs/electrum-coin',
     '/docs/thermal-foundation-2/electrum-coin',
     '/docs/thermal-foundation/electrum-coin',
     '/docs/thermal-foundation/items/materials/coins/electrum-coin',
   ],
-  '/docs/1.12/thermal-foundation/invar-coin/': [
+  '/docs/1.12/thermal/invar-coin/': [
     '/docs/1.12/thermal-foundation-2/invar-coin',
+    '/docs/1.12/thermal-foundation/invar-coin',
     '/docs/invar-coin',
     '/docs/thermal-foundation-2/invar-coin',
     '/docs/thermal-foundation/invar-coin',
     '/docs/thermal-foundation/items/materials/coins/invar-coin',
   ],
-  '/docs/1.12/thermal-foundation/bronze-coin/': [
+  '/docs/1.12/thermal/bronze-coin/': [
     '/docs/1.12/thermal-foundation-2/bronze-coin',
+    '/docs/1.12/thermal-foundation/bronze-coin',
     '/docs/bronze-coin',
     '/docs/thermal-foundation-2/bronze-coin',
     '/docs/thermal-foundation/bronze-coin',
     '/docs/thermal-foundation/items/materials/coins/bronze-coin',
   ],
-  '/docs/1.12/thermal-foundation/constantan-coin/': [
+  '/docs/1.12/thermal/constantan-coin/': [
     '/docs/1.12/thermal-foundation-2/constantan-coin',
+    '/docs/1.12/thermal-foundation/constantan-coin',
     '/docs/constantan-coin',
     '/docs/thermal-foundation-2/constantan-coin',
     '/docs/thermal-foundation/constantan-coin',
     '/docs/thermal-foundation/items/materials/coins/constantan-coin',
   ],
-  '/docs/1.12/thermal-foundation/signalum-coin/': [
+  '/docs/1.12/thermal/signalum-coin/': [
     '/docs/1.12/thermal-foundation-2/signalum-coin',
+    '/docs/1.12/thermal-foundation/signalum-coin',
     '/docs/signalum-coin',
     '/docs/thermal-foundation-2/signalum-coin',
     '/docs/thermal-foundation/items/materials/coins/signalum-coin',
     '/docs/thermal-foundation/signalum-coin',
   ],
-  '/docs/1.12/thermal-foundation/lumium-coin/': [
+  '/docs/1.12/thermal/lumium-coin/': [
     '/docs/1.12/thermal-foundation-2/lumium-coin',
+    '/docs/1.12/thermal-foundation/lumium-coin',
     '/docs/lumium-coin',
     '/docs/thermal-foundation-2/lumium-coin',
     '/docs/thermal-foundation/items/materials/coins/lumium-coin',
     '/docs/thermal-foundation/lumium-coin',
   ],
-  '/docs/1.12/thermal-foundation/enderium-coin/': [
+  '/docs/1.12/thermal/enderium-coin/': [
     '/docs/1.12/thermal-foundation-2/enderium-coin',
+    '/docs/1.12/thermal-foundation/enderium-coin',
     '/docs/enderium-coin',
     '/docs/thermal-foundation-2/enderium-coin',
     '/docs/thermal-foundation/enderium-coin',
     '/docs/thermal-foundation/items/materials/coins/enderium-coin',
   ],
-  '/docs/1.12/thermal-foundation/blizz-rod/': [
+  '/docs/1.12/thermal/blizz-rod/': [
     '/docs/1.12/thermal-foundation-2/blizz-rod',
+    '/docs/1.12/thermal-foundation/blizz-rod',
     '/docs/blizz-rod',
     '/docs/thermal-foundation-2/blizz-rod',
     '/docs/thermal-foundation/blizz-rod',
     '/docs/thermal-foundation/items/materials/elemental/blizz-rod',
   ],
-  '/docs/1.12/thermal-foundation/blizz-powder/': [
+  '/docs/1.12/thermal/blizz-powder/': [
     '/docs/1.12/thermal-foundation-2/blizz-powder',
+    '/docs/1.12/thermal-foundation/blizz-powder',
     '/docs/blizz-powder',
     '/docs/thermal-foundation-2/blizz-powder',
     '/docs/thermal-foundation/blizz-powder',
     '/docs/thermal-foundation/items/materials/elemental/blizz-powder',
   ],
-  '/docs/1.12/thermal-foundation/blitz-rod/': [
+  '/docs/1.12/thermal/blitz-rod/': [
     '/docs/1.12/thermal-foundation-2/blitz-rod',
+    '/docs/1.12/thermal-foundation/blitz-rod',
     '/docs/blitz-rod',
     '/docs/thermal-foundation-2/blitz-rod',
     '/docs/thermal-foundation/blitz-rod',
     '/docs/thermal-foundation/items/materials/elemental/blitz-rod',
   ],
-  '/docs/1.12/thermal-foundation/blitz-powder/': [
+  '/docs/1.12/thermal/blitz-powder/': [
     '/docs/1.12/thermal-foundation-2/blitz-powder',
+    '/docs/1.12/thermal-foundation/blitz-powder',
     '/docs/blitz-powder',
     '/docs/thermal-foundation-2/blitz-powder',
     '/docs/thermal-foundation/blitz-powder',
     '/docs/thermal-foundation/items/materials/elemental/blitz-powder',
   ],
-  '/docs/1.12/thermal-foundation/basalz-rod/': [
+  '/docs/1.12/thermal/basalz-rod/': [
     '/docs/1.12/thermal-foundation-2/basalz-rod',
+    '/docs/1.12/thermal-foundation/basalz-rod',
     '/docs/basalz-rod',
     '/docs/thermal-foundation-2/basalz-rod',
     '/docs/thermal-foundation/basalz-rod',
     '/docs/thermal-foundation/items/materials/elemental/basalz-rod',
   ],
-  '/docs/1.12/thermal-foundation/basalz-powder/': [
+  '/docs/1.12/thermal/basalz-powder/': [
     '/docs/1.12/thermal-foundation-2/basalz-powder',
+    '/docs/1.12/thermal-foundation/basalz-powder',
     '/docs/basalz-powder',
     '/docs/thermal-foundation-2/basalz-powder',
     '/docs/thermal-foundation/basalz-powder',
     '/docs/thermal-foundation/items/materials/elemental/basalz-powder',
   ],
-  '/docs/1.12/thermal-foundation/pyrotheum-dust/': [
+  '/docs/1.12/thermal/pyrotheum-dust/': [
     '/docs/1.12/thermal-foundation-2/pyrotheum-dust',
+    '/docs/1.12/thermal-foundation/pyrotheum-dust',
     '/docs/pyrotheum-dust',
     '/docs/thermal-foundation-2/pyrotheum-dust',
     '/docs/thermal-foundation/items/materials/elemental/pyrotheum-dust',
     '/docs/thermal-foundation/materials/pyrotheum-dust',
     '/docs/thermal-foundation/pyrotheum-dust',
   ],
-  '/docs/1.12/thermal-foundation/cryotheum-dust/': [
+  '/docs/1.12/thermal/cryotheum-dust/': [
     '/docs/1.12/thermal-foundation-2/cryotheum-dust',
+    '/docs/1.12/thermal-foundation/cryotheum-dust',
     '/docs/cryotheum-dust',
     '/docs/thermal-foundation-2/cryotheum-dust',
     '/docs/thermal-foundation/cryotheum-dust',
     '/docs/thermal-foundation/items/materials/elemental/cryotheum-dust',
     '/docs/thermal-foundation/materials/cryotheum-dust',
   ],
-  '/docs/1.12/thermal-foundation/aerotheum-dust/': [
+  '/docs/1.12/thermal/aerotheum-dust/': [
     '/docs/1.12/thermal-foundation-2/aerotheum-dust',
+    '/docs/1.12/thermal-foundation/aerotheum-dust',
     '/docs/aerotheum-dust',
     '/docs/thermal-foundation-2/aerotheum-dust',
     '/docs/thermal-foundation/aerotheum-dust',
     '/docs/thermal-foundation/items/materials/elemental/aerotheum-dust',
     '/docs/thermal-foundation/materials/aerotheum-dust',
   ],
-  '/docs/1.12/thermal-foundation/petrotheum-dust/': [
+  '/docs/1.12/thermal/petrotheum-dust/': [
     '/docs/1.12/thermal-foundation-2/petrotheum-dust',
+    '/docs/1.12/thermal-foundation/petrotheum-dust',
     '/docs/petrotheum-dust',
     '/docs/thermal-foundation-2/petrotheum-dust',
     '/docs/thermal-foundation/items/materials/elemental/petrotheum-dust',
     '/docs/thermal-foundation/materials/petrotheum-dust',
     '/docs/thermal-foundation/petrotheum-dust',
   ],
-  '/docs/1.12/thermal-foundation/redstone-servo/': [
+  '/docs/1.12/thermal/redstone-servo/': [
     '/docs/1.12/thermal-foundation-2/redstone-servo',
+    '/docs/1.12/thermal-foundation/redstone-servo',
     '/docs/redstone-servo',
     '/docs/thermal-foundation-2/redstone-servo',
     '/docs/thermal-foundation/items/materials/parts/redstone-servo',
     '/docs/thermal-foundation/redstone-servo',
   ],
-  '/docs/1.12/thermal-foundation/redstone-reception-coil/': [
+  '/docs/1.12/thermal/redstone-reception-coil/': [
     '/docs/1.12/thermal-foundation-2/redstone-reception-coil',
+    '/docs/1.12/thermal-foundation/redstone-reception-coil',
     '/docs/redstone-reception-coil',
     '/docs/thermal-foundation-2/redstone-reception-coil',
     '/docs/thermal-foundation/items/materials/parts/redstone-reception-coil',
     '/docs/thermal-foundation/redstone-reception-coil',
   ],
-  '/docs/1.12/thermal-foundation/redstone-transmission-coil/': [
+  '/docs/1.12/thermal/redstone-transmission-coil/': [
     '/docs/1.12/thermal-foundation-2/redstone-transmission-coil',
+    '/docs/1.12/thermal-foundation/redstone-transmission-coil',
     '/docs/redstone-transmission-coil',
     '/docs/thermal-foundation-2/redstone-transmission-coil',
     '/docs/thermal-foundation/items/materials/parts/redstone-transmission-coil',
     '/docs/thermal-foundation/redstone-transmission-coil',
   ],
-  '/docs/1.12/thermal-foundation/redstone-conductance-coil/': [
+  '/docs/1.12/thermal/redstone-conductance-coil/': [
     '/docs/1.12/thermal-foundation-2/redstone-conductance-coil',
+    '/docs/1.12/thermal-foundation/redstone-conductance-coil',
     '/docs/redstone-conductance-coil',
     '/docs/thermal-foundation-2/redstone-conductance-coil',
     '/docs/thermal-foundation/items/materials/parts/redstone-conductance-coil',
     '/docs/thermal-foundation/redstone-conductance-coil',
   ],
-  '/docs/1.12/thermal-foundation/tool-casing/': [
+  '/docs/1.12/thermal/tool-casing/': [
     '/docs/1.12/thermal-foundation-2/tool-casing',
+    '/docs/1.12/thermal-foundation/tool-casing',
     '/docs/thermal-foundation-2/tool-casing',
     '/docs/thermal-foundation/tool-casing',
     '/docs/tool-casing',
   ],
-  '/docs/1.12/thermal-foundation/drill-head/': [
+  '/docs/1.12/thermal/drill-head/': [
     '/docs/1.12/thermal-foundation-2/drill-head',
+    '/docs/1.12/thermal-foundation/drill-head',
     '/docs/drill-head',
     '/docs/thermal-foundation-2/drill-head',
     '/docs/thermal-foundation/drill-head',
   ],
-  '/docs/1.12/thermal-foundation/saw-blade/': [
+  '/docs/1.12/thermal/saw-blade/': [
     '/docs/1.12/thermal-foundation-2/saw-blade',
+    '/docs/1.12/thermal-foundation/saw-blade',
     '/docs/saw-blade',
     '/docs/thermal-foundation-2/saw-blade',
     '/docs/thermal-foundation/saw-blade',
   ],
-  '/docs/1.12/thermal-foundation/sulfur/': [
+  '/docs/1.12/thermal/sulfur/': [
     '/docs/1.12/thermal-foundation-2/sulfur',
+    '/docs/1.12/thermal-foundation/sulfur',
     '/docs/sulfur',
     '/docs/thermal-foundation-2/sulfur',
     '/docs/thermal-foundation/items/materials/other/sulfur',
     '/docs/thermal-foundation/materials/sulfur',
     '/docs/thermal-foundation/sulfur',
   ],
-  '/docs/1.12/thermal-foundation/niter/': [
+  '/docs/1.12/thermal/niter/': [
     '/docs/1.12/thermal-foundation-2/niter',
+    '/docs/1.12/thermal-foundation/niter',
     '/docs/niter',
     '/docs/thermal-foundation-2/niter',
     '/docs/thermal-foundation/items/materials/other/niter',
     '/docs/thermal-foundation/materials/niter',
     '/docs/thermal-foundation/niter',
   ],
-  '/docs/1.12/thermal-foundation/sawdust/': [
+  '/docs/1.12/thermal/sawdust/': [
     '/docs/1.12/thermal-foundation-2/sawdust',
+    '/docs/1.12/thermal-foundation/sawdust',
     '/docs/sawdust',
     '/docs/thermal-expansion/materials/sawdust',
     '/docs/thermal-foundation-2/sawdust',
@@ -1450,56 +1606,65 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/materials/sawdust',
     '/docs/thermal-foundation/sawdust',
   ],
-  '/docs/1.12/thermal-foundation/compressed-sawdust/': [
+  '/docs/1.12/thermal/compressed-sawdust/': [
     '/docs/1.12/thermal-foundation-2/compressed-sawdust',
+    '/docs/1.12/thermal-foundation/compressed-sawdust',
     '/docs/compressed-sawdust',
     '/docs/thermal-foundation-2/compressed-sawdust',
     '/docs/thermal-foundation/compressed-sawdust',
     '/docs/thermal-foundation/items/materials/other/compressed-sawdust',
   ],
-  '/docs/1.12/thermal-foundation/coal-coke/': [
+  '/docs/1.12/thermal/coal-coke/': [
     '/docs/1.12/thermal-foundation-2/coal-coke',
+    '/docs/1.12/thermal-foundation/coal-coke',
     '/docs/coal-coke',
     '/docs/thermal-foundation-2/coal-coke',
     '/docs/thermal-foundation/coal-coke',
     '/docs/thermal-foundation/items/materials/other/coal-coke',
   ],
-  '/docs/1.12/thermal-foundation/pulped-biomass/': [
+  '/docs/1.12/thermal/pulped-biomass/': [
     '/docs/1.12/thermal-foundation-2/pulped-biomass',
+    '/docs/1.12/thermal-foundation/pulped-biomass',
     '/docs/thermal-foundation-2/pulped-biomass',
     '/docs/thermal-foundation/pulped-biomass',
   ],
-  '/docs/1.12/thermal-foundation/rich-biomass/': [
+  '/docs/1.12/thermal/rich-biomass/': [
     '/docs/1.12/thermal-foundation-2/rich-biomass',
+    '/docs/1.12/thermal-foundation/rich-biomass',
     '/docs/thermal-foundation-2/rich-biomass',
     '/docs/thermal-foundation/rich-biomass',
   ],
-  '/docs/1.12/thermal-foundation/pulped-bioblend/': [
+  '/docs/1.12/thermal/pulped-bioblend/': [
     '/docs/1.12/thermal-foundation-2/pulped-bioblend',
+    '/docs/1.12/thermal-foundation/pulped-bioblend',
     '/docs/thermal-foundation-2/pulped-bioblend',
     '/docs/thermal-foundation/pulped-bioblend',
   ],
-  '/docs/1.12/thermal-foundation/rich-bioblend/': [
+  '/docs/1.12/thermal/rich-bioblend/': [
     '/docs/1.12/thermal-foundation-2/rich-bioblend',
+    '/docs/1.12/thermal-foundation/rich-bioblend',
     '/docs/thermal-foundation-2/rich-bioblend',
     '/docs/thermal-foundation/rich-bioblend',
   ],
-  '/docs/1.12/thermal-foundation/rosin/': [
+  '/docs/1.12/thermal/rosin/': [
     '/docs/1.12/thermal-foundation-2/rosin',
+    '/docs/1.12/thermal-foundation/rosin',
     '/docs/rosin',
     '/docs/thermal-foundation-2/rosin',
     '/docs/thermal-foundation/items/materials/other/rosin',
     '/docs/thermal-foundation/rosin',
   ],
-  '/docs/1.12/thermal-foundation/tar/': [
+  '/docs/1.12/thermal/tar/': [
     '/docs/1.12/thermal-foundation-2/tar',
+    '/docs/1.12/thermal-foundation/tar',
     '/docs/tar',
     '/docs/thermal-foundation-2/tar',
     '/docs/thermal-foundation/items/materials/other/tar',
     '/docs/thermal-foundation/tar',
   ],
-  '/docs/1.12/thermal-foundation/slag/': [
+  '/docs/1.12/thermal/slag/': [
     '/docs/1.12/thermal-foundation-2/slag',
+    '/docs/1.12/thermal-foundation/slag',
     '/docs/slag',
     '/docs/thermal-expansion/materials/slag',
     '/docs/thermal-foundation-2/slag',
@@ -1507,112 +1672,127 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/materials/slag',
     '/docs/thermal-foundation/slag',
   ],
-  '/docs/1.12/thermal-foundation/rich-slag/': [
+  '/docs/1.12/thermal/rich-slag/': [
     '/docs/1.12/thermal-foundation-2/rich-slag',
+    '/docs/1.12/thermal-foundation/rich-slag',
     '/docs/rich-slag',
     '/docs/thermal-foundation-2/rich-slag',
     '/docs/thermal-foundation/items/materials/other/rich-slag',
     '/docs/thermal-foundation/rich-slag',
   ],
-  '/docs/1.12/thermal-foundation/cinnabar/': [
+  '/docs/1.12/thermal/cinnabar/': [
     '/docs/1.12/thermal-foundation-2/cinnabar',
+    '/docs/1.12/thermal-foundation/cinnabar',
     '/docs/cinnabar',
     '/docs/thermal-foundation-2/cinnabar',
     '/docs/thermal-foundation/cinnabar',
     '/docs/thermal-foundation/items/materials/other/cinnabar',
     '/docs/thermal-foundation/materials/cinnabar',
   ],
-  '/docs/1.12/thermal-foundation/bitumen/': [
+  '/docs/1.12/thermal/bitumen/': [
     '/docs/1.12/thermal-foundation-2/bitumen',
+    '/docs/1.12/thermal-foundation/bitumen',
     '/docs/bitumen',
     '/docs/thermal-foundation-2/bitumen',
     '/docs/thermal-foundation/bitumen',
     '/docs/thermal-foundation/items/materials/other/bitumen',
   ],
-  '/docs/1.12/thermal-foundation/destabilized-clathrate/': [
+  '/docs/1.12/thermal/destabilized-clathrate/': [
     '/docs/1.12/thermal-foundation-2/destabilized-clathrate',
+    '/docs/1.12/thermal-foundation/destabilized-clathrate',
     '/docs/destabilized-clathrate',
     '/docs/thermal-foundation-2/destabilized-clathrate',
     '/docs/thermal-foundation/destabilized-clathrate',
     '/docs/thermal-foundation/items/materials/other/destabilized-clathrate',
   ],
-  '/docs/1.12/thermal-foundation/energized-clathrate/': [
+  '/docs/1.12/thermal/energized-clathrate/': [
     '/docs/1.12/thermal-foundation-2/energized-clathrate',
+    '/docs/1.12/thermal-foundation/energized-clathrate',
     '/docs/energized-clathrate',
     '/docs/thermal-foundation-2/energized-clathrate',
     '/docs/thermal-foundation/energized-clathrate',
     '/docs/thermal-foundation/items/materials/other/energized-clathrate',
   ],
-  '/docs/1.12/thermal-foundation/resonant-clathrate/': [
+  '/docs/1.12/thermal/resonant-clathrate/': [
     '/docs/1.12/thermal-foundation-2/resonant-clathrate',
+    '/docs/1.12/thermal-foundation/resonant-clathrate',
     '/docs/resonant-clathrate',
     '/docs/thermal-foundation-2/resonant-clathrate',
     '/docs/thermal-foundation/items/materials/other/resonant-clathrate',
     '/docs/thermal-foundation/resonant-clathrate',
   ],
-  '/docs/1.12/thermal-foundation/pigments/': [
+  '/docs/1.12/thermal/pigments/': [
     '/docs/1.12/thermal-foundation-2/pigments',
+    '/docs/1.12/thermal-foundation/pigments',
     '/docs/pigments',
     '/docs/thermal-foundation-2/pigments',
     '/docs/thermal-foundation/pigments',
   ],
-  '/docs/1.12/thermal-foundation/mana-dust/': [
+  '/docs/1.12/thermal/mana-dust/': [
     '/docs/1.12/thermal-foundation-2/mana-dust',
+    '/docs/1.12/thermal-foundation/mana-dust',
     '/docs/mana-dust',
     '/docs/thermal-foundation-2/mana-dust',
     '/docs/thermal-foundation/items/materials/other/mana-dust',
     '/docs/thermal-foundation/mana-dust',
     '/docs/thermal-foundation/materials/mana-dust',
   ],
-  '/docs/1.12/thermal-foundation/geode/': [
+  '/docs/1.12/thermal/geode/': [
     '/docs/1.12/thermal-foundation-2/geode',
+    '/docs/1.12/thermal-foundation/geode',
     '/docs/geode',
     '/docs/thermal-foundation-2/geode',
     '/docs/thermal-foundation/geode',
     '/docs/thermal-foundation/items/materials/other/geode',
   ],
-  '/docs/1.12/thermal-foundation/crescent-hammer/': [
+  '/docs/1.12/thermal/crescent-hammer/': [
     '/docs/1.12/thermal-foundation-2/crescent-hammer',
+    '/docs/1.12/thermal-foundation/crescent-hammer',
     '/docs/crescent-hammer',
     '/docs/thermal-foundation-2/crescent-hammer',
     '/docs/thermal-foundation/crescent-hammer',
     '/docs/thermal-foundation/items/crescent-hammer',
     '/docs/thermal-foundation/items/tools/crescent-hammer',
   ],
-  '/docs/1.12/thermal-foundation/multimeter/': [
+  '/docs/1.12/thermal/multimeter/': [
     '/docs/1.12/thermal-foundation-2/multimeter',
+    '/docs/1.12/thermal-foundation/multimeter',
     '/docs/multimeter',
     '/docs/thermal-foundation-2/multimeter',
     '/docs/thermal-foundation/items/multimeter',
     '/docs/thermal-foundation/items/tools/multimeter',
     '/docs/thermal-foundation/multimeter',
   ],
-  '/docs/1.12/thermal-foundation/upgrade-kits/': [
+  '/docs/1.12/thermal/upgrade-kits/': [
     '/docs/1.12/thermal-foundation-2/upgrade-kits',
+    '/docs/1.12/thermal-foundation/upgrade-kits',
     '/docs/thermal-expansion/tiers-and-augments/upgrade-kits',
     '/docs/thermal-expansion/tiers/upgrade-kits',
     '/docs/thermal-foundation-2/upgrade-kits',
     '/docs/thermal-foundation/upgrade-kits',
     '/docs/upgrade-kits',
   ],
-  '/docs/1.12/thermal-foundation/conversion-kits/': [
+  '/docs/1.12/thermal/conversion-kits/': [
     '/docs/1.12/thermal-foundation-2/conversion-kits',
+    '/docs/1.12/thermal-foundation/conversion-kits',
     '/docs/conversion-kits',
     '/docs/thermal-expansion/tiers-and-augments/conversion-kits',
     '/docs/thermal-expansion/tiers/conversion-kits',
     '/docs/thermal-foundation-2/conversion-kits',
     '/docs/thermal-foundation/conversion-kits',
   ],
-  '/docs/1.12/thermal-foundation/signalum-security-lock/': [
+  '/docs/1.12/thermal/signalum-security-lock/': [
     '/docs/1.12/thermal-foundation-2/signalum-security-lock',
+    '/docs/1.12/thermal-foundation/signalum-security-lock',
     '/docs/signalum-security-lock',
     '/docs/thermal-foundation-2/signalum-security-lock',
     '/docs/thermal-foundation/items/other/signalum-security-lock',
     '/docs/thermal-foundation/items/signalum-security-lock',
     '/docs/thermal-foundation/signalum-security-lock',
   ],
-  '/docs/1.12/thermal-foundation/redprint/': [
+  '/docs/1.12/thermal/redprint/': [
     '/docs/1.12/thermal-foundation-2/redprint',
+    '/docs/1.12/thermal-foundation/redprint',
     '/docs/redprint',
     '/docs/thermal-foundation-2/redprint',
     '/docs/thermal-foundation/items/other/schematic',
@@ -1621,22 +1801,25 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/items/tools/redprint',
     '/docs/thermal-foundation/redprint',
   ],
-  '/docs/1.12/thermal-foundation/forge-lexicon/': [
+  '/docs/1.12/thermal/forge-lexicon/': [
     '/docs/1.12/thermal-foundation-2/forge-lexicon',
+    '/docs/1.12/thermal-foundation/forge-lexicon',
     '/docs/forge-lexicon',
     '/docs/thermal-foundation-2/forge-lexicon',
     '/docs/thermal-foundation/forge-lexicon',
     '/docs/thermal-foundation/items/forge-lexicon',
     '/docs/thermal-foundation/items/tools/forge-lexicon',
   ],
-  '/docs/1.12/thermal-foundation/tome-of-knowledge/': [
+  '/docs/1.12/thermal/tome-of-knowledge/': [
     '/docs/1.12/thermal-foundation-2/tome-of-knowledge',
+    '/docs/1.12/thermal-foundation/tome-of-knowledge',
     '/docs/thermal-foundation-2/tome-of-knowledge',
     '/docs/thermal-foundation/tome-of-knowledge',
     '/docs/tome-of-knowledge',
   ],
-  '/docs/1.12/thermal-foundation/phyto-gro/': [
+  '/docs/1.12/thermal/phyto-gro/': [
     '/docs/1.12/thermal-foundation-2/phyto-gro',
+    '/docs/1.12/thermal-foundation/phyto-gro',
     '/docs/phyto-gro',
     '/docs/thermal-expansion/materials/phyto-gro',
     '/docs/thermal-foundation-2/phyto-gro',
@@ -1644,40 +1827,46 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/materials/phyto-gro',
     '/docs/thermal-foundation/phyto-gro',
   ],
-  '/docs/1.12/thermal-foundation/rich-phyto-gro/': [
+  '/docs/1.12/thermal/rich-phyto-gro/': [
     '/docs/1.12/thermal-foundation-2/rich-phyto-gro',
+    '/docs/1.12/thermal-foundation/rich-phyto-gro',
     '/docs/rich-phyto-gro',
     '/docs/thermal-foundation-2/rich-phyto-gro',
     '/docs/thermal-foundation/items/materials/other/rich-phyto-gro',
     '/docs/thermal-foundation/rich-phyto-gro',
   ],
-  '/docs/1.12/thermal-foundation/fluxed-phyto-gro/': [
+  '/docs/1.12/thermal/fluxed-phyto-gro/': [
     '/docs/1.12/thermal-foundation-2/fluxed-phyto-gro',
+    '/docs/1.12/thermal-foundation/fluxed-phyto-gro',
     '/docs/fluxed-phyto-gro',
     '/docs/thermal-foundation-2/fluxed-phyto-gro',
     '/docs/thermal-foundation/fluxed-phyto-gro',
     '/docs/thermal-foundation/items/materials/other/fluxed-phyto-gro',
   ],
-  '/docs/1.12/thermal-foundation/aqua-chow/': [
+  '/docs/1.12/thermal/aqua-chow/': [
     '/docs/1.12/thermal-foundation-2/aqua-chow',
+    '/docs/1.12/thermal-foundation/aqua-chow',
     '/docs/aqua-chow',
     '/docs/thermal-foundation-2/aqua-chow',
     '/docs/thermal-foundation/aqua-chow',
   ],
-  '/docs/1.12/thermal-foundation/rich-aqua-chow/': [
+  '/docs/1.12/thermal/rich-aqua-chow/': [
     '/docs/1.12/thermal-foundation-2/rich-aqua-chow',
+    '/docs/1.12/thermal-foundation/rich-aqua-chow',
     '/docs/rich-aqua-chow',
     '/docs/thermal-foundation-2/rich-aqua-chow',
     '/docs/thermal-foundation/rich-aqua-chow',
   ],
-  '/docs/1.12/thermal-foundation/fluxed-aqua-chow/': [
+  '/docs/1.12/thermal/fluxed-aqua-chow/': [
     '/docs/1.12/thermal-foundation-2/fluxed-aqua-chow',
+    '/docs/1.12/thermal-foundation/fluxed-aqua-chow',
     '/docs/fluxed-aqua-chow',
     '/docs/thermal-foundation-2/fluxed-aqua-chow',
     '/docs/thermal-foundation/fluxed-aqua-chow',
   ],
-  '/docs/1.12/thermal-foundation/block-of-copper/': [
+  '/docs/1.12/thermal/block-of-copper/': [
     '/docs/1.12/thermal-foundation-2/block-of-copper',
+    '/docs/1.12/thermal-foundation/block-of-copper',
     '/docs/block-of-copper',
     '/docs/copper-block',
     '/docs/thermal-foundation-2/block-of-copper',
@@ -1685,148 +1874,167 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/blocks/metal/copper-block',
     '/docs/thermal-foundation/blocks/storage-blocks',
   ],
-  '/docs/1.12/thermal-foundation/block-of-tin/': [
+  '/docs/1.12/thermal/block-of-tin/': [
     '/docs/1.12/thermal-foundation-2/block-of-tin',
+    '/docs/1.12/thermal-foundation/block-of-tin',
     '/docs/block-of-tin',
     '/docs/thermal-foundation-2/block-of-tin',
     '/docs/thermal-foundation/block-of-tin',
     '/docs/thermal-foundation/blocks/metal/tin-block',
     '/docs/tin-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-silver/': [
+  '/docs/1.12/thermal/block-of-silver/': [
     '/docs/1.12/thermal-foundation-2/block-of-silver',
+    '/docs/1.12/thermal-foundation/block-of-silver',
     '/docs/block-of-silver',
     '/docs/silver-block',
     '/docs/thermal-foundation-2/block-of-silver',
     '/docs/thermal-foundation/block-of-silver',
     '/docs/thermal-foundation/blocks/metal/silver-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-lead/': [
+  '/docs/1.12/thermal/block-of-lead/': [
     '/docs/1.12/thermal-foundation-2/block-of-lead',
+    '/docs/1.12/thermal-foundation/block-of-lead',
     '/docs/block-of-lead',
     '/docs/lead-block',
     '/docs/thermal-foundation-2/block-of-lead',
     '/docs/thermal-foundation/block-of-lead',
     '/docs/thermal-foundation/blocks/metal/lead-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-aluminum/': [
+  '/docs/1.12/thermal/block-of-aluminum/': [
     '/docs/1.12/thermal-foundation-2/block-of-aluminum',
+    '/docs/1.12/thermal-foundation/block-of-aluminum',
     '/docs/aluminum-block',
     '/docs/block-of-aluminum',
     '/docs/thermal-foundation-2/block-of-aluminum',
     '/docs/thermal-foundation/block-of-aluminum',
     '/docs/thermal-foundation/blocks/metal/aluminum-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-nickel/': [
+  '/docs/1.12/thermal/block-of-nickel/': [
     '/docs/1.12/thermal-foundation-2/block-of-nickel',
+    '/docs/1.12/thermal-foundation/block-of-nickel',
     '/docs/block-of-nickel',
     '/docs/nickel-block',
     '/docs/thermal-foundation-2/block-of-nickel',
     '/docs/thermal-foundation/block-of-nickel',
     '/docs/thermal-foundation/blocks/metal/nickel-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-platinum/': [
+  '/docs/1.12/thermal/block-of-platinum/': [
     '/docs/1.12/thermal-foundation-2/block-of-platinum',
+    '/docs/1.12/thermal-foundation/block-of-platinum',
     '/docs/block-of-platinum',
     '/docs/platinum-block',
     '/docs/thermal-foundation-2/block-of-platinum',
     '/docs/thermal-foundation/block-of-platinum',
     '/docs/thermal-foundation/blocks/metal/platinum-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-iridium/': [
+  '/docs/1.12/thermal/block-of-iridium/': [
     '/docs/1.12/thermal-foundation-2/block-of-iridium',
+    '/docs/1.12/thermal-foundation/block-of-iridium',
     '/docs/block-of-iridium',
     '/docs/iridium-block',
     '/docs/thermal-foundation-2/block-of-iridium',
     '/docs/thermal-foundation/block-of-iridium',
     '/docs/thermal-foundation/blocks/metal/iridium-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-mana-infused-metal/': [
+  '/docs/1.12/thermal/block-of-mana-infused-metal/': [
     '/docs/1.12/thermal-foundation-2/block-of-mana-infused-metal',
+    '/docs/1.12/thermal-foundation/block-of-mana-infused-metal',
     '/docs/block-of-mana-infused-metal',
     '/docs/mana-infused-block',
     '/docs/thermal-foundation-2/block-of-mana-infused-metal',
     '/docs/thermal-foundation/block-of-mana-infused-metal',
     '/docs/thermal-foundation/blocks/metal/mana-infused-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-steel/': [
+  '/docs/1.12/thermal/block-of-steel/': [
     '/docs/1.12/thermal-foundation-2/block-of-steel',
+    '/docs/1.12/thermal-foundation/block-of-steel',
     '/docs/block-of-steel',
     '/docs/steel-block',
     '/docs/thermal-foundation-2/block-of-steel',
     '/docs/thermal-foundation/block-of-steel',
     '/docs/thermal-foundation/blocks/metal/steel-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-electrum/': [
+  '/docs/1.12/thermal/block-of-electrum/': [
     '/docs/1.12/thermal-foundation-2/block-of-electrum',
+    '/docs/1.12/thermal-foundation/block-of-electrum',
     '/docs/block-of-electrum',
     '/docs/electrum-block',
     '/docs/thermal-foundation-2/block-of-electrum',
     '/docs/thermal-foundation/block-of-electrum',
     '/docs/thermal-foundation/blocks/metal/electrum-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-invar/': [
+  '/docs/1.12/thermal/block-of-invar/': [
     '/docs/1.12/thermal-foundation-2/block-of-invar',
+    '/docs/1.12/thermal-foundation/block-of-invar',
     '/docs/block-of-invar',
     '/docs/invar-block',
     '/docs/thermal-foundation-2/block-of-invar',
     '/docs/thermal-foundation/block-of-invar',
     '/docs/thermal-foundation/blocks/metal/invar-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-bronze/': [
+  '/docs/1.12/thermal/block-of-bronze/': [
     '/docs/1.12/thermal-foundation-2/block-of-bronze',
+    '/docs/1.12/thermal-foundation/block-of-bronze',
     '/docs/block-of-bronze',
     '/docs/bronze-block',
     '/docs/thermal-foundation-2/block-of-bronze',
     '/docs/thermal-foundation/block-of-bronze',
     '/docs/thermal-foundation/blocks/metal/bronze-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-constantan/': [
+  '/docs/1.12/thermal/block-of-constantan/': [
     '/docs/1.12/thermal-foundation-2/block-of-constantan',
+    '/docs/1.12/thermal-foundation/block-of-constantan',
     '/docs/block-of-constantan',
     '/docs/constantan-block',
     '/docs/thermal-foundation-2/block-of-constantan',
     '/docs/thermal-foundation/block-of-constantan',
     '/docs/thermal-foundation/blocks/metal/constantan-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-signalum/': [
+  '/docs/1.12/thermal/block-of-signalum/': [
     '/docs/1.12/thermal-foundation-2/block-of-signalum',
+    '/docs/1.12/thermal-foundation/block-of-signalum',
     '/docs/block-of-signalum',
     '/docs/signalum-block',
     '/docs/thermal-foundation-2/block-of-signalum',
     '/docs/thermal-foundation/block-of-signalum',
     '/docs/thermal-foundation/blocks/metal/signalum-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-lumium/': [
+  '/docs/1.12/thermal/block-of-lumium/': [
     '/docs/1.12/thermal-foundation-2/block-of-lumium',
+    '/docs/1.12/thermal-foundation/block-of-lumium',
     '/docs/block-of-lumium',
     '/docs/lumium-block',
     '/docs/thermal-foundation-2/block-of-lumium',
     '/docs/thermal-foundation/block-of-lumium',
     '/docs/thermal-foundation/blocks/metal/lumium-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-enderium/': [
+  '/docs/1.12/thermal/block-of-enderium/': [
     '/docs/1.12/thermal-foundation-2/block-of-enderium',
+    '/docs/1.12/thermal-foundation/block-of-enderium',
     '/docs/block-of-enderium',
     '/docs/enderium-block',
     '/docs/thermal-foundation-2/block-of-enderium',
     '/docs/thermal-foundation/block-of-enderium',
     '/docs/thermal-foundation/blocks/metal/enderium-block',
   ],
-  '/docs/1.12/thermal-foundation/block-of-charcoal/': [
+  '/docs/1.12/thermal/block-of-charcoal/': [
     '/docs/1.12/thermal-foundation-2/block-of-charcoal',
+    '/docs/1.12/thermal-foundation/block-of-charcoal',
     '/docs/block-of-charcoal',
     '/docs/thermal-foundation-2/block-of-charcoal',
     '/docs/thermal-foundation/block-of-charcoal',
   ],
-  '/docs/1.12/thermal-foundation/block-of-coal-coke/': [
+  '/docs/1.12/thermal/block-of-coal-coke/': [
     '/docs/1.12/thermal-foundation-2/block-of-coal-coke',
+    '/docs/1.12/thermal-foundation/block-of-coal-coke',
     '/docs/block-of-coal-coke',
     '/docs/thermal-foundation-2/block-of-coal-coke',
     '/docs/thermal-foundation/block-of-coal-coke',
   ],
-  '/docs/1.12/thermal-foundation/hardened-glass/': [
+  '/docs/1.12/thermal/hardened-glass/': [
     '/docs/1.12/thermal-foundation-2/hardened-glass',
+    '/docs/1.12/thermal-foundation/hardened-glass',
     '/docs/hardened-glass',
     '/docs/thermal-expansion/materials/hardened-glass',
     '/docs/thermal-foundation-2/hardened-glass',
@@ -1834,8 +2042,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/blocks/hardened-glass',
     '/docs/thermal-foundation/hardened-glass',
   ],
-  '/docs/1.12/thermal-foundation/rockwool/': [
+  '/docs/1.12/thermal/rockwool/': [
     '/docs/1.12/thermal-foundation-2/rockwool',
+    '/docs/1.12/thermal-foundation/rockwool',
     '/docs/rockwool',
     '/docs/thermal-expansion/materials/rockwool',
     '/docs/thermal-foundation-2/rockwool',
@@ -1843,178 +2052,203 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/blocks/rockwool',
     '/docs/thermal-foundation/rockwool',
   ],
-  '/docs/1.12/thermal-foundation/destabilized-redstone/': [
+  '/docs/1.12/thermal/destabilized-redstone/': [
     '/docs/1.12/thermal-foundation-2/destabilized-redstone',
+    '/docs/1.12/thermal-foundation/destabilized-redstone',
     '/docs/destabilized-redstone',
     '/docs/thermal-foundation-2/destabilized-redstone',
     '/docs/thermal-foundation/destabilized-redstone',
     '/docs/thermal-foundation/fluids/destabilized-redstone',
     '/docs/thermal-foundation/fluids/molten/destabilized-redstone',
   ],
-  '/docs/1.12/thermal-foundation/energized-glowstone/': [
+  '/docs/1.12/thermal/energized-glowstone/': [
     '/docs/1.12/thermal-foundation-2/energized-glowstone',
+    '/docs/1.12/thermal-foundation/energized-glowstone',
     '/docs/energized-glowstone',
     '/docs/thermal-foundation-2/energized-glowstone',
     '/docs/thermal-foundation/energized-glowstone',
     '/docs/thermal-foundation/fluids/energized-glowstone',
     '/docs/thermal-foundation/fluids/molten/energized-glowstone',
   ],
-  '/docs/1.12/thermal-foundation/resonant-ender/': [
+  '/docs/1.12/thermal/resonant-ender/': [
     '/docs/1.12/thermal-foundation-2/resonant-ender',
+    '/docs/1.12/thermal-foundation/resonant-ender',
     '/docs/resonant-ender',
     '/docs/thermal-foundation-2/resonant-ender',
     '/docs/thermal-foundation/fluids/molten/resonant-ender',
     '/docs/thermal-foundation/fluids/resonant-ender',
     '/docs/thermal-foundation/resonant-ender',
   ],
-  '/docs/1.12/thermal-foundation/blazing-pyrotheum/': [
+  '/docs/1.12/thermal/blazing-pyrotheum/': [
     '/docs/1.12/thermal-foundation-2/blazing-pyrotheum',
+    '/docs/1.12/thermal-foundation/blazing-pyrotheum',
     '/docs/blazing-pyrotheum',
     '/docs/thermal-foundation-2/blazing-pyrotheum',
     '/docs/thermal-foundation/blazing-pyrotheum',
     '/docs/thermal-foundation/fluids/blazing-pyrotheum',
     '/docs/thermal-foundation/fluids/elemental/blazing-pyrotheum',
   ],
-  '/docs/1.12/thermal-foundation/gelid-cryotheum/': [
+  '/docs/1.12/thermal/gelid-cryotheum/': [
     '/docs/1.12/thermal-foundation-2/gelid-cryotheum',
+    '/docs/1.12/thermal-foundation/gelid-cryotheum',
     '/docs/gelid-cryotheum',
     '/docs/thermal-foundation-2/gelid-cryotheum',
     '/docs/thermal-foundation/fluids/elemental/gelid-cryotheum',
     '/docs/thermal-foundation/fluids/gelid-cryotheum',
     '/docs/thermal-foundation/gelid-cryotheum',
   ],
-  '/docs/1.12/thermal-foundation/zephyrean-aerotheum/': [
+  '/docs/1.12/thermal/zephyrean-aerotheum/': [
     '/docs/1.12/thermal-foundation-2/zephyrean-aerotheum',
+    '/docs/1.12/thermal-foundation/zephyrean-aerotheum',
     '/docs/thermal-foundation-2/zephyrean-aerotheum',
     '/docs/thermal-foundation/fluids/elemental/zephyrean-aerotheum',
     '/docs/thermal-foundation/fluids/zephyrean-aerotheum',
     '/docs/thermal-foundation/zephyrean-aerotheum',
     '/docs/zephyrean-aerotheum',
   ],
-  '/docs/1.12/thermal-foundation/tectonic-petrotheum/': [
+  '/docs/1.12/thermal/tectonic-petrotheum/': [
     '/docs/1.12/thermal-foundation-2/tectonic-petrotheum',
+    '/docs/1.12/thermal-foundation/tectonic-petrotheum',
     '/docs/tectonic-petrotheum',
     '/docs/thermal-foundation-2/tectonic-petrotheum',
     '/docs/thermal-foundation/fluids/elemental/tectonic-petrotheum',
     '/docs/thermal-foundation/fluids/tectonic-petrotheum',
     '/docs/thermal-foundation/tectonic-petrotheum',
   ],
-  '/docs/1.12/thermal-foundation/liquifacted-coal/': [
+  '/docs/1.12/thermal/liquifacted-coal/': [
     '/docs/1.12/thermal-foundation-2/liquifacted-coal',
+    '/docs/1.12/thermal-foundation/liquifacted-coal',
     '/docs/liquifacted-coal',
     '/docs/thermal-foundation-2/liquifacted-coal',
     '/docs/thermal-foundation/fluids/fuel/liquifacted-coal',
     '/docs/thermal-foundation/fluids/liquifacted-coal',
     '/docs/thermal-foundation/liquifacted-coal',
   ],
-  '/docs/1.12/thermal-foundation/crude-oil/': [
+  '/docs/1.12/thermal/crude-oil/': [
     '/docs/1.12/thermal-foundation-2/crude-oil',
+    '/docs/1.12/thermal-foundation/crude-oil',
     '/docs/crude-oil',
     '/docs/thermal-foundation-2/crude-oil',
     '/docs/thermal-foundation/crude-oil',
     '/docs/thermal-foundation/fluids/fuel/crude-oil',
   ],
-  '/docs/1.12/thermal-foundation/naphtha/': [
+  '/docs/1.12/thermal/naphtha/': [
     '/docs/1.12/thermal-foundation-2/naphtha',
+    '/docs/1.12/thermal-foundation/naphtha',
     '/docs/naphtha',
     '/docs/thermal-foundation-2/naphtha',
     '/docs/thermal-foundation/fluids/fuel/naphtha',
     '/docs/thermal-foundation/naphtha',
   ],
-  '/docs/1.12/thermal-foundation/refined-fuel/': [
+  '/docs/1.12/thermal/refined-fuel/': [
     '/docs/1.12/thermal-foundation-2/refined-fuel',
+    '/docs/1.12/thermal-foundation/refined-fuel',
     '/docs/refined-fuel',
     '/docs/thermal-foundation-2/refined-fuel',
     '/docs/thermal-foundation/fluids/fuel/refined-fuel',
     '/docs/thermal-foundation/refined-fuel',
   ],
-  '/docs/1.12/thermal-foundation/seed-oil/': [
+  '/docs/1.12/thermal/seed-oil/': [
     '/docs/1.12/thermal-foundation-2/seed-oil',
+    '/docs/1.12/thermal-foundation/seed-oil',
     '/docs/thermal-foundation-2/seed-oil',
     '/docs/thermal-foundation/seed-oil',
   ],
-  '/docs/1.12/thermal-foundation/biocrude/': [
+  '/docs/1.12/thermal/biocrude/': [
     '/docs/1.12/thermal-foundation-2/biocrude',
+    '/docs/1.12/thermal-foundation/biocrude',
     '/docs/thermal-foundation-2/biocrude',
     '/docs/thermal-foundation/biocrude',
   ],
-  '/docs/1.12/thermal-foundation/grassoline/': [
+  '/docs/1.12/thermal/grassoline/': [
     '/docs/1.12/thermal-foundation-2/grassoline',
+    '/docs/1.12/thermal-foundation/grassoline',
     '/docs/thermal-foundation-2/grassoline',
     '/docs/thermal-foundation/grassoline',
   ],
-  '/docs/1.12/thermal-foundation/resin/': [
+  '/docs/1.12/thermal/resin/': [
     '/docs/1.12/thermal-foundation-2/resin',
+    '/docs/1.12/thermal-foundation/resin',
     '/docs/resin',
     '/docs/thermal-foundation-2/resin',
     '/docs/thermal-foundation/fluids/tree/resin',
     '/docs/thermal-foundation/resin',
   ],
-  '/docs/1.12/thermal-foundation/sap/': [
+  '/docs/1.12/thermal/sap/': [
     '/docs/1.12/thermal-foundation-2/sap',
+    '/docs/1.12/thermal-foundation/sap',
     '/docs/sap',
     '/docs/thermal-foundation-2/sap',
     '/docs/thermal-foundation/fluids/tree/sap',
     '/docs/thermal-foundation/sap',
   ],
-  '/docs/1.12/thermal-foundation/tree-oil/': [
+  '/docs/1.12/thermal/tree-oil/': [
     '/docs/1.12/thermal-foundation-2/tree-oil',
+    '/docs/1.12/thermal-foundation/tree-oil',
     '/docs/thermal-foundation-2/tree-oil',
     '/docs/thermal-foundation/fluids/fuel/tree-oil',
     '/docs/thermal-foundation/tree-oil',
     '/docs/tree-oil',
   ],
-  '/docs/1.12/thermal-foundation/steam/': [
+  '/docs/1.12/thermal/steam/': [
     '/docs/1.12/thermal-foundation-2/steam',
+    '/docs/1.12/thermal-foundation/steam',
     '/docs/steam',
     '/docs/thermal-foundation-2/steam',
     '/docs/thermal-foundation/fluids/other/steam',
     '/docs/thermal-foundation/fluids/steam',
     '/docs/thermal-foundation/steam',
   ],
-  '/docs/1.12/thermal-foundation/creosote-oil/': [
+  '/docs/1.12/thermal/creosote-oil/': [
     '/docs/1.12/thermal-foundation-2/creosote-oil',
+    '/docs/1.12/thermal-foundation/creosote-oil',
     '/docs/creosote-oil',
     '/docs/thermal-foundation-2/creosote-oil',
     '/docs/thermal-foundation/creosote-oil',
     '/docs/thermal-foundation/fluids/fuel/creosote-oil',
   ],
-  '/docs/1.12/thermal-foundation/mushroom-stew/': [
+  '/docs/1.12/thermal/mushroom-stew/': [
     '/docs/1.12/thermal-foundation-2/mushroom-stew',
+    '/docs/1.12/thermal-foundation/mushroom-stew',
     '/docs/mushroom-stew',
     '/docs/thermal-foundation-2/mushroom-stew',
     '/docs/thermal-foundation/fluids/other/mushroom-stew',
     '/docs/thermal-foundation/mushroom-stew',
   ],
-  '/docs/1.12/thermal-foundation/essence-of-knowledge/': [
+  '/docs/1.12/thermal/essence-of-knowledge/': [
     '/docs/1.12/thermal-foundation-2/essence-of-knowledge',
+    '/docs/1.12/thermal-foundation/essence-of-knowledge',
     '/docs/essence-of-knowledge',
     '/docs/thermal-foundation-2/essence-of-knowledge',
     '/docs/thermal-foundation/essence-of-knowledge',
   ],
-  '/docs/1.12/thermal-foundation/potion-fluid/': [
+  '/docs/1.12/thermal/potion-fluid/': [
     '/docs/1.12/thermal-foundation-2/potion-fluid',
+    '/docs/1.12/thermal-foundation/potion-fluid',
     '/docs/potion-fluid',
     '/docs/thermal-foundation-2/potion-fluid',
     '/docs/thermal-foundation/potion-fluid',
   ],
-  '/docs/1.12/thermal-foundation/syrup/': [
+  '/docs/1.12/thermal/syrup/': [
     '/docs/1.12/thermal-foundation-2/syrup',
+    '/docs/1.12/thermal-foundation/syrup',
     '/docs/syrup',
     '/docs/thermal-foundation-2/syrup',
     '/docs/thermal-foundation/fluids/other/syrup',
     '/docs/thermal-foundation/syrup',
   ],
-  '/docs/1.12/thermal-foundation/primal-mana/': [
+  '/docs/1.12/thermal/primal-mana/': [
     '/docs/1.12/thermal-foundation-2/primal-mana',
+    '/docs/1.12/thermal-foundation/primal-mana',
     '/docs/primal-mana',
     '/docs/thermal-foundation-2/primal-mana',
     '/docs/thermal-foundation/fluids/other/primal-mana',
     '/docs/thermal-foundation/fluids/primal-mana',
     '/docs/thermal-foundation/primal-mana',
   ],
-  '/docs/1.12/thermal-foundation/pickaxes/': [
+  '/docs/1.12/thermal/pickaxes/': [
     '/docs/1.12/thermal-foundation-2/pickaxes',
+    '/docs/1.12/thermal-foundation/pickaxes',
     '/docs/pickaxes',
     '/docs/tf-pickaxes',
     '/docs/thermal-foundation-2/pickaxes',
@@ -2022,8 +2256,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/tools/pickaxes',
     '/docs/thermal-foundation/pickaxes',
   ],
-  '/docs/1.12/thermal-foundation/shovels/': [
+  '/docs/1.12/thermal/shovels/': [
     '/docs/1.12/thermal-foundation-2/shovels',
+    '/docs/1.12/thermal-foundation/shovels',
     '/docs/shovels',
     '/docs/tf-shovels',
     '/docs/thermal-foundation-2/shovels',
@@ -2031,8 +2266,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/tools/shovels',
     '/docs/thermal-foundation/shovels',
   ],
-  '/docs/1.12/thermal-foundation/axes/': [
+  '/docs/1.12/thermal/axes/': [
     '/docs/1.12/thermal-foundation-2/axes',
+    '/docs/1.12/thermal-foundation/axes',
     '/docs/axes',
     '/docs/tf-axes',
     '/docs/thermal-foundation-2/axes',
@@ -2040,16 +2276,18 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/axes',
     '/docs/thermal-foundation/equipment/tools/axes',
   ],
-  '/docs/1.12/thermal-foundation/hoes/': [
+  '/docs/1.12/thermal/hoes/': [
     '/docs/1.12/thermal-foundation-2/hoes',
+    '/docs/1.12/thermal-foundation/hoes',
     '/docs/hoes',
     '/docs/tf-hoes',
     '/docs/thermal-foundation-2/hoes',
     '/docs/thermal-foundation/equipment/tools/hoes',
     '/docs/thermal-foundation/hoes',
   ],
-  '/docs/1.12/thermal-foundation/fishing-rods/': [
+  '/docs/1.12/thermal/fishing-rods/': [
     '/docs/1.12/thermal-foundation-2/fishing-rods',
+    '/docs/1.12/thermal-foundation/fishing-rods',
     '/docs/fishing-rods',
     '/docs/tf-fishing-rods',
     '/docs/thermal-foundation-2/fishing-rods',
@@ -2057,8 +2295,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/tools/fishing-rods',
     '/docs/thermal-foundation/fishing-rods',
   ],
-  '/docs/1.12/thermal-foundation/shears/': [
+  '/docs/1.12/thermal/shears/': [
     '/docs/1.12/thermal-foundation-2/shears',
+    '/docs/1.12/thermal-foundation/shears',
     '/docs/shears',
     '/docs/tf-shears',
     '/docs/thermal-foundation-2/shears',
@@ -2066,21 +2305,24 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/tools/shears',
     '/docs/thermal-foundation/shears',
   ],
-  '/docs/1.12/thermal-foundation/hammers/': [
+  '/docs/1.12/thermal/hammers/': [
     '/docs/1.12/thermal-foundation-2/hammers',
+    '/docs/1.12/thermal-foundation/hammers',
     '/docs/hammers',
     '/docs/tf-hammers',
     '/docs/thermal-foundation-2/hammers',
     '/docs/thermal-foundation/equipment/tools/hammers',
     '/docs/thermal-foundation/hammers',
   ],
-  '/docs/1.12/thermal-foundation/excavators/': [
+  '/docs/1.12/thermal/excavators/': [
     '/docs/1.12/thermal-foundation-2/excavators',
+    '/docs/1.12/thermal-foundation/excavators',
     '/docs/thermal-foundation-2/excavators',
     '/docs/thermal-foundation/excavators',
   ],
-  '/docs/1.12/thermal-foundation/sickles/': [
+  '/docs/1.12/thermal/sickles/': [
     '/docs/1.12/thermal-foundation-2/sickles',
+    '/docs/1.12/thermal-foundation/sickles',
     '/docs/sickles',
     '/docs/tf-sickles',
     '/docs/thermal-foundation-2/sickles',
@@ -2088,8 +2330,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/tools/sickles',
     '/docs/thermal-foundation/sickles',
   ],
-  '/docs/1.12/thermal-foundation/swords/': [
+  '/docs/1.12/thermal/swords/': [
     '/docs/1.12/thermal-foundation-2/swords',
+    '/docs/1.12/thermal-foundation/swords',
     '/docs/swords',
     '/docs/tf-swords',
     '/docs/thermal-foundation-2/swords',
@@ -2097,8 +2340,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/weapons/swords',
     '/docs/thermal-foundation/swords',
   ],
-  '/docs/1.12/thermal-foundation/reinforced-bows/': [
+  '/docs/1.12/thermal/reinforced-bows/': [
     '/docs/1.12/thermal-foundation-2/reinforced-bows',
+    '/docs/1.12/thermal-foundation/reinforced-bows',
     '/docs/reinforced-bows',
     '/docs/tf-reinforced-bows',
     '/docs/thermal-foundation-2/reinforced-bows',
@@ -2106,16 +2350,18 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/weapons/reinforced-bows',
     '/docs/thermal-foundation/reinforced-bows',
   ],
-  '/docs/1.12/thermal-foundation/shields/': [
+  '/docs/1.12/thermal/shields/': [
     '/docs/1.12/thermal-foundation-2/shields',
+    '/docs/1.12/thermal-foundation/shields',
     '/docs/shields',
     '/docs/tf-shields',
     '/docs/thermal-foundation-2/shields',
     '/docs/thermal-foundation/equipment/weapons/shields',
     '/docs/thermal-foundation/shields',
   ],
-  '/docs/1.12/thermal-foundation/helmets/': [
+  '/docs/1.12/thermal/helmets/': [
     '/docs/1.12/thermal-foundation-2/helmets',
+    '/docs/1.12/thermal-foundation/helmets',
     '/docs/helmets',
     '/docs/tf-helmets',
     '/docs/thermal-foundation-2/helmets',
@@ -2123,49 +2369,56 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-foundation/equipment/armor/helmets',
     '/docs/thermal-foundation/helmets',
   ],
-  '/docs/1.12/thermal-foundation/chestplates/': [
+  '/docs/1.12/thermal/chestplates/': [
     '/docs/1.12/thermal-foundation-2/chestplates',
+    '/docs/1.12/thermal-foundation/chestplates',
     '/docs/chestplates',
     '/docs/tf-chestplates',
     '/docs/thermal-foundation-2/chestplates',
     '/docs/thermal-foundation/chestplates',
     '/docs/thermal-foundation/equipment/armor/chestplates',
   ],
-  '/docs/1.12/thermal-foundation/leggings/': [
+  '/docs/1.12/thermal/leggings/': [
     '/docs/1.12/thermal-foundation-2/leggings',
+    '/docs/1.12/thermal-foundation/leggings',
     '/docs/leggings',
     '/docs/tf-leggings',
     '/docs/thermal-foundation-2/leggings',
     '/docs/thermal-foundation/equipment/armor/leggings',
     '/docs/thermal-foundation/leggings',
   ],
-  '/docs/1.12/thermal-foundation/boots/': [
+  '/docs/1.12/thermal/boots/': [
     '/docs/1.12/thermal-foundation-2/boots',
+    '/docs/1.12/thermal-foundation/boots',
     '/docs/boots',
     '/docs/tf-boots',
     '/docs/thermal-foundation-2/boots',
     '/docs/thermal-foundation/boots',
     '/docs/thermal-foundation/equipment/armor/boots',
   ],
-  '/docs/1.12/thermal-foundation/horse-armor/': [
+  '/docs/1.12/thermal/horse-armor/': [
     '/docs/1.12/thermal-foundation-2/horse-armor',
+    '/docs/1.12/thermal-foundation/horse-armor',
     '/docs/thermal-foundation-2/horse-armor',
     '/docs/thermal-foundation/horse-armor',
   ],
-  '/docs/1.12/thermal-foundation/tiers/': [
+  '/docs/1.12/thermal/tiers/': [
     '/docs/1.12/thermal-foundation-2/tiers',
+    '/docs/1.12/thermal-foundation/tiers',
     '/docs/thermal-foundation-2/tiers',
     '/docs/thermal-foundation/tiers',
     '/docs/tiers',
   ],
-  '/docs/1.12/thermal-foundation/potion-recipes/': [
+  '/docs/1.12/thermal/potion-recipes/': [
     '/docs/1.12/thermal-foundation-2/potion-recipes',
+    '/docs/1.12/thermal-foundation/potion-recipes',
     '/docs/tf-potion-recipes',
     '/docs/thermal-foundation-2/potion-recipes',
     '/docs/thermal-foundation/potion-recipes',
   ],
-  '/docs/1.12/thermal-foundation/vanilla-recipes/': [
+  '/docs/1.12/thermal/vanilla-recipes/': [
     '/docs/1.12/thermal-foundation-2/vanilla-recipes',
+    '/docs/1.12/thermal-foundation/vanilla-recipes',
     '/docs/tf-vanilla-recipes',
     '/docs/thermal-foundation-2/vanilla-recipes',
     '/docs/thermal-foundation/other/vanilla-recipes',
@@ -2177,42 +2430,49 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-expansion',
     '/docs/thermal-expansion-5',
   ],
-  '/docs/1.12/thermal-expansion/machines/': [
+  '/docs/1.12/thermal/machines/': [
     '/docs/1.12/thermal-expansion-5/machines',
+    '/docs/1.12/thermal-expansion/machines',
     '/docs/machines',
     '/docs/thermal-expansion-5/machines',
     '/docs/thermal-expansion/machines',
   ],
-  '/docs/1.12/thermal-expansion/redstone-furnace/': [
+  '/docs/1.12/thermal/machine-frame/': ['/docs/1.12/thermal-expansion/machine-frame'],
+  '/docs/1.12/thermal/redstone-furnace/': [
     '/docs/1.12/thermal-expansion-5/redstone-furnace',
+    '/docs/1.12/thermal-expansion/redstone-furnace',
     '/docs/redstone-furnace',
     '/docs/thermal-expansion-5/redstone-furnace',
     '/docs/thermal-expansion/machines/redstone-furnace',
     '/docs/thermal-expansion/redstone-furnace',
   ],
-  '/docs/1.12/thermal-expansion/pulverizer/': [
+  '/docs/1.12/thermal/pulverizer/': [
     '/docs/1.12/thermal-expansion-5/pulverizer',
+    '/docs/1.12/thermal-expansion/pulverizer',
     '/docs/pulverizer',
     '/docs/thermal-expansion-5/pulverizer',
     '/docs/thermal-expansion/machines/pulverizer',
     '/docs/thermal-expansion/pulverizer',
   ],
-  '/docs/1.12/thermal-expansion/sawmill/': [
+  '/docs/1.12/thermal/sawmill/': [
     '/docs/1.12/thermal-expansion-5/sawmill',
+    '/docs/1.12/thermal-expansion/sawmill',
     '/docs/sawmill',
     '/docs/thermal-expansion-5/sawmill',
     '/docs/thermal-expansion/machines/sawmill',
     '/docs/thermal-expansion/sawmill',
   ],
-  '/docs/1.12/thermal-expansion/induction-smelter/': [
+  '/docs/1.12/thermal/induction-smelter/': [
     '/docs/1.12/thermal-expansion-5/induction-smelter',
+    '/docs/1.12/thermal-expansion/induction-smelter',
     '/docs/induction-smelter',
     '/docs/thermal-expansion-5/induction-smelter',
     '/docs/thermal-expansion/induction-smelter',
     '/docs/thermal-expansion/machines/induction-smelter',
   ],
-  '/docs/1.12/thermal-expansion/phytogenic-insolator/': [
+  '/docs/1.12/thermal/phytogenic-insolator/': [
     '/docs/1.12/thermal-expansion-5/phytogenic-insolator',
+    '/docs/1.12/thermal-expansion/phytogenic-insolator',
     '/docs/augment-ender-substrate',
     '/docs/augment-mycelium-substrate',
     '/docs/augment-nether-substrate',
@@ -2221,68 +2481,78 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-expansion/machines/phytogenic-insolator',
     '/docs/thermal-expansion/phytogenic-insolator',
   ],
-  '/docs/1.12/thermal-expansion/compactor/': [
+  '/docs/1.12/thermal/compactor/': [
     '/docs/1.12/thermal-expansion-5/compactor',
+    '/docs/1.12/thermal-expansion/compactor',
     '/docs/compactor',
     '/docs/thermal-expansion-5/compactor',
     '/docs/thermal-expansion/compactor',
     '/docs/thermal-expansion/machines/compactor',
   ],
-  '/docs/1.12/thermal-expansion/magma-crucible/': [
+  '/docs/1.12/thermal/magma-crucible/': [
     '/docs/1.12/thermal-expansion-5/magma-crucible',
+    '/docs/1.12/thermal-expansion/magma-crucible',
     '/docs/magma-crucible',
     '/docs/thermal-expansion-5/magma-crucible',
     '/docs/thermal-expansion/machines/magma-crucible',
     '/docs/thermal-expansion/magma-crucible',
   ],
-  '/docs/1.12/thermal-expansion/fractionating-still/': [
+  '/docs/1.12/thermal/fractionating-still/': [
     '/docs/1.12/thermal-expansion-5/fractionating-still',
+    '/docs/1.12/thermal-expansion/fractionating-still',
     '/docs/fractionating-still',
     '/docs/thermal-expansion-5/fractionating-still',
     '/docs/thermal-expansion/fractionating-still',
   ],
-  '/docs/1.12/thermal-expansion/fluid-transposer/': [
+  '/docs/1.12/thermal/fluid-transposer/': [
     '/docs/1.12/thermal-expansion-5/fluid-transposer',
+    '/docs/1.12/thermal-expansion/fluid-transposer',
     '/docs/fluid-transposer',
     '/docs/thermal-expansion-5/fluid-transposer',
     '/docs/thermal-expansion/fluid-transposer',
     '/docs/thermal-expansion/machines/fluid-transposer',
   ],
-  '/docs/1.12/thermal-expansion/energetic-infuser/': [
+  '/docs/1.12/thermal/energetic-infuser/': [
     '/docs/1.12/thermal-expansion-5/energetic-infuser',
+    '/docs/1.12/thermal-expansion/energetic-infuser',
     '/docs/energetic-infuser',
     '/docs/thermal-expansion-5/energetic-infuser',
     '/docs/thermal-expansion/energetic-infuser',
     '/docs/thermal-expansion/machines/energetic-infuser',
   ],
-  '/docs/1.12/thermal-expansion/centrifugal-separator/': [
+  '/docs/1.12/thermal/centrifugal-separator/': [
     '/docs/1.12/thermal-expansion-5/centrifugal-separator',
+    '/docs/1.12/thermal-expansion/centrifugal-separator',
     '/docs/centrifugal-separator',
     '/docs/thermal-expansion-5/centrifugal-separator',
     '/docs/thermal-expansion/centrifugal-separator',
   ],
-  '/docs/1.12/thermal-expansion/sequential-fabricator/': [
+  '/docs/1.12/thermal/sequential-fabricator/': [
     '/docs/1.12/thermal-expansion-5/sequential-fabricator',
+    '/docs/1.12/thermal-expansion/sequential-fabricator',
     '/docs/cyclic-assembler',
     '/docs/sequential-fabricator',
     '/docs/thermal-expansion-5/sequential-fabricator',
     '/docs/thermal-expansion/machines/cyclic-assembler',
     '/docs/thermal-expansion/sequential-fabricator',
   ],
-  '/docs/1.12/thermal-expansion/alchemical-imbuer/': [
+  '/docs/1.12/thermal/alchemical-imbuer/': [
     '/docs/1.12/thermal-expansion-5/alchemical-imbuer',
+    '/docs/1.12/thermal-expansion/alchemical-imbuer',
     '/docs/alchemical-imbuer',
     '/docs/thermal-expansion-5/alchemical-imbuer',
     '/docs/thermal-expansion/alchemical-imbuer',
   ],
-  '/docs/1.12/thermal-expansion/arcane-ensorcellator/': [
+  '/docs/1.12/thermal/arcane-ensorcellator/': [
     '/docs/1.12/thermal-expansion-5/arcane-ensorcellator',
+    '/docs/1.12/thermal-expansion/arcane-ensorcellator',
     '/docs/arcane-ensorcellator',
     '/docs/thermal-expansion-5/arcane-ensorcellator',
     '/docs/thermal-expansion/arcane-ensorcellator',
   ],
-  '/docs/1.12/thermal-expansion/glacial-precipitator/': [
+  '/docs/1.12/thermal/glacial-precipitator/': [
     '/docs/1.12/thermal-expansion-5/glacial-precipitator',
+    '/docs/1.12/thermal-expansion/glacial-precipitator',
     '/docs/augment-flurry-stratum',
     '/docs/augment-permafrost-compressor',
     '/docs/glacial-precipitator',
@@ -2290,8 +2560,9 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-expansion/glacial-precipitator',
     '/docs/thermal-expansion/machines/glacial-precipitator',
   ],
-  '/docs/1.12/thermal-expansion/igneous-extruder/': [
+  '/docs/1.12/thermal/igneous-extruder/': [
     '/docs/1.12/thermal-expansion-5/igneous-extruder',
+    '/docs/1.12/thermal-expansion/igneous-extruder',
     '/docs/augment-andesitic-subduction',
     '/docs/augment-dioritic-subduction',
     '/docs/augment-granitic-subduction',
@@ -2300,441 +2571,513 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-expansion/igneous-extruder',
     '/docs/thermal-expansion/machines/igneous-extruder',
   ],
-  '/docs/1.12/thermal-expansion/devices/': [
+  '/docs/1.12/thermal/devices/': [
     '/docs/1.12/thermal-expansion-5/devices',
+    '/docs/1.12/thermal-expansion/devices',
     '/docs/devices',
     '/docs/thermal-expansion-5/devices',
     '/docs/thermal-expansion/devices',
   ],
-  '/docs/1.12/thermal-expansion/aqueous-accumulator/': [
+  '/docs/1.12/thermal/device-frame/': ['/docs/1.12/thermal-expansion/device-frame'],
+  '/docs/1.12/thermal/aqueous-accumulator/': [
     '/docs/1.12/thermal-expansion-5/aqueous-accumulator',
+    '/docs/1.12/thermal-expansion/aqueous-accumulator',
     '/docs/aqueous-accumulator',
     '/docs/thermal-expansion-5/aqueous-accumulator',
     '/docs/thermal-expansion/aqueous-accumulator',
     '/docs/thermal-expansion/devices/aqueous-accumulator',
   ],
-  '/docs/1.12/thermal-expansion/nullifier/': [
+  '/docs/1.12/thermal/nullifier/': [
     '/docs/1.12/thermal-expansion-5/nullifier',
+    '/docs/1.12/thermal-expansion/nullifier',
     '/docs/nullifier',
     '/docs/thermal-expansion-5/nullifier',
     '/docs/thermal-expansion/devices/nullifier',
     '/docs/thermal-expansion/nullifier',
   ],
-  '/docs/1.12/thermal-expansion/thermal-mediator/': [
+  '/docs/1.12/thermal/thermal-mediator/': [
     '/docs/1.12/thermal-expansion-5/thermal-mediator',
+    '/docs/1.12/thermal-expansion/thermal-mediator',
     '/docs/thermal-expansion-5/thermal-mediator',
     '/docs/thermal-expansion/thermal-mediator',
     '/docs/thermal-mediator',
   ],
-  '/docs/1.12/thermal-expansion/arboreal-extractor/': [
+  '/docs/1.12/thermal/arboreal-extractor/': [
     '/docs/1.12/thermal-expansion-5/arboreal-extractor',
+    '/docs/1.12/thermal-expansion/arboreal-extractor',
     '/docs/arboreal-extractor',
     '/docs/thermal-expansion-5/arboreal-extractor',
     '/docs/thermal-expansion/arboreal-extractor',
   ],
-  '/docs/1.12/thermal-expansion/aquatic-entangler/': [
+  '/docs/1.12/thermal/aquatic-entangler/': [
     '/docs/1.12/thermal-expansion-5/aquatic-entangler',
+    '/docs/1.12/thermal-expansion/aquatic-entangler',
     '/docs/aquatic-entangler',
     '/docs/thermal-expansion-5/aquatic-entangler',
     '/docs/thermal-expansion/aquatic-entangler',
   ],
-  '/docs/1.12/thermal-expansion/item-allocator/': [
+  '/docs/1.12/thermal/item-allocator/': [
     '/docs/1.12/thermal-expansion-5/item-allocator',
+    '/docs/1.12/thermal-expansion/item-allocator',
     '/docs/item-allocator',
     '/docs/thermal-expansion-5/item-allocator',
     '/docs/thermal-expansion/devices/item-allocator',
     '/docs/thermal-expansion/item-allocator',
   ],
-  '/docs/1.12/thermal-expansion/fluid-allocator/': [
+  '/docs/1.12/thermal/fluid-allocator/': [
     '/docs/1.12/thermal-expansion-5/fluid-allocator',
+    '/docs/1.12/thermal-expansion/fluid-allocator',
     '/docs/fluid-allocator',
     '/docs/thermal-expansion-5/fluid-allocator',
     '/docs/thermal-expansion/fluid-allocator',
   ],
-  '/docs/1.12/thermal-expansion/lexical-transmuter/': [
+  '/docs/1.12/thermal/lexical-transmuter/': [
     '/docs/1.12/thermal-expansion-5/lexical-transmuter',
+    '/docs/1.12/thermal-expansion/lexical-transmuter',
     '/docs/lexical-transmuter',
     '/docs/thermal-expansion-5/lexical-transmuter',
     '/docs/thermal-expansion/lexical-transmuter',
   ],
-  '/docs/1.12/thermal-expansion/insightful-condenser/': [
+  '/docs/1.12/thermal/insightful-condenser/': [
     '/docs/1.12/thermal-expansion-5/insightful-condenser',
+    '/docs/1.12/thermal-expansion/insightful-condenser',
     '/docs/insightful-condenser',
     '/docs/thermal-expansion-5/insightful-condenser',
     '/docs/thermal-expansion/insightful-condenser',
   ],
-  '/docs/1.12/thermal-expansion/decoctive-diffuser/': [
+  '/docs/1.12/thermal/decoctive-diffuser/': [
     '/docs/1.12/thermal-expansion-5/decoctive-diffuser',
+    '/docs/1.12/thermal-expansion/decoctive-diffuser',
     '/docs/decoctive-diffuser',
     '/docs/thermal-expansion-5/decoctive-diffuser',
     '/docs/thermal-expansion/decoctive-diffuser',
   ],
-  '/docs/1.12/thermal-expansion/factorizer/': [
+  '/docs/1.12/thermal/factorizer/': [
     '/docs/1.12/thermal-expansion-5/factorizer',
+    '/docs/1.12/thermal-expansion/factorizer',
     '/docs/factorizer',
     '/docs/thermal-expansion-5/factorizer',
     '/docs/thermal-expansion/factorizer',
   ],
-  '/docs/1.12/thermal-expansion/creature-encaptulator/': [
+  '/docs/1.12/thermal/creature-encaptulator/': [
     '/docs/1.12/thermal-expansion-5/creature-encaptulator',
+    '/docs/1.12/thermal-expansion/creature-encaptulator',
     '/docs/creature-encaptulator',
     '/docs/thermal-expansion-5/creature-encaptulator',
     '/docs/thermal-expansion/creature-encaptulator',
   ],
-  '/docs/1.12/thermal-expansion/vacuumulator/': [
+  '/docs/1.12/thermal/vacuumulator/': [
     '/docs/1.12/thermal-expansion-5/vacuumulator',
+    '/docs/1.12/thermal-expansion/vacuumulator',
     '/docs/thermal-expansion-5/vacuumulator',
     '/docs/thermal-expansion/vacuumulator',
   ],
-  '/docs/1.12/thermal-expansion/dynamos/': [
+  '/docs/1.12/thermal/dynamos/': [
     '/docs/1.12/thermal-expansion-5/dynamos',
+    '/docs/1.12/thermal-expansion/dynamos',
     '/docs/dynamos',
     '/docs/thermal-expansion-5/dynamos',
     '/docs/thermal-expansion/dynamos',
   ],
-  '/docs/1.12/thermal-expansion/steam-dynamo/': [
+  '/docs/1.12/thermal/steam-dynamo/': [
     '/docs/1.12/thermal-expansion-5/steam-dynamo',
+    '/docs/1.12/thermal-expansion/steam-dynamo',
     '/docs/steam-dynamo',
     '/docs/thermal-expansion-5/steam-dynamo',
     '/docs/thermal-expansion/dynamos/steam-dynamo',
     '/docs/thermal-expansion/steam-dynamo',
   ],
-  '/docs/1.12/thermal-expansion/magmatic-dynamo/': [
+  '/docs/1.12/thermal/magmatic-dynamo/': [
     '/docs/1.12/thermal-expansion-5/magmatic-dynamo',
+    '/docs/1.12/thermal-expansion/magmatic-dynamo',
     '/docs/magmatic-dynamo',
     '/docs/thermal-expansion-5/magmatic-dynamo',
     '/docs/thermal-expansion/dynamos/magmatic-dynamo',
     '/docs/thermal-expansion/magmatic-dynamo',
   ],
-  '/docs/1.12/thermal-expansion/compression-dynamo/': [
+  '/docs/1.12/thermal/compression-dynamo/': [
     '/docs/1.12/thermal-expansion-5/compression-dynamo',
+    '/docs/1.12/thermal-expansion/compression-dynamo',
     '/docs/compression-dynamo',
     '/docs/thermal-expansion-5/compression-dynamo',
     '/docs/thermal-expansion/compression-dynamo',
     '/docs/thermal-expansion/dynamos/compression-dynamo',
   ],
-  '/docs/1.12/thermal-expansion/reactant-dynamo/': [
+  '/docs/1.12/thermal/reactant-dynamo/': [
     '/docs/1.12/thermal-expansion-5/reactant-dynamo',
+    '/docs/1.12/thermal-expansion/reactant-dynamo',
     '/docs/reactant-dynamo',
     '/docs/thermal-expansion-5/reactant-dynamo',
     '/docs/thermal-expansion/dynamos/reactant-dynamo',
     '/docs/thermal-expansion/reactant-dynamo',
   ],
-  '/docs/1.12/thermal-expansion/enervation-dynamo/': [
+  '/docs/1.12/thermal/enervation-dynamo/': [
     '/docs/1.12/thermal-expansion-5/enervation-dynamo',
+    '/docs/1.12/thermal-expansion/enervation-dynamo',
     '/docs/enervation-dynamo',
     '/docs/thermal-expansion-5/enervation-dynamo',
     '/docs/thermal-expansion/dynamos/enervation-dynamo',
     '/docs/thermal-expansion/enervation-dynamo',
   ],
-  '/docs/1.12/thermal-expansion/numismatic-dynamo/': [
+  '/docs/1.12/thermal/numismatic-dynamo/': [
     '/docs/1.12/thermal-expansion-5/numismatic-dynamo',
+    '/docs/1.12/thermal-expansion/numismatic-dynamo',
     '/docs/numismatic-dynamo',
     '/docs/thermal-expansion-5/numismatic-dynamo',
     '/docs/thermal-expansion/numismatic-dynamo',
   ],
-  '/docs/1.12/thermal-expansion/energy-cell/': [
+  '/docs/1.12/thermal/energy-cell/': [
     '/docs/1.12/thermal-expansion-5/energy-cell',
+    '/docs/1.12/thermal-expansion/energy-cell',
     '/docs/energy-cell',
     '/docs/thermal-expansion-5/energy-cell',
     '/docs/thermal-expansion/energy-cell',
     '/docs/thermal-expansion/storage/energy-cell',
   ],
-  '/docs/1.12/thermal-expansion/flux-capacitor/': [
+  '/docs/1.12/thermal/flux-capacitor/': [
     '/docs/1.12/thermal-expansion-5/flux-capacitor',
+    '/docs/1.12/thermal-expansion/flux-capacitor',
     '/docs/flux-capacitor',
     '/docs/thermal-expansion-5/flux-capacitor',
     '/docs/thermal-expansion/flux-capacitor',
     '/docs/thermal-expansion/storage/flux-capacitor',
   ],
-  '/docs/1.12/thermal-expansion/portable-tank/': [
+  '/docs/1.12/thermal/portable-tank/': [
     '/docs/1.12/thermal-expansion-5/portable-tank',
+    '/docs/1.12/thermal-expansion/portable-tank',
     '/docs/portable-tank',
     '/docs/thermal-expansion-5/portable-tank',
     '/docs/thermal-expansion/portable-tank',
     '/docs/thermal-expansion/storage/portable-tank',
   ],
-  '/docs/1.12/thermal-expansion/reservoir/': [
+  '/docs/1.12/thermal/reservoir/': [
     '/docs/1.12/thermal-expansion-5/reservoir',
+    '/docs/1.12/thermal-expansion/reservoir',
     '/docs/reservoir',
     '/docs/thermal-expansion-5/reservoir',
     '/docs/thermal-expansion/reservoir',
   ],
-  '/docs/1.12/thermal-expansion/cache/': [
+  '/docs/1.12/thermal/cache/': [
     '/docs/1.12/thermal-expansion-5/cache',
+    '/docs/1.12/thermal-expansion/cache',
     '/docs/cache',
     '/docs/thermal-expansion-5/cache',
     '/docs/thermal-expansion/cache',
     '/docs/thermal-expansion/storage/cache',
   ],
-  '/docs/1.12/thermal-expansion/strongbox/': [
+  '/docs/1.12/thermal/strongbox/': [
     '/docs/1.12/thermal-expansion-5/strongbox',
+    '/docs/1.12/thermal-expansion/strongbox',
     '/docs/strongbox',
     '/docs/thermal-expansion-5/strongbox',
     '/docs/thermal-expansion/storage/strongbox',
     '/docs/thermal-expansion/strongbox',
   ],
-  '/docs/1.12/thermal-expansion/satchel/': [
+  '/docs/1.12/thermal/satchel/': [
     '/docs/1.12/thermal-expansion-5/satchel',
+    '/docs/1.12/thermal-expansion/satchel',
     '/docs/satchel',
     '/docs/thermal-expansion-5/satchel',
     '/docs/thermal-expansion/satchel',
     '/docs/thermal-expansion/storage/satchel',
   ],
-  '/docs/1.12/thermal-expansion/augments/': [
+  '/docs/1.12/thermal/augments/': [
     '/docs/1.12/thermal-expansion-5/augments',
+    '/docs/1.12/thermal-expansion/augments',
     '/docs/augments',
     '/docs/thermal-expansion-5/augments',
     '/docs/thermal-expansion/augments',
     '/docs/thermal-expansion/tiers-and-augments/augments',
   ],
-  '/docs/1.12/thermal-expansion/augment-auxiliary-reception-coil/': [
+  '/docs/1.12/thermal/augment-auxiliary-reception-coil/': [
     '/docs/1.12/thermal-expansion-5/augment-auxiliary-reception-coil',
+    '/docs/1.12/thermal-expansion/augment-auxiliary-reception-coil',
     '/docs/augment-auxiliary-reception-coil',
     '/docs/thermal-expansion-5/augment-auxiliary-reception-coil',
     '/docs/thermal-expansion/augment-auxiliary-reception-coil',
   ],
-  '/docs/1.12/thermal-expansion/augment-auxiliary-sieve/': [
+  '/docs/1.12/thermal/augment-auxiliary-sieve/': [
     '/docs/1.12/thermal-expansion-5/augment-auxiliary-sieve',
+    '/docs/1.12/thermal-expansion/augment-auxiliary-sieve',
     '/docs/augment-auxiliary-sieve',
     '/docs/thermal-expansion-5/augment-auxiliary-sieve',
     '/docs/thermal-expansion/augment-auxiliary-sieve',
   ],
-  '/docs/1.12/thermal-expansion/augment-nullification-chamber/': [
+  '/docs/1.12/thermal/augment-nullification-chamber/': [
     '/docs/1.12/thermal-expansion-5/augment-nullification-chamber',
+    '/docs/1.12/thermal-expansion/augment-nullification-chamber',
     '/docs/augment-nullification-chamber',
     '/docs/thermal-expansion-5/augment-nullification-chamber',
     '/docs/thermal-expansion/augment-nullification-chamber',
   ],
-  '/docs/1.12/thermal-expansion/augment-trivection-chamber/': [
+  '/docs/1.12/thermal/augment-trivection-chamber/': [
     '/docs/1.12/thermal-expansion-5/augment-trivection-chamber',
+    '/docs/1.12/thermal-expansion/augment-trivection-chamber',
     '/docs/augment-trivection-chamber',
     '/docs/thermal-expansion-5/augment-trivection-chamber',
     '/docs/thermal-expansion/augment-trivection-chamber',
   ],
-  '/docs/1.12/thermal-expansion/augment-flux-anodizers/': [
+  '/docs/1.12/thermal/augment-flux-anodizers/': [
     '/docs/1.12/thermal-expansion-5/augment-flux-anodizers',
+    '/docs/1.12/thermal-expansion/augment-flux-anodizers',
     '/docs/augment-flux-anodizers',
     '/docs/thermal-expansion-5/augment-flux-anodizers',
     '/docs/thermal-expansion/augment-flux-anodizers',
   ],
-  '/docs/1.12/thermal-expansion/augment-pyrolytic-conversion/': [
+  '/docs/1.12/thermal/augment-pyrolytic-conversion/': [
     '/docs/1.12/thermal-expansion-5/augment-pyrolytic-conversion',
+    '/docs/1.12/thermal-expansion/augment-pyrolytic-conversion',
     '/docs/augment-pyrolytic-conversion',
     '/docs/thermal-expansion-5/augment-pyrolytic-conversion',
     '/docs/thermal-expansion/augment-pyrolytic-conversion',
   ],
-  '/docs/1.12/thermal-expansion/augment-tectonic-initiator/': [
+  '/docs/1.12/thermal/augment-tectonic-initiator/': [
     '/docs/1.12/thermal-expansion-5/augment-tectonic-initiator',
+    '/docs/1.12/thermal-expansion/augment-tectonic-initiator',
     '/docs/augment-tectonic-initiator',
     '/docs/thermal-expansion-5/augment-tectonic-initiator',
     '/docs/thermal-expansion/augment-tectonic-initiator',
   ],
-  '/docs/1.12/thermal-expansion/augment-resin-funnel/': [
+  '/docs/1.12/thermal/augment-resin-funnel/': [
     '/docs/1.12/thermal-expansion-5/augment-resin-funnel',
+    '/docs/1.12/thermal-expansion/augment-resin-funnel',
     '/docs/augment-resin-funnel',
     '/docs/thermal-expansion-5/augment-resin-funnel',
     '/docs/thermal-expansion/augment-resin-funnel',
   ],
-  '/docs/1.12/thermal-expansion/augment-metallurgical-recovery/': [
+  '/docs/1.12/thermal/augment-metallurgical-recovery/': [
     '/docs/1.12/thermal-expansion-5/augment-metallurgical-recovery',
+    '/docs/1.12/thermal-expansion/augment-metallurgical-recovery',
     '/docs/augment-metallurgical-recovery',
     '/docs/thermal-expansion-5/augment-metallurgical-recovery',
     '/docs/thermal-expansion/augment-metallurgical-recovery',
   ],
-  '/docs/1.12/thermal-expansion/augment-pyro-concentrator/': [
+  '/docs/1.12/thermal/augment-pyro-concentrator/': [
     '/docs/1.12/thermal-expansion-5/augment-pyro-concentrator',
+    '/docs/1.12/thermal-expansion/augment-pyro-concentrator',
     '/docs/augment-pyro-concentrator',
     '/docs/thermal-expansion-5/augment-pyro-concentrator',
     '/docs/thermal-expansion/augment-pyro-concentrator',
   ],
-  '/docs/1.12/thermal-expansion/augment-nutrient-recovery/': [
+  '/docs/1.12/thermal/augment-nutrient-recovery/': [
     '/docs/1.12/thermal-expansion-5/augment-nutrient-recovery',
+    '/docs/1.12/thermal-expansion/augment-nutrient-recovery',
     '/docs/augment-nutrient-recovery',
     '/docs/thermal-expansion-5/augment-nutrient-recovery',
     '/docs/thermal-expansion/augment-nutrient-recovery',
   ],
-  '/docs/1.12/thermal-expansion/augment-sapling-infuser/': [
+  '/docs/1.12/thermal/augment-sapling-infuser/': [
     '/docs/1.12/thermal-expansion-5/augment-sapling-infuser',
+    '/docs/1.12/thermal-expansion/augment-sapling-infuser',
     '/docs/augment-sapling-infuser',
     '/docs/thermal-expansion-5/augment-sapling-infuser',
     '/docs/thermal-expansion/augment-sapling-infuser',
   ],
-  '/docs/1.12/thermal-expansion/augment-monoculture-cycle/': [
+  '/docs/1.12/thermal/augment-monoculture-cycle/': [
     '/docs/1.12/thermal-expansion-5/augment-monoculture-cycle',
+    '/docs/1.12/thermal-expansion/augment-monoculture-cycle',
     '/docs/augment-monoculture-cycle',
     '/docs/thermal-expansion-5/augment-monoculture-cycle',
     '/docs/thermal-expansion/augment-monoculture-cycle',
   ],
-  '/docs/1.12/thermal-expansion/augment-numismatic-press/': [
+  '/docs/1.12/thermal/augment-numismatic-press/': [
     '/docs/1.12/thermal-expansion-5/augment-numismatic-press',
+    '/docs/1.12/thermal-expansion/augment-numismatic-press',
     '/docs/augment-numismatic-press',
     '/docs/thermal-expansion-5/augment-numismatic-press',
     '/docs/thermal-expansion/augment-numismatic-press',
   ],
-  '/docs/1.12/thermal-expansion/augment-gearworking-die/': [
+  '/docs/1.12/thermal/augment-gearworking-die/': [
     '/docs/1.12/thermal-expansion-5/augment-gearworking-die',
+    '/docs/1.12/thermal-expansion/augment-gearworking-die',
     '/docs/augment-gearworking-die',
     '/docs/thermal-expansion-5/augment-gearworking-die',
     '/docs/thermal-expansion/augment-gearworking-die',
   ],
-  '/docs/1.12/thermal-expansion/augment-pyroconvective-loop/': [
+  '/docs/1.12/thermal/augment-pyroconvective-loop/': [
     '/docs/1.12/thermal-expansion-5/augment-pyroconvective-loop',
+    '/docs/1.12/thermal-expansion/augment-pyroconvective-loop',
     '/docs/augment-pyroconvective-loop',
     '/docs/thermal-expansion-5/augment-pyroconvective-loop',
     '/docs/thermal-expansion/augment-pyroconvective-loop',
   ],
-  '/docs/1.12/thermal-expansion/augment-reflux-column/': [
+  '/docs/1.12/thermal/augment-reflux-column/': [
     '/docs/1.12/thermal-expansion-5/augment-reflux-column',
+    '/docs/1.12/thermal-expansion/augment-reflux-column',
     '/docs/augment-reflux-column',
     '/docs/thermal-expansion-5/augment-reflux-column',
     '/docs/thermal-expansion/augment-reflux-column',
   ],
-  '/docs/1.12/thermal-expansion/augment-alchemical-retort/': [
+  '/docs/1.12/thermal/augment-alchemical-retort/': [
     '/docs/1.12/thermal-expansion-5/augment-alchemical-retort',
+    '/docs/1.12/thermal-expansion/augment-alchemical-retort',
     '/docs/augment-alchemical-retort',
     '/docs/thermal-expansion-5/augment-alchemical-retort',
     '/docs/thermal-expansion/augment-alchemical-retort',
   ],
-  '/docs/1.12/thermal-expansion/augment-flux-linkage-concentrator/': [
+  '/docs/1.12/thermal/augment-flux-linkage-concentrator/': [
     '/docs/1.12/thermal-expansion-5/augment-flux-linkage-concentrator',
+    '/docs/1.12/thermal-expansion/augment-flux-linkage-concentrator',
     '/docs/augment-flux-linkage-concentrator',
     '/docs/thermal-expansion-5/augment-flux-linkage-concentrator',
     '/docs/thermal-expansion/augment-flux-linkage-concentrator',
   ],
-  '/docs/1.12/thermal-expansion/augment-flux-reconstruction/': [
+  '/docs/1.12/thermal/augment-flux-reconstruction/': [
     '/docs/1.12/thermal-expansion-5/augment-flux-reconstruction',
+    '/docs/1.12/thermal-expansion/augment-flux-reconstruction',
     '/docs/augment-flux-reconstruction',
     '/docs/thermal-expansion-5/augment-flux-reconstruction',
     '/docs/thermal-expansion/augment-flux-reconstruction',
   ],
-  '/docs/1.12/thermal-expansion/augment-parabolic-flux-coupling/': [
+  '/docs/1.12/thermal/augment-parabolic-flux-coupling/': [
     '/docs/1.12/thermal-expansion-5/augment-parabolic-flux-coupling',
+    '/docs/1.12/thermal-expansion/augment-parabolic-flux-coupling',
     '/docs/augment-parabolic-flux-coupling',
     '/docs/thermal-expansion-5/augment-parabolic-flux-coupling',
     '/docs/thermal-expansion/augment-parabolic-flux-coupling',
   ],
-  '/docs/1.12/thermal-expansion/augment-enstabulation-apparatus/': [
+  '/docs/1.12/thermal/augment-enstabulation-apparatus/': [
     '/docs/1.12/thermal-expansion-5/augment-enstabulation-apparatus',
+    '/docs/1.12/thermal-expansion/augment-enstabulation-apparatus',
     '/docs/augment-enstabulation-apparatus',
     '/docs/thermal-expansion-5/augment-enstabulation-apparatus',
     '/docs/thermal-expansion/augment-enstabulation-apparatus',
   ],
-  '/docs/1.12/thermal-expansion/augment-pattern-validation/': [
+  '/docs/1.12/thermal/augment-pattern-validation/': [
     '/docs/1.12/thermal-expansion-5/augment-pattern-validation',
+    '/docs/1.12/thermal-expansion/augment-pattern-validation',
     '/docs/augment-pattern-validation',
     '/docs/thermal-expansion-5/augment-pattern-validation',
     '/docs/thermal-expansion/augment-pattern-validation',
   ],
-  '/docs/1.12/thermal-expansion/augment-fluidic-fabrication/': [
+  '/docs/1.12/thermal/augment-fluidic-fabrication/': [
     '/docs/1.12/thermal-expansion-5/augment-fluidic-fabrication',
+    '/docs/1.12/thermal-expansion/augment-fluidic-fabrication',
     '/docs/augment-fluidic-fabrication',
     '/docs/thermal-expansion-5/augment-fluidic-fabrication',
     '/docs/thermal-expansion/augment-fluidic-fabrication',
   ],
-  '/docs/1.12/thermal-expansion/augment-reagent-recovery/': [
+  '/docs/1.12/thermal/augment-reagent-recovery/': [
     '/docs/1.12/thermal-expansion-5/augment-reagent-recovery',
+    '/docs/1.12/thermal-expansion/augment-reagent-recovery',
     '/docs/augment-reagent-recovery',
     '/docs/thermal-expansion-5/augment-reagent-recovery',
     '/docs/thermal-expansion/augment-reagent-recovery',
   ],
-  '/docs/1.12/thermal-expansion/augment-pyroclastic-injection/': [
+  '/docs/1.12/thermal/augment-pyroclastic-injection/': [
     '/docs/1.12/thermal-expansion-5/augment-pyroclastic-injection',
+    '/docs/1.12/thermal-expansion/augment-pyroclastic-injection',
     '/docs/augment-pyroclastic-injection',
     '/docs/thermal-expansion-5/augment-pyroclastic-injection',
     '/docs/thermal-expansion/augment-pyroclastic-injection',
   ],
-  '/docs/1.12/thermal-expansion/augment-clastic-deposition/': [
+  '/docs/1.12/thermal/augment-clastic-deposition/': [
     '/docs/1.12/thermal-expansion-5/augment-clastic-deposition',
+    '/docs/1.12/thermal-expansion/augment-clastic-deposition',
     '/docs/augment-clastic-deposition',
     '/docs/thermal-expansion-5/augment-clastic-deposition',
     '/docs/thermal-expansion/augment-clastic-deposition',
   ],
-  '/docs/1.12/thermal-expansion/augment-auxiliary-transmission-coil/': [
+  '/docs/1.12/thermal/augment-auxiliary-transmission-coil/': [
     '/docs/1.12/thermal-expansion-5/augment-auxiliary-transmission-coil',
+    '/docs/1.12/thermal-expansion/augment-auxiliary-transmission-coil',
     '/docs/augment-auxiliary-transmission-coil',
     '/docs/thermal-expansion-5/augment-auxiliary-transmission-coil',
     '/docs/thermal-expansion/augment-auxiliary-transmission-coil',
   ],
-  '/docs/1.12/thermal-expansion/augment-fuel-catalyzer/': [
+  '/docs/1.12/thermal/augment-fuel-catalyzer/': [
     '/docs/1.12/thermal-expansion-5/augment-fuel-catalyzer',
+    '/docs/1.12/thermal-expansion/augment-fuel-catalyzer',
     '/docs/augment-fuel-catalyzer',
     '/docs/thermal-expansion-5/augment-fuel-catalyzer',
     '/docs/thermal-expansion/augment-fuel-catalyzer',
   ],
-  '/docs/1.12/thermal-expansion/augment-transmission-coil-ducting/': [
+  '/docs/1.12/thermal/augment-transmission-coil-ducting/': [
     '/docs/1.12/thermal-expansion-5/augment-transmission-coil-ducting',
+    '/docs/1.12/thermal-expansion/augment-transmission-coil-ducting',
     '/docs/augment-transmission-coil-ducting',
     '/docs/thermal-expansion-5/augment-transmission-coil-ducting',
     '/docs/thermal-expansion/augment-transmission-coil-ducting',
   ],
-  '/docs/1.12/thermal-expansion/augment-excitation-field-limiter/': [
+  '/docs/1.12/thermal/augment-excitation-field-limiter/': [
     '/docs/1.12/thermal-expansion-5/augment-excitation-field-limiter',
+    '/docs/1.12/thermal-expansion/augment-excitation-field-limiter',
     '/docs/augment-excitation-field-limiter',
     '/docs/thermal-expansion-5/augment-excitation-field-limiter',
     '/docs/thermal-expansion/augment-excitation-field-limiter',
   ],
-  '/docs/1.12/thermal-expansion/augment-boiler-conversion/': [
+  '/docs/1.12/thermal/augment-boiler-conversion/': [
     '/docs/1.12/thermal-expansion-5/augment-boiler-conversion',
+    '/docs/1.12/thermal-expansion/augment-boiler-conversion',
     '/docs/augment-boiler-conversion',
     '/docs/thermal-expansion-5/augment-boiler-conversion',
     '/docs/thermal-expansion/augment-boiler-conversion',
   ],
-  '/docs/1.12/thermal-expansion/augment-turbine-conversion/': [
+  '/docs/1.12/thermal/augment-turbine-conversion/': [
     '/docs/1.12/thermal-expansion-5/augment-turbine-conversion',
+    '/docs/1.12/thermal-expansion/augment-turbine-conversion',
     '/docs/augment-turbine-conversion',
     '/docs/thermal-expansion-5/augment-turbine-conversion',
     '/docs/thermal-expansion/augment-turbine-conversion',
   ],
-  '/docs/1.12/thermal-expansion/augment-isentropic-reservoir/': [
+  '/docs/1.12/thermal/augment-isentropic-reservoir/': [
     '/docs/1.12/thermal-expansion-5/augment-isentropic-reservoir',
+    '/docs/1.12/thermal-expansion/augment-isentropic-reservoir',
     '/docs/augment-isentropic-reservoir',
     '/docs/thermal-expansion-5/augment-isentropic-reservoir',
     '/docs/thermal-expansion/augment-isentropic-reservoir',
   ],
-  '/docs/1.12/thermal-expansion/augment-closed-loop-cooling/': [
+  '/docs/1.12/thermal/augment-closed-loop-cooling/': [
     '/docs/1.12/thermal-expansion-5/augment-closed-loop-cooling',
+    '/docs/1.12/thermal-expansion/augment-closed-loop-cooling',
     '/docs/augment-closed-loop-cooling',
     '/docs/thermal-expansion-5/augment-closed-loop-cooling',
     '/docs/thermal-expansion/augment-closed-loop-cooling',
   ],
-  '/docs/1.12/thermal-expansion/augment-ignition-plugs/': [
+  '/docs/1.12/thermal/augment-ignition-plugs/': [
     '/docs/1.12/thermal-expansion-5/augment-ignition-plugs',
+    '/docs/1.12/thermal-expansion/augment-ignition-plugs',
     '/docs/augment-ignition-plugs',
     '/docs/thermal-expansion-5/augment-ignition-plugs',
     '/docs/thermal-expansion/augment-ignition-plugs',
   ],
-  '/docs/1.12/thermal-expansion/augment-agitative-manifold/': [
+  '/docs/1.12/thermal/augment-agitative-manifold/': [
     '/docs/1.12/thermal-expansion-5/augment-agitative-manifold',
+    '/docs/1.12/thermal-expansion/augment-agitative-manifold',
     '/docs/thermal-expansion-5/augment-agitative-manifold',
     '/docs/thermal-expansion/augment-agitative-manifold',
   ],
-  '/docs/1.12/thermal-expansion/augment-elemental-catalyzer/': [
+  '/docs/1.12/thermal/augment-elemental-catalyzer/': [
     '/docs/1.12/thermal-expansion-5/augment-elemental-catalyzer',
+    '/docs/1.12/thermal-expansion/augment-elemental-catalyzer',
     '/docs/augment-elemental-catalyzer',
     '/docs/thermal-expansion-5/augment-elemental-catalyzer',
     '/docs/thermal-expansion/augment-elemental-catalyzer',
   ],
-  '/docs/1.12/thermal-expansion/augment-disjunctive-extraction/': [
+  '/docs/1.12/thermal/augment-disjunctive-extraction/': [
     '/docs/1.12/thermal-expansion-5/augment-disjunctive-extraction',
+    '/docs/1.12/thermal-expansion/augment-disjunctive-extraction',
     '/docs/augment-disjunctive-extraction',
     '/docs/thermal-expansion-5/augment-disjunctive-extraction',
     '/docs/thermal-expansion/augment-disjunctive-extraction',
   ],
-  '/docs/1.12/thermal-expansion/augment-lapidary-calibration/': [
+  '/docs/1.12/thermal/augment-lapidary-calibration/': [
     '/docs/1.12/thermal-expansion-5/augment-lapidary-calibration',
+    '/docs/1.12/thermal-expansion/augment-lapidary-calibration',
     '/docs/augment-lapidary-calibration',
     '/docs/thermal-expansion-5/augment-lapidary-calibration',
     '/docs/thermal-expansion/augment-lapidary-calibration',
   ],
-  '/docs/1.12/thermal-expansion/coolants/': [
+  '/docs/1.12/thermal/coolants/': [
     '/docs/1.12/thermal-expansion-5/coolants',
+    '/docs/1.12/thermal-expansion/coolants',
     '/docs/coolants',
     '/docs/thermal-expansion-5/coolants',
     '/docs/thermal-expansion/coolants',
   ],
-  '/docs/1.12/thermal-expansion/florb/': [
+  '/docs/1.12/thermal/florb/': [
     '/docs/1.12/thermal-expansion-5/florb',
+    '/docs/1.12/thermal-expansion/florb',
     '/docs/florb',
     '/docs/florbs',
     '/docs/thermal-expansion-5/florb',
@@ -2742,21 +3085,24 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-expansion/items/florb',
     '/docs/thermal-expansion/items/florbs',
   ],
-  '/docs/1.12/thermal-expansion/magmatic-florb/': [
+  '/docs/1.12/thermal/magmatic-florb/': [
     '/docs/1.12/thermal-expansion-5/magmatic-florb',
+    '/docs/1.12/thermal-expansion/magmatic-florb',
     '/docs/magmatic-florb',
     '/docs/thermal-expansion-5/magmatic-florb',
     '/docs/thermal-expansion/items/magmatic-florb',
     '/docs/thermal-expansion/magmatic-florb',
   ],
-  '/docs/1.12/thermal-expansion/morb/': [
+  '/docs/1.12/thermal/morb/': [
     '/docs/1.12/thermal-expansion-5/morb',
+    '/docs/1.12/thermal-expansion/morb',
     '/docs/morb',
     '/docs/thermal-expansion-5/morb',
     '/docs/thermal-expansion/morb',
   ],
-  '/docs/1.12/thermal-expansion/reusable-morb/': [
+  '/docs/1.12/thermal/reusable-morb/': [
     '/docs/1.12/thermal-expansion-5/reusable-morb',
+    '/docs/1.12/thermal-expansion/reusable-morb',
     '/docs/reusable-morb',
     '/docs/stasis-morb',
     '/docs/thermal-expansion-5/reusable-morb',
@@ -2767,183 +3113,216 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-dynamics',
     '/docs/thermal-dynamics-2',
   ],
-  '/docs/1.12/thermal-dynamics/fluxducts/': [
+  '/docs/1.12/thermal/fluxducts/': [
     '/docs/1.12/thermal-dynamics-2/fluxducts',
+    '/docs/1.12/thermal-dynamics/fluxducts',
     '/docs/fluxducts',
     '/docs/thermal-dynamics-2/fluxducts',
     '/docs/thermal-dynamics/ducts/fluxducts',
     '/docs/thermal-dynamics/fluxducts',
   ],
-  '/docs/1.12/thermal-dynamics/leadstone-fluxduct/': [
+  '/docs/1.12/thermal/leadstone-fluxduct/': [
     '/docs/1.12/thermal-dynamics-2/leadstone-fluxduct',
+    '/docs/1.12/thermal-dynamics/leadstone-fluxduct',
     '/docs/leadstone-fluxduct',
     '/docs/thermal-dynamics-2/leadstone-fluxduct',
     '/docs/thermal-dynamics/leadstone-fluxduct',
   ],
-  '/docs/1.12/thermal-dynamics/hardened-fluxduct/': [
+  '/docs/1.12/thermal/hardened-fluxduct/': [
     '/docs/1.12/thermal-dynamics-2/hardened-fluxduct',
+    '/docs/1.12/thermal-dynamics/hardened-fluxduct',
     '/docs/hardened-fluxduct',
     '/docs/thermal-dynamics-2/hardened-fluxduct',
     '/docs/thermal-dynamics/hardened-fluxduct',
   ],
-  '/docs/1.12/thermal-dynamics/redstone-energy-fluxduct/': [
+  '/docs/1.12/thermal/redstone-energy-fluxduct/': [
     '/docs/1.12/thermal-dynamics-2/redstone-energy-fluxduct',
+    '/docs/1.12/thermal-dynamics/redstone-energy-fluxduct',
     '/docs/redstone-energy-fluxduct',
     '/docs/thermal-dynamics-2/redstone-energy-fluxduct',
     '/docs/thermal-dynamics/redstone-energy-fluxduct',
   ],
-  '/docs/1.12/thermal-dynamics/signalum-fluxduct/': [
+  '/docs/1.12/thermal/signalum-fluxduct/': [
     '/docs/1.12/thermal-dynamics-2/signalum-fluxduct',
+    '/docs/1.12/thermal-dynamics/signalum-fluxduct',
     '/docs/signalum-fluxduct',
     '/docs/thermal-dynamics-2/signalum-fluxduct',
     '/docs/thermal-dynamics/signalum-fluxduct',
   ],
-  '/docs/1.12/thermal-dynamics/resonant-fluxduct/': [
+  '/docs/1.12/thermal/resonant-fluxduct/': [
     '/docs/1.12/thermal-dynamics-2/resonant-fluxduct',
+    '/docs/1.12/thermal-dynamics/resonant-fluxduct',
     '/docs/resonant-fluxduct',
     '/docs/thermal-dynamics-2/resonant-fluxduct',
     '/docs/thermal-dynamics/resonant-fluxduct',
   ],
-  '/docs/1.12/thermal-dynamics/cryo-stabilized-fluxduct/': [
+  '/docs/1.12/thermal/cryo-stabilized-fluxduct/': [
     '/docs/1.12/thermal-dynamics-2/cryo-stabilized-fluxduct',
+    '/docs/1.12/thermal-dynamics/cryo-stabilized-fluxduct',
     '/docs/cryo-stabilized-fluxduct',
     '/docs/thermal-dynamics-2/cryo-stabilized-fluxduct',
     '/docs/thermal-dynamics/cryo-stabilized-fluxduct',
   ],
-  '/docs/1.12/thermal-dynamics/fluiduct/': [
+  '/docs/1.12/thermal/fluiduct/': [
     '/docs/1.12/thermal-dynamics-2/fluiduct',
+    '/docs/1.12/thermal-dynamics/fluiduct',
     '/docs/fluiduct',
     '/docs/fluiducts',
     '/docs/thermal-dynamics-2/fluiduct',
     '/docs/thermal-dynamics/ducts/fluiducts',
     '/docs/thermal-dynamics/fluiduct',
   ],
-  '/docs/1.12/thermal-dynamics/hardened-fluiduct/': [
+  '/docs/1.12/thermal/hardened-fluiduct/': [
     '/docs/1.12/thermal-dynamics-2/hardened-fluiduct',
+    '/docs/1.12/thermal-dynamics/hardened-fluiduct',
     '/docs/hardened-fluiduct',
     '/docs/thermal-dynamics-2/hardened-fluiduct',
     '/docs/thermal-dynamics/hardened-fluiduct',
   ],
-  '/docs/1.12/thermal-dynamics/signalum-plated-fluiduct/': [
+  '/docs/1.12/thermal/signalum-plated-fluiduct/': [
     '/docs/1.12/thermal-dynamics-2/signalum-plated-fluiduct',
+    '/docs/1.12/thermal-dynamics/signalum-plated-fluiduct',
     '/docs/signalum-plated-fluiduct',
     '/docs/thermal-dynamics-2/signalum-plated-fluiduct',
     '/docs/thermal-dynamics/signalum-plated-fluiduct',
   ],
-  '/docs/1.12/thermal-dynamics/super-laminar-fluiduct/': [
+  '/docs/1.12/thermal/super-laminar-fluiduct/': [
     '/docs/1.12/thermal-dynamics-2/super-laminar-fluiduct',
+    '/docs/1.12/thermal-dynamics/super-laminar-fluiduct',
     '/docs/super-laminar-fluiduct',
     '/docs/thermal-dynamics-2/super-laminar-fluiduct',
     '/docs/thermal-dynamics/super-laminar-fluiduct',
   ],
-  '/docs/1.12/thermal-dynamics/itemduct/': [
+  '/docs/1.12/thermal/itemduct/': [
     '/docs/1.12/thermal-dynamics-2/itemduct',
+    '/docs/1.12/thermal-dynamics/itemduct',
     '/docs/itemduct',
     '/docs/itemducts',
     '/docs/thermal-dynamics-2/itemduct',
     '/docs/thermal-dynamics/ducts/itemducts',
     '/docs/thermal-dynamics/itemduct',
   ],
-  '/docs/1.12/thermal-dynamics/impulse-itemduct/': [
+  '/docs/1.12/thermal/impulse-itemduct/': [
     '/docs/1.12/thermal-dynamics-2/impulse-itemduct',
+    '/docs/1.12/thermal-dynamics/impulse-itemduct',
     '/docs/impulse-itemduct',
     '/docs/thermal-dynamics-2/impulse-itemduct',
     '/docs/thermal-dynamics/impulse-itemduct',
   ],
-  '/docs/1.12/thermal-dynamics/signalum-plated-itemduct/': [
+  '/docs/1.12/thermal/signalum-plated-itemduct/': [
     '/docs/1.12/thermal-dynamics-2/signalum-plated-itemduct',
+    '/docs/1.12/thermal-dynamics/signalum-plated-itemduct',
     '/docs/signalum-plated-itemduct',
     '/docs/thermal-dynamics-2/signalum-plated-itemduct',
     '/docs/thermal-dynamics/signalum-plated-itemduct',
   ],
-  '/docs/1.12/thermal-dynamics/signalum-plated-impulse-itemduct/': [
+  '/docs/1.12/thermal/signalum-plated-impulse-itemduct/': [
     '/docs/1.12/thermal-dynamics-2/signalum-plated-impulse-itemduct',
+    '/docs/1.12/thermal-dynamics/signalum-plated-impulse-itemduct',
     '/docs/signalum-plated-impulse-itemduct',
     '/docs/thermal-dynamics-2/signalum-plated-impulse-itemduct',
     '/docs/thermal-dynamics/signalum-plated-impulse-itemduct',
   ],
-  '/docs/1.12/thermal-dynamics/structuralduct/': [
+  '/docs/1.12/thermal/structuralduct/': [
     '/docs/1.12/thermal-dynamics-2/structuralduct',
+    '/docs/1.12/thermal-dynamics/structuralduct',
     '/docs/structuralduct',
     '/docs/thermal-dynamics-2/structuralduct',
     '/docs/thermal-dynamics/ducts/structuralduct',
     '/docs/thermal-dynamics/structuralduct',
   ],
-  '/docs/1.12/thermal-dynamics/viaduct/': [
+  '/docs/1.12/thermal/viaduct/': [
     '/docs/1.12/thermal-dynamics-2/viaduct',
+    '/docs/1.12/thermal-dynamics/viaduct',
     '/docs/thermal-dynamics-2/viaduct',
     '/docs/thermal-dynamics/ducts/viaducts',
     '/docs/thermal-dynamics/viaduct',
     '/docs/viaduct',
     '/docs/viaducts',
   ],
-  '/docs/1.12/thermal-dynamics/long-range-viaduct/': [
+  '/docs/1.12/thermal/long-range-viaduct/': [
     '/docs/1.12/thermal-dynamics-2/long-range-viaduct',
+    '/docs/1.12/thermal-dynamics/long-range-viaduct',
     '/docs/long-range-viaduct',
     '/docs/thermal-dynamics-2/long-range-viaduct',
     '/docs/thermal-dynamics/long-range-viaduct',
   ],
-  '/docs/1.12/thermal-dynamics/long-range-linking-viaduct/': [
+  '/docs/1.12/thermal/long-range-linking-viaduct/': [
     '/docs/1.12/thermal-dynamics-2/long-range-linking-viaduct',
+    '/docs/1.12/thermal-dynamics/long-range-linking-viaduct',
     '/docs/long-range-linking-viaduct',
     '/docs/thermal-dynamics-2/long-range-linking-viaduct',
     '/docs/thermal-dynamics/long-range-linking-viaduct',
   ],
-  '/docs/1.12/thermal-dynamics/covers/': [
+  '/docs/1.12/thermal/covers/': [
     '/docs/1.12/thermal-dynamics-2/covers',
+    '/docs/1.12/thermal-dynamics/covers',
     '/docs/covers',
     '/docs/thermal-dynamics-2/covers',
     '/docs/thermal-dynamics/attachments/covers',
     '/docs/thermal-dynamics/covers',
   ],
-  '/docs/1.12/thermal-dynamics/servos/': [
+  '/docs/1.12/thermal/servos/': [
     '/docs/1.12/thermal-dynamics-2/servos',
+    '/docs/1.12/thermal-dynamics/servos',
     '/docs/servos',
     '/docs/thermal-dynamics-2/servos',
     '/docs/thermal-dynamics/attachments/servos',
     '/docs/thermal-dynamics/servos',
   ],
-  '/docs/1.12/thermal-dynamics/filters/': [
+  '/docs/1.12/thermal/filters/': [
     '/docs/1.12/thermal-dynamics-2/filters',
+    '/docs/1.12/thermal-dynamics/filters',
     '/docs/filters',
     '/docs/thermal-dynamics-2/filters',
     '/docs/thermal-dynamics/attachments/filters',
     '/docs/thermal-dynamics/filters',
   ],
-  '/docs/1.12/thermal-dynamics/retrievers/': [
+  '/docs/1.12/thermal/retrievers/': [
     '/docs/1.12/thermal-dynamics-2/retrievers',
+    '/docs/1.12/thermal-dynamics/retrievers',
     '/docs/retrievers',
     '/docs/thermal-dynamics-2/retrievers',
     '/docs/thermal-dynamics/attachments/retrievers',
     '/docs/thermal-dynamics/retrievers',
   ],
-  '/docs/1.12/thermal-dynamics/redstone-relay/': [
+  '/docs/1.12/thermal/redstone-relay/': [
     '/docs/1.12/thermal-dynamics-2/redstone-relay',
+    '/docs/1.12/thermal-dynamics/redstone-relay',
     '/docs/redstone-relay',
     '/docs/thermal-dynamics-2/redstone-relay',
     '/docs/thermal-dynamics/redstone-relay',
   ],
   '/docs/1.12/thermal-cultivation/': ['/docs/thermal-cultivation'],
-  '/docs/1.12/thermal-cultivation/watering-can/': [
+  '/docs/1.12/thermal/watering-can/': [
+    '/docs/1.12/thermal-cultivation/watering-can',
     '/docs/thermal-cultivation/items/watering-can',
     '/docs/thermal-cultivation/watering-can',
     '/docs/watering-can',
   ],
   '/docs/1.12/thermal-innovation/': ['/docs/thermal-innovation'],
-  '/docs/1.12/thermal-innovation/fluxbore/': [
+  '/docs/1.12/thermal/fluxbore/': [
+    '/docs/1.12/thermal-innovation/fluxbore',
     '/docs/fluxbore',
     '/docs/thermal-innovation/fluxbore',
   ],
-  '/docs/1.12/thermal-innovation/fluxsaw/': ['/docs/fluxsaw', '/docs/thermal-innovation/fluxsaw'],
-  '/docs/1.12/thermal-innovation/fluxomagnet/': [
+  '/docs/1.12/thermal/fluxsaw/': [
+    '/docs/1.12/thermal-innovation/fluxsaw',
+    '/docs/fluxsaw',
+    '/docs/thermal-innovation/fluxsaw',
+  ],
+  '/docs/1.12/thermal/fluxomagnet/': [
+    '/docs/1.12/thermal-innovation/fluxomagnet',
     '/docs/fluxomagnet',
     '/docs/thermal-innovation/fluxomagnet',
   ],
-  '/docs/1.12/thermal-innovation/hypoinfuser/': [
+  '/docs/1.12/thermal/hypoinfuser/': [
+    '/docs/1.12/thermal-innovation/hypoinfuser',
     '/docs/hypoinfuser',
     '/docs/thermal-innovation/hypoinfuser',
   ],
-  '/docs/1.12/thermal-innovation/alchemical-quiver/': [
+  '/docs/1.12/thermal/alchemical-quiver/': [
+    '/docs/1.12/thermal-innovation/alchemical-quiver',
     '/docs/alchemical-quiver',
     '/docs/thermal-innovation/alchemical-quiver',
   ],

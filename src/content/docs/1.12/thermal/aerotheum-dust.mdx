@@ -1,0 +1,53 @@
+---
+title: Aerotheum Dust
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCentrifuge from '@/mods/1.12/thermal-expansion/recipes/centrifuge.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import teCrucible from '@/mods/1.12/thermal-expansion/recipes/crucible.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+import tiCrafting from '@/mods/1.12/thermal-innovation/recipes/crafting.ts';
+
+export const subject = [tf.aerotheumDust];
+
+<PageImage images={[{ item: tf.aerotheumDust }]} />
+
+
+**Aerotheum dust** is the air elemental dust. It is most commonly used to make
+[zephyrean aerotheum](../zephyrean-aerotheum/).
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[tfCrafting.aerotheumDust]} noResult />
+
+
+Usage
+-----
+
+### Magma Crucible ingredient
+<RecipeTable recipes={[teCrucible.zephyreanAerotheum]} />
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    teCrafting.augmentClasticDeposition,
+    teCrafting.augmentAgitativeManifold,
+    teCrafting.augmentElementalCatalyzer,
+    tiCrafting.fluxsaw3,
+  ]}
+/>
+
+### Centrifugal Separator ingredient
+<RecipeTable recipes={[teCentrifuge.aerotheumDust]} />
+
+### Reactant Dynamo fuel
+When used together with 100 mB of [tectonic petrotheum](../tectonic-petrotheum/)
+as fuel in a [reactant dynamo](../reactant-dynamo/), aerotheum dust yields
+400,000 RF per piece, or 500,000 RF if an [elemental
+catalyzer](../augment-elemental-catalyzer/) is installed.

@@ -1,0 +1,234 @@
+---
+title: Helmets
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [
+  tf.copperHelmet,
+  tf.tinHelmet,
+  tf.silverHelmet,
+  tf.leadHelmet,
+  tf.aluminumHelmet,
+  tf.nickelHelmet,
+  tf.platinumHelmet,
+  tf.steelHelmet,
+  tf.electrumHelmet,
+  tf.invarHelmet,
+  tf.bronzeHelmet,
+  tf.constantanHelmet,
+];
+
+<PageImage
+  images={[
+    { item: tf.copperHelmet },
+    { item: tf.tinHelmet },
+    { item: tf.silverHelmet },
+    { item: tf.leadHelmet },
+    { item: tf.aluminumHelmet },
+    { item: tf.nickelHelmet },
+    { item: tf.platinumHelmet },
+    { item: tf.steelHelmet },
+    { item: tf.electrumHelmet },
+    { item: tf.invarHelmet },
+    { item: tf.bronzeHelmet },
+    { item: tf.constantanHelmet },
+  ]}
+/>
+
+
+**[Helmets](https://minecraft.wiki/w/Helmet)** are a type of
+[armor](https://minecraft.wiki/w/Armor) in vanilla Minecraft. [Thermal
+Foundation](../../thermal-foundation/) adds a set of helmets made of various
+metals.
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.copperHelmet,
+    tfCrafting.tinHelmet,
+    tfCrafting.silverHelmet,
+    tfCrafting.leadHelmet,
+    tfCrafting.aluminumHelmet,
+    tfCrafting.nickelHelmet,
+    tfCrafting.platinumHelmet,
+    tfCrafting.steelHelmet,
+    tfCrafting.electrumHelmet,
+    tfCrafting.invarHelmet,
+    tfCrafting.bronzeHelmet,
+    tfCrafting.constantanHelmet,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Comparison
+{/*
+durability = mat.durability * 11
+defense = mat.reductionAmounts[3]
+*/}
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Material</th>
+        <th>Durability</th>
+        <th>Defense</th>
+        <th>Toughness</th>
+        <th>Enchantability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Leather</td>
+        <td>55</td>
+        <td>1</td>
+        <td></td>
+        <td>15</td>
+      </tr>
+      <tr>
+        <td>Chain</td>
+        <td>165</td>
+        <td>2</td>
+        <td></td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>Iron</td>
+        <td>165</td>
+        <td>2</td>
+        <td></td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Gold</td>
+        <td>77</td>
+        <td>2</td>
+        <td></td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>Diamond</td>
+        <td>363</td>
+        <td>3</td>
+        <td>2</td>
+        <td>10</td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td>Copper</td>
+        <td>110</td>
+        <td>1</td>
+        <td></td>
+        <td>8</td>
+      </tr>
+      <tr>
+        <td>Tin</td>
+        <td>88</td>
+        <td>1</td>
+        <td></td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Silver</td>
+        <td>88</td>
+        <td>1</td>
+        <td></td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>Lead</td>
+        <td>132</td>
+        <td>3</td>
+        <td></td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Aluminum</td>
+        <td>132</td>
+        <td>2</td>
+        <td></td>
+        <td>14</td>
+      </tr>
+      <tr>
+        <td>Nickel</td>
+        <td>165</td>
+        <td>2</td>
+        <td></td>
+        <td>18</td>
+      </tr>
+      <tr>
+        <td>Platinum</td>
+        <td>385</td>
+        <td>3</td>
+        <td>2</td>
+        <td>16</td>
+      </tr>
+      <tr>
+        <td>Steel</td>
+        <td>242</td>
+        <td>2</td>
+        <td>1</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Electrum</td>
+        <td>88</td>
+        <td>2</td>
+        <td></td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>Invar</td>
+        <td>231</td>
+        <td>2</td>
+        <td>1</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>Bronze</td>
+        <td>198</td>
+        <td>2</td>
+        <td>1</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Constantan</td>
+        <td>143</td>
+        <td>2</td>
+        <td></td>
+        <td>12</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### Induction Smelter ingredient
+<RecipeTable
+  recipes={[
+    teSmelter.recycling.copperHelmet,
+    teSmelter.recycling.tinHelmet,
+    teSmelter.recycling.silverHelmet,
+    teSmelter.recycling.leadHelmet,
+    teSmelter.recycling.aluminumHelmet,
+    teSmelter.recycling.nickelHelmet,
+    teSmelter.recycling.platinumHelmet,
+    teSmelter.recycling.steelHelmet,
+    teSmelter.recycling.electrumHelmet,
+    teSmelter.recycling.invarHelmet,
+    teSmelter.recycling.bronzeHelmet,
+    teSmelter.recycling.constantanHelmet,
+  ]}
+/>

@@ -1,0 +1,147 @@
+---
+title: Strongbox
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [
+  te.strongbox0,
+  te.strongbox1,
+  te.strongbox2,
+  te.strongbox3,
+  te.strongbox4,
+  te.strongboxCreative,
+];
+
+<PageImage
+  images={[
+    { item: te.strongbox0 },
+    { item: te.strongbox1 },
+    { item: te.strongbox2 },
+    { item: te.strongbox3 },
+    { item: te.strongbox4 },
+    { item: te.strongboxCreative },
+  ]}
+/>
+
+A **strongbox** is a block that stores items. It is functionally similar to a
+[chest](https://minecraft.wiki/w/Chest), but can be moved and
+[secured](../signalum-security-lock/). At higher [tiers](#tiers), it also stores
+more items.
+
+
+Obtaining
+---------
+
+A placed strongbox can be instantly picked up by dismantling it with a
+[wrench](../../wrenches/). Its stored items and configuration are preserved in
+the item. It can also be mined using a
+[pickaxe](https://minecraft.wiki/w/Pickaxe), though this can be much
+slower.
+
+### Crafting
+<RecipeTable recipes={[teCrafting.strongbox0]} noResult />
+
+### Upgrading
+A strongbox is initially at the lowest [tier](#tiers) (basic). It can be
+upgraded to higher tiers using [upgrade kits](../upgrade-kits/) and [conversion
+kits](../conversion-kits/).
+
+
+Usage
+-----
+
+### Placement
+When placed, a strongbox faces the player. It can face any of the four cardinal
+directions, and can be rotated using a [wrench](../../wrenches/).
+
+### Manual usage
+A placed strongbox is functionally similar to a
+[chest](https://minecraft.wiki/w/Chest). When used, it is opened so that
+items can be manually put in or taken out.
+
+Strongboxes cannot store certain items that can themselves store items, like
+other strongboxes or [satchels](../satchel/).
+
+### Input and output
+Items can enter and exit a strongbox through any of its sides.
+
+### Security
+A strongbox can have a [signalum security lock](../signalum-security-lock/)
+installed to restrict who can access it.
+
+### Enchantments
+A strongbox can be enchanted with [Holding](../../cofh-core/holding/) to increase its
+capacity.
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Holding level</th><th>Capacity increase (slots)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>I</td><td>+9</td></tr>
+      <tr><td>II</td><td>+18</td></tr>
+      <tr><td>III</td><td>+27</td></tr>
+      <tr><td>IV</td><td>+36</td></tr>
+    </tbody>
+  </table>
+</div>
+
+### Redstone comparators
+When placed next to a strongbox with public access, a [redstone
+comparator](https://minecraft.wiki/w/Redstone_Comparator) emits a signal
+strength of between 0 and 15, depending on how full the strongbox is.
+
+
+Tiers
+-----
+
+Strongboxes come in six [tiers](../tiers/).
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Tier</th>
+        <th>Capacity (slots)</th>
+        <th>Note</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Basic</td>
+        <td>18</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Hardened</td>
+        <td>36</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Reinforced</td>
+        <td>54</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Signalum</td>
+        <td>72</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Resonant</td>
+        <td>90</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Creative</td>
+        <td>1</td>
+        <td>Provides an unlimited amount of the item it stores.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

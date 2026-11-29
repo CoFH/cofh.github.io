@@ -1,0 +1,155 @@
+---
+title: Invar Ingot
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tcCrafting from '@/mods/1.12/thermal-cultivation/recipes/crafting.ts';
+import tdCrafting from '@/mods/1.12/thermal-dynamics/recipes/crafting.ts';
+import teCompactorCoin from '@/mods/1.12/thermal-expansion/recipes/compactor-coin.ts';
+import teCompactorGear from '@/mods/1.12/thermal-expansion/recipes/compactor-gear.ts';
+import teCompactor from '@/mods/1.12/thermal-expansion/recipes/compactor.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teRedstoneFurnace from '@/mods/1.12/thermal-expansion/recipes/redstone-furnace.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+import tfSmelting from '@/mods/1.12/thermal-foundation/recipes/smelting.ts';
+import tiCrafting from '@/mods/1.12/thermal-innovation/recipes/crafting.ts';
+
+export const subject = [tf.invarIngot];
+
+<PageImage images={[{ item: tf.invarIngot }]} />
+
+
+**Invar ingots** are raw materials made from
+[iron](https://minecraft.wiki/w/Iron_Ingot) and
+[nickel](../nickel-ingot/).
+
+
+Obtaining
+---------
+
+Invar can be obtained by combining [iron](https://minecraft.wiki/w/Iron_Ingot)
+and [nickel](../nickel-ingot/), either by crafting [invar
+blend](../invar-blend/) or by using an [induction
+smelter](../induction-smelter/).
+
+### Smelting
+<RecipeTable recipes={[tfSmelting.invarIngotFromDust]} noResult />
+
+### Redstone Furnace
+<RecipeTable recipes={[teRedstoneFurnace.invarIngotFromDust]} noResult />
+
+### Crafting
+<RecipeTable recipes={[tfCrafting.invarIngot.nuggets, tfCrafting.invarIngot.block]} noResult />
+
+### Induction Smelter
+<RecipeTable
+  recipes={[
+    teSmelter.dustSmelting.invar,
+    teSmelter.invarIngot.pulverizedIronAndPulverizedNickel,
+    teSmelter.invarIngot.pulverizedIronAndNickelIngot,
+    teSmelter.invarIngot.ironIngotAndPulverizedNickel,
+    teSmelter.invarIngot.ironIngotAndNickelIngot,
+    teSmelter.recycling.invarGear,
+    teSmelter.recycling.invarPlate,
+    teSmelter.recycling.invarPickaxe,
+    teSmelter.recycling.invarShovel,
+    teSmelter.recycling.invarAxe,
+    teSmelter.recycling.invarHoe,
+    teSmelter.recycling.invarFishingRod,
+    teSmelter.recycling.invarShears,
+    teSmelter.recycling.invarHammer,
+    teSmelter.recycling.invarExcavator,
+    teSmelter.recycling.invarSickle,
+    teSmelter.recycling.invarSword,
+    teSmelter.recycling.invarReinforcedBow,
+    teSmelter.recycling.invarShield,
+    teSmelter.recycling.invarHelmet,
+    teSmelter.recycling.invarChestplate,
+    teSmelter.recycling.invarLeggings,
+    teSmelter.recycling.invarBoots,
+    teSmelter.recycling.invarHorseArmor,
+  ]}
+  noResult
+/>
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.invarNugget,
+    tfCrafting.invarGear,
+    tfCrafting.blockOfInvar,
+    tfCrafting.upgradeKit1,
+    teCrafting.glacialPrecipitator,
+    teCrafting.igneousExtruder,
+    teCrafting.thermalMediator,
+    teCrafting.magmaticDynamo,
+    teCrafting.fluxCapacitor1,
+    teCrafting.reservoir1,
+    teCrafting.reservoir2,
+    teCrafting.satchel1,
+    tdCrafting.hardenedFluxductThree,
+    tdCrafting.hardenedFluiduct,
+    tdCrafting.hardenedFluiductOpaque,
+    tdCrafting.servo1,
+    tdCrafting.servo1Upgrade,
+    tdCrafting.filter1,
+    tdCrafting.filter1Upgrade,
+    tdCrafting.retriever1,
+    tdCrafting.retriever1Upgrade,
+    tcCrafting.wateringCan1,
+    tiCrafting.fluxbore1,
+    tiCrafting.fluxsaw1,
+    tiCrafting.fluxomagnet1,
+    tiCrafting.hypoinfuser1,
+    tiCrafting.alchemicalQuiver1,
+    tfCrafting.invarPickaxe,
+    tfCrafting.invarShovel,
+    tfCrafting.invarAxe,
+    tfCrafting.invarHoe,
+    tfCrafting.invarFishingRod,
+    tfCrafting.invarShears,
+    tfCrafting.invarHammer,
+    tfCrafting.invarExcavator,
+    tfCrafting.invarSickle,
+    tfCrafting.invarSword,
+    tfCrafting.invarReinforcedBow,
+    tfCrafting.invarShield,
+    tfCrafting.invarHelmet,
+    tfCrafting.invarChestplate,
+    tfCrafting.invarLeggings,
+    tfCrafting.invarBoots,
+    tfCrafting.invarHorseArmor,
+  ]}
+/>
+
+### Pulverizer ingredient
+<RecipeTable recipes={[tePulverizer.invarBlend]} />
+
+### Compactor ingredient
+<RecipeTable recipes={[teCompactor.invarPlate]} />
+
+### Numismatic Press ingredient
+<RecipeTable recipes={[teCompactorCoin.invarCoin]} />
+
+### Gearworking Die ingredient
+<RecipeTable recipes={[teCompactorGear.invarGear]} />
+
+
+Trivia
+------
+
+* In real life, [invar](https://en.wikipedia.org/wiki/Invar) is an alloy known
+  for its low coefficient of thermal expansion.
+* If [Tinkers'
+  Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is
+  installed, invar can be molten down in a smeltery. Molten invar can also be
+  made by mixing molten [iron](https://minecraft.wiki/w/Iron_Ingot) and
+  molten [nickel](../nickel-ingot/).

@@ -1,0 +1,108 @@
+---
+title: Destabilized Redstone
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import raCrafting from '@/mods/1.12/redstone-arsenal/recipes/crafting.ts';
+import raTransposerFill from '@/mods/1.12/redstone-arsenal/recipes/transposer-fill.ts';
+import tdTransposerFill from '@/mods/1.12/thermal-dynamics/recipes/transposer-fill.ts';
+import teCentrifuge from '@/mods/1.12/thermal-expansion/recipes/centrifuge.ts';
+import teCrucible from '@/mods/1.12/thermal-expansion/recipes/crucible.ts';
+import teTransposerEmpty from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tfFluids.destabilizedRedstone, tf.destabilizedRedstoneBucket];
+
+<PageImage images={[{ item: tfFluids.destabilizedRedstone }]} />
+
+> Behold, the Redstone Revolution!
+
+
+**Destabilized redstone** is a fluid obtained by melting
+[redstone](https://minecraft.wiki/w/Redstone_Dust) in a [magma
+crucible](../magma-crucible/).
+
+
+Obtaining
+---------
+
+### Magma Crucible
+<RecipeTable
+  recipes={[
+    teCrucible.destabilizedRedstone.redstone,
+    teCrucible.destabilizedRedstone.block,
+    teCrucible.destabilizedRedstone.clathrate,
+    teCrucible.fluidOreProcessing.destabilizedRedstoneOre,
+  ]}
+/>
+
+### Fluid Transposer
+<RecipeTable recipes={[teTransposerEmpty.destabilizedRedstoneBucket]} />
+
+### Centrifugal Separator
+<RecipeTable recipes={[teCentrifuge.signalumBlend]} />
+
+### Natural generation
+Deposits of [destabilized redstone ore](../destabilized-redstone-ore/) may
+contain some destabilized redstone, which can be picked up using a
+[bucket](https://minecraft.wiki/w/Bucket).
+
+
+Usage
+-----
+
+Destabilized redstone can be placed as a block using a
+[bucket](https://minecraft.wiki/w/Bucket).
+
+### Light source
+Destabilized redstone blocks emit a light level of 7.
+
+### Redstone power source
+Destabilized redstone blocks emit redstone power. The power level of flowing
+blocks is proportional to how they are from the source block.
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.redstone.fluid,
+    tfCrafting.signalumBlend,
+    raCrafting.fluxedElectrumBlendUsingElectrum,
+    raCrafting.fluxedElectrumBlendUsingGoldAndSilver,
+    raCrafting.fluxCrystal,
+  ]}
+/>
+
+### Fluid Transposer ingredient
+<RecipeTable
+  recipes={[
+    teTransposerFill.destabilizedRedstoneBucket,
+    teTransposerFill.redstone.fluid,
+    tdTransposerFill.redstoneEnergyFluxduct,
+    tdTransposerFill.signalumFluxduct,
+    tdTransposerFill.resonantFluxduct,
+    raTransposerFill.fluxedElectrumBlend,
+    raTransposerFill.fluxCrystal,
+  ]}
+/>
+
+### Reactant Dynamo fuel
+Destabilized redstone can be used with [sugar](https://minecraft.wiki/w/Sugar),
+[nether wart](https://minecraft.wiki/w/Nether_Wart),
+[gunpowder](https://minecraft.wiki/w/Gunpowder), [blaze
+powder](https://minecraft.wiki/w/Blaze_Powder) or [ghast
+tears](https://minecraft.wiki/w/Ghast_Tear) in a [reactant
+dynamo](../reactant-dynamo/) to generate varying amounts of energy.
+
+
+Trivia
+------
+
+* If [Tinkers'
+  Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is
+  installed, destabilized redstone can be mixed with molten
+  [copper](../copper-ingot/) and molten [silver](../silver-ingot/) in a
+  smeltery to make molten [signalum](../signalum-ingot/).

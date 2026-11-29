@@ -35,6 +35,6 @@ and diamond. They are the same types of additional tools and weapons that
 Vanilla+ Satchels adds a set of
 [satchels](/docs/1.12/vanillaplus-satchels/satchel/), which are items that store
 other items, and are able to automatically store picked up items. They are
-functionally identical to the [satchels](/docs/1.12/thermal-expansion/satchel/)
-added by [Thermal Expansion](/docs/1.12/thermal-expansion/), but are made of
-leather, iron, gold, diamond and emerald.
+functionally identical to the [satchels](/docs/1.12/thermal/satchel/) added by
+[Thermal Expansion](/docs/1.12/thermal-expansion/), but are made of leather,
+iron, gold, diamond and emerald.

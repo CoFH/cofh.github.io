@@ -1,0 +1,60 @@
+---
+title: 'Augment: Alchemical Retort'
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+
+export const subject = [te.augmentAlchemicalRetort];
+
+<PageImage images={[{ item: te.augmentAlchemicalRetort }]} />
+
+An **alchemical retort** is an [augment](../augments/) that allows for a
+[fractionating still](../fractionating-still/) to refine [fluid
+potions](../potion-fluid/), increasing their potency to levels that cannot be
+obtained through [brewing](https://minecraft.wiki/w/Brewing).
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[teCrafting.augmentAlchemicalRetort]} noResult />
+
+
+Usage
+-----
+
+### Installation
+An alchemical retort can be installed in the Augmentation tab in a
+[fractionating still](../fractionating-still/)'s GUI. It is a specialization
+that cannot be installed together with other specialization augments.
+
+### Effects
+A [fractionating still](../fractionating-still/) with an alchemical retort
+installed can refine level II [fluid potions](../potion-fluid/) to increase
+their potency to [levels up to IV](../../cofh-core/potions/#stronger-potions).
+It can also refine the extended versions of potions (brewed using
+[redstone](https://minecraft.wiki/w/Redstone_Dust)) to increase their potency to
+[levels up to III](../../cofh-core/potions/#stronger-potions). However, the
+machine cannot process anything other than potions.
+
+Refining a fluid potion requires 2,500 RF per operation. The amount of fluid
+consumed and produced per operation differs depending on the potency level of
+the potion that is being refined.
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Level increase</th><th>Input amount</th><th>Output amount</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>II to III</td><td>250 mB</td><td>200 mB</td></tr>
+      <tr><td>III to IV</td><td>200 mB</td><td>150 mB</td></tr>
+      <tr><td>I to II (extended)</td><td>250 mB</td><td>200 mB</td></tr>
+      <tr><td>II to III (extended)</td><td>200 mB</td><td>150 mB</td></tr>
+    </tbody>
+  </table>
+</div>

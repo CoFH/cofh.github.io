@@ -1,0 +1,49 @@
+---
+title: Grassoline
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teRefinery from '@/mods/1.12/thermal-expansion/recipes/refinery.ts';
+import teTransposerEmpty from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
+export const subject = [tfFluids.grassoline, tf.grassolineBucket];
+
+<PageImage images={[{ item: tfFluids.grassoline }]} />
+
+**Grassoline** is a fluid obtained by processing [biocrude](../biocrude/) in a
+[fractionating still](../fractionating-still/). It can be used as fuel in a
+[compression dynamo](../compression-dynamo/).
+
+
+Obtaining
+---------
+
+### Fractionating Still
+<RecipeTable recipes={[teRefinery.grassoline]} />
+
+### Fluid Transposer
+<RecipeTable recipes={[teTransposerEmpty.grassolineBucket]} />
+
+
+Usage
+-----
+
+Grassoline cannot be placed as a block.
+
+### Fluid Transposer ingredient
+<RecipeTable recipes={[teTransposerFill.grassolineBucket]} />
+
+### Compression Dynamo fuel
+When used as fuel in a [compression dynamo](../compression-dynamo/), a bucket of
+grassoline yields 800,000 RF, or 1,000,000 RF if an [agitative
+manifold](../augment-agitative-manifold/) is installed.
+
+
+Trivia
+------
+
+* Grassoline is internally registered as "refined biofuel".

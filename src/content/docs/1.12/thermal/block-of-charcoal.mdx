@@ -1,0 +1,47 @@
+---
+title: Block of Charcoal
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tf.blockOfCharcoal];
+
+<PageImage images={[{ item: tf.blockOfCharcoal }]} />
+
+**Blocks of charcoal** are blocks made from
+[charcoal](https://minecraft.wiki/w/Charcoal).
+
+
+Obtaining
+---------
+
+Blocks of charcoal can only be mined with a [wooden
+pickaxe](https://minecraft.wiki/w/Pickaxe) or better.
+
+### Crafting
+<RecipeTable recipes={[tfCrafting.blockOfCharcoal]} noResult />
+
+
+Usage
+-----
+
+Placed blocks of charcoal are flammable.
+
+### Storage
+Blocks of charcoal can be used to store
+[charcoal](https://minecraft.wiki/w/Charcoal) in a compact way.
+
+### Fuel
+When used as fuel in a [furnace](https://minecraft.wiki/w/Furnace), one
+block of charcoal lasts 800 seconds, which is enough to smelt up to 80 items. It
+lasts slightly longer than 9 individual pieces of charcoal.
+
+### Steam Dynamo fuel
+When used as fuel in a [steam dynamo](../steam-dynamo/), one block of charcoal
+yields 160,000 RF.
+
+### Crafting ingredient
+<RecipeTable recipes={[tfCrafting.charcoalFromBlock]} />

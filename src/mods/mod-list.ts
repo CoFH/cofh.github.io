@@ -25,6 +25,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',
@@ -272,6 +273,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',
@@ -507,6 +509,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',
@@ -747,6 +750,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',
@@ -921,6 +925,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',
@@ -1098,6 +1103,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',
@@ -1247,6 +1253,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',
@@ -1337,6 +1344,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',
@@ -1445,6 +1453,7 @@ export default defineModList([
       },
       {
         title: 'Thermal Series',
+        docsFolder: 'thermal',
         mods: [
           {
             slug: 'thermal-foundation',

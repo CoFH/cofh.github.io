@@ -1,0 +1,115 @@
+---
+title: Energized Glowstone
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tdTransposerFill from '@/mods/1.12/thermal-dynamics/recipes/transposer-fill.ts';
+import teCentrifuge from '@/mods/1.12/thermal-expansion/recipes/centrifuge.ts';
+import teCrucible from '@/mods/1.12/thermal-expansion/recipes/crucible.ts';
+import teTransposerEmpty from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tfFluids.energizedGlowstone, tf.energizedGlowstoneBucket];
+
+<PageImage images={[{ item: tfFluids.energizedGlowstone }]} />
+
+> So that's how those formations occur! It all makes nonsense now!
+
+
+**Energized glowstone** is a fluid obtained by melting
+[glowstone](https://minecraft.wiki/w/Glowstone) in a [magma
+crucible](../magma-crucible/). It is lighter than air and vertically flows up
+instead of down.
+
+
+Obtaining
+---------
+
+### Magma Crucible
+<RecipeTable
+  recipes={[
+    teCrucible.energizedGlowstone.glowstoneDust,
+    teCrucible.energizedGlowstone.block,
+    teCrucible.energizedGlowstone.clathrate,
+    teCrucible.fluidOreProcessing.energizedNetherrack,
+  ]}
+/>
+
+### Fluid Transposer
+<RecipeTable recipes={[teTransposerEmpty.energizedGlowstoneBucket]} />
+
+### Centrifugal Separator
+<RecipeTable recipes={[teCentrifuge.lumiumBlend]} />
+
+### Natural generation
+Deposits of [energized netherrack](../energized-netherrack/) may contain some
+energized glowstone, which can be picked up using a
+[bucket](https://minecraft.wiki/w/Bucket).
+
+
+Usage
+-----
+
+Energized glowstone can be placed as a block using a
+[bucket](https://minecraft.wiki/w/Bucket).
+
+### Light source
+Energized glowstone blocks emit a light level of 15.
+
+### Flow
+Energized glowstone flows like other fluids, except it vertically flows up
+instead of down.
+
+Energized glowstone source blocks will gradually float upwards if there are no
+blocks above them. If they float at high levels (layers 120 and above by
+default) they will condense back into solid
+[glowstone](https://minecraft.wiki/w/Glowstone). They will also condense
+at 80% of this height if the fluid has no space to flow.
+
+### Effects
+When touched by players and mobs, energized glowstone applies the effects [Speed
+I](https://minecraft.wiki/w/Speed) and [Jump Boost
+I](https://minecraft.wiki/w/Jump_Boost) to them for 6
+seconds, as well as
+[Glowing](https://minecraft.wiki/w/Glowing) for 30 seconds.
+
+When an energized glowstone source block comes into contact with [gelid
+cryotheum](../gelid-cryotheum/), the source block instantly condenses back
+into solid [glowstone](https://minecraft.wiki/w/Glowstone).
+
+### Crafting ingredient
+<RecipeTable recipes={[tfCrafting.glowstoneDust.fluid, tfCrafting.lumiumBlend]} />
+
+### Fluid Transposer ingredient
+<RecipeTable
+  recipes={[
+    teTransposerFill.energizedGlowstoneBucket,
+    teTransposerFill.glowstoneDust.fluid,
+    tdTransposerFill.impulseItemduct,
+    tdTransposerFill.signalumPlatedImpulseItemduct,
+  ]}
+/>
+
+### Reactant Dynamo fuel
+Energized glowstone can be used with [sugar](https://minecraft.wiki/w/Sugar),
+[nether wart](https://minecraft.wiki/w/Nether_Wart),
+[gunpowder](https://minecraft.wiki/w/Gunpowder), [blaze
+powder](https://minecraft.wiki/w/Blaze_Powder) or [ghast
+tears](https://minecraft.wiki/w/Ghast_Tear) in a [reactant
+dynamo](../reactant-dynamo/) to generate varying amounts of energy.
+
+
+Trivia
+------
+
+* Like other fluids, energized glowstone produces dripping particles. However,
+  these particles form on top of blocks above the fluid, and 'fall' upwards.
+* If [Tinkers'
+  Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is
+  installed, energized glowstone can be mixed with molten
+  [tin](../tin-ingot/) and molten [silver](../silver-ingot/) in a smeltery
+  to make molten [lumium](../lumium-ingot/).

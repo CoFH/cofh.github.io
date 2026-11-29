@@ -48,7 +48,7 @@ export default defineRecipes(crafting, {
       },
     ],
     shapeless: true,
-    results: [{ html: '<a href="/docs/1.12/thermal-dynamics/covers/">Cover</a>' }],
+    results: [{ html: '<a href="/docs/1.12/thermal/covers/">Cover</a>' }],
     ingredients: [{ item: td.structuralduct }, { html: 'any block' }],
   },
   cryoStabilizedFluxductEmpty: {
@@ -165,7 +165,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.filter2 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/filters/">Filter</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/filters/">Filter</a>' },
       { item: tf.electrumIngot },
     ],
   },
@@ -188,7 +188,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.filter3 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/filters/">Filter</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/filters/">Filter</a>' },
       { item: tf.signalumIngot },
     ],
   },
@@ -214,7 +214,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.filter4 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/filters/">Filter</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/filters/">Filter</a>' },
       { item: tf.enderiumIngot },
     ],
   },
@@ -565,7 +565,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.retriever2 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/retrievers/">Retriever</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/retrievers/">Retriever</a>' },
       { item: tf.electrumIngot },
     ],
   },
@@ -588,7 +588,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.retriever3 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/retrievers/">Retriever</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/retrievers/">Retriever</a>' },
       { item: tf.signalumIngot },
     ],
   },
@@ -614,7 +614,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.retriever4 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/retrievers/">Retriever</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/retrievers/">Retriever</a>' },
       { item: tf.enderiumIngot },
     ],
   },
@@ -670,7 +670,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.servo2 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/servos/">Servo</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/servos/">Servo</a>' },
       { item: tf.electrumIngot },
     ],
   },
@@ -693,7 +693,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.servo3 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/servos/">Servo</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/servos/">Servo</a>' },
       { item: tf.signalumIngot },
     ],
   },
@@ -716,7 +716,7 @@ export default defineRecipes(crafting, {
     outputs: [{ item: td.servo4 }],
     shapeless: true,
     ingredients: [
-      { html: 'Lower tier <a href="/docs/1.12/thermal-dynamics/servos/">Servo</a>' },
+      { html: 'Lower tier <a href="/docs/1.12/thermal/servos/">Servo</a>' },
       { item: tf.enderiumIngot },
     ],
   },

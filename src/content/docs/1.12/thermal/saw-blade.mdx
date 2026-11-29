@@ -1,0 +1,31 @@
+---
+title: Saw Blade
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+import tiCrafting from '@/mods/1.12/thermal-innovation/recipes/crafting.ts';
+
+export const subject = [tf.sawBlade];
+
+<PageImage images={[{ item: tf.sawBlade }]} />
+
+**Saw blades** are crafting materials used to craft [sawmills](../sawmill/) and
+[fluxsaws](../fluxsaw/).
+
+
+Obtaining
+---------
+
+### Crafting
+<RecipeTable recipes={[tfCrafting.sawBlade]} noResult />
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable recipes={[teCrafting.sawmill, tiCrafting.fluxsaw0]} />

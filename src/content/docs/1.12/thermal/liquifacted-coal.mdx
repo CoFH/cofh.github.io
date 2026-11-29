@@ -1,0 +1,50 @@
+---
+title: Liquifacted Coal
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCrucible from '@/mods/1.12/thermal-expansion/recipes/crucible.ts';
+import teRefinery from '@/mods/1.12/thermal-expansion/recipes/refinery.ts';
+import teTransposerEmpty from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
+import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
+export const subject = [tfFluids.liquifactedCoal, tf.liquifactedCoalBucket];
+
+<PageImage images={[{ item: tfFluids.liquifactedCoal }]} />
+
+> Liquifaction is salvation!
+
+
+**Liquifacted coal** is a fluid obtained by melting [pulverized
+coal](../pulverized-coal/) in a [magma crucible](../magma-crucible/). It can be
+used as fuel in a [compression dynamo](../compression-dynamo/), or processed
+into [naphtha](../naphtha/).
+
+
+Obtaining
+---------
+
+### Magma Crucible
+<RecipeTable recipes={[teCrucible.liquifactedCoal]} />
+
+### Fluid Transposer
+<RecipeTable recipes={[teTransposerEmpty.liquifactedCoalBucket]} />
+
+
+Usage
+-----
+
+Liquifacted coal cannot be placed as a block.
+
+### Fluid Transposer ingredient
+<RecipeTable recipes={[teTransposerFill.liquifactedCoalBucket]} />
+
+### Fractionating Still ingredient
+<RecipeTable recipes={[teRefinery.naphtha.liquifactedCoal]} />
+
+### Compression Dynamo fuel
+When used as fuel in a [compression dynamo](../compression-dynamo/), a bucket of
+liquifacted coal yields 400,000 RF.

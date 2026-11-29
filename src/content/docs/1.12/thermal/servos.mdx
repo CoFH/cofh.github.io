@@ -1,0 +1,221 @@
+---
+title: Servos
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import td from '@/mods/1.12/thermal-dynamics/items.ts';
+import tdCrafting from '@/mods/1.12/thermal-dynamics/recipes/crafting.ts';
+
+export const subject = [td.servo0, td.servo1, td.servo2, td.servo3, td.servo4];
+
+<PageImage
+  images={[
+    { item: td.servo0 },
+    { item: td.servo1 },
+    { item: td.servo2 },
+    { item: td.servo3 },
+    { item: td.servo4 },
+  ]}
+/>
+
+**Servos** are items that can be installed on [itemduct](../itemduct/) and
+[fluiduct](../fluiduct/) connections. They extract items or fluids from
+adjacent blocks and insert them into the ducts.
+
+
+Obtaining
+--------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tdCrafting.servo0,
+    tdCrafting.servo1,
+    tdCrafting.servo2,
+    tdCrafting.servo3,
+    tdCrafting.servo4,
+    tdCrafting.servo1Upgrade,
+    tdCrafting.servo2Upgrade,
+    tdCrafting.servo3Upgrade,
+    tdCrafting.servo4Upgrade,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Installation
+A servo can be installed on an [itemduct](../itemduct/) or
+[fluiduct](../fluiduct/) connection by using it on the connection. It can be
+removed by using a [wrench](../../wrenches/) on it.
+
+### Configuration
+An installed servo can be configured by using it. The available options depend
+on whether the servo is installed on an [itemduct](../itemduct/) or on a
+[fluiduct](../fluiduct/).
+
+A servo's configuration also affects items or fluids that are inserted into the
+duct by the connected block.
+
+A servo's configuration can be saved on a [redprint](../redprint/) to be copied
+to other servos, [filters](../filters/) or [retrievers](../retrievers/).
+
+### Redstone control
+A servo is only active when powered with
+[redstone](https://minecraft.wiki/w/Redstone_mechanics) by default. It can be
+configured to ignore redstone signals or to be active only when unpowered using
+the Redstone Control tab in the servo's GUI.
+
+### Item transfer
+When installed on an [itemduct](../itemduct/) connection, an active servo
+extracts items from the block it is connected to.
+
+Items are extracted from a block in stacks. The maximum size of each stack and
+the speed at which stacks are extracted depends on the servo's [tier](#tiers).
+The maximum stack size can be configured to be lower.
+
+Servos at higher tiers give extracted items a speed boost, causing them to move
+faster through the itemducts.
+
+### Item filtering
+A servo can be configured to only extract items that match a given list of
+items. It has various options that determine how this list is used to match
+items. Some of these are only available at higher [tiers](#tiers).
+
+Blacklist/Whitelist
+: Treat the list of items as a blacklist (extract all items except these) or as
+a whitelist (only extract these items). The list is used as a blacklist by
+default.
+
+Metadata
+: Match items by their exact metadata / damage value. This is used by default.
+
+NBT
+: Match items by their exact NBT data. This is used by default.
+
+Ore Dictionary
+: Match items that are considered equivalent, like the various versions of
+copper and tin ingots added by different mods. This is ignored by default.
+
+Mod Owner
+: Match items that are added by the same mod. This is ignored by default.
+
+### Item routing
+At higher [tiers](#tiers), a servo can be configured to prefer sending items to
+certain blocks in the network.
+
+Nearest-First
+: Items are sent to the connected block that has the shortest path to it first,
+taking into account [dense and vacuum itemducts](../itemduct/#item-transfer).
+This is the default mode.
+
+Furthest-First
+: Items are sent to the connected block that has the longest path to it first,
+taking into account [dense and vacuum itemducts](../itemduct/#item-transfer).
+
+Random
+: Each item is sent to a random connected block.
+
+Round Robin
+: Items are sent to each connected block in a repeating order.
+
+### Fluid transfer
+When installed on a [fluiduct](../fluiduct/) connection, an active servo
+extracts fluids from the block it is connected to. The rate at which fluids are
+extracted depends on the servo's [tier](#tiers).
+
+### Fluid filtering
+A servo can be configured to only extract fluids that match a given list of
+fluids. The servo has various options that determine how this list is used to
+match fluids.
+
+Blacklist/Whitelist
+: Treat the list of fluids as a blacklist (extract all fluids except these) or
+as a whitelist (only extract these fluids). The list is used as a blacklist by
+default.
+
+NBT
+: Match fluids by their exact NBT data. This is used by default.
+
+
+Tiers
+-----
+
+Servos come in five [tiers](../tiers/).
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Tier</th>
+        <th>Item extraction rate</th>
+        <th>Max. item stack size</th>
+        <th>Item speed boost</th>
+        <th>Item filter options</th>
+        <th>Extracts from multiple slots</th>
+        <th>Configurable item routing</th>
+        <th>Fluid extraction rate</th>
+        <th>Filter slots</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Basic</td>
+        <td>3s</td>
+        <td>8</td>
+        <td>-</td>
+        <td>Blacklist/Whitelist</td>
+        <td>No</td>
+        <td>No</td>
+        <td>50%</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>Hardened</td>
+        <td>2s</td>
+        <td>16</td>
+        <td>-</td>
+        <td>Blacklist/Whitelist, Metadata</td>
+        <td>No</td>
+        <td>No</td>
+        <td>75%</td>
+        <td>6</td>
+      </tr>
+      <tr>
+        <td>Reinforced</td>
+        <td>1s</td>
+        <td>32</td>
+        <td>-</td>
+        <td>All</td>
+        <td>No</td>
+        <td>Yes</td>
+        <td>100%</td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Signalum</td>
+        <td>0.5s</td>
+        <td>64</td>
+        <td>× 2</td>
+        <td>All</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>150%</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>Resonant</td>
+        <td>0.5s</td>
+        <td>64</td>
+        <td>× 3</td>
+        <td>All</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>200%</td>
+        <td>15</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

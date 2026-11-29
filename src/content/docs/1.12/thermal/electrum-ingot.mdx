@@ -1,0 +1,150 @@
+---
+title: Electrum Ingot
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tcCrafting from '@/mods/1.12/thermal-cultivation/recipes/crafting.ts';
+import tdCrafting from '@/mods/1.12/thermal-dynamics/recipes/crafting.ts';
+import teCompactorCoin from '@/mods/1.12/thermal-expansion/recipes/compactor-coin.ts';
+import teCompactorGear from '@/mods/1.12/thermal-expansion/recipes/compactor-gear.ts';
+import teCompactor from '@/mods/1.12/thermal-expansion/recipes/compactor.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teRedstoneFurnace from '@/mods/1.12/thermal-expansion/recipes/redstone-furnace.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+import tfSmelting from '@/mods/1.12/thermal-foundation/recipes/smelting.ts';
+import tiCrafting from '@/mods/1.12/thermal-innovation/recipes/crafting.ts';
+
+export const subject = [tf.electrumIngot];
+
+<PageImage images={[{ item: tf.electrumIngot }]} />
+
+
+**Electrum ingots** are raw materials made from
+[gold](https://minecraft.wiki/w/Gold_Ingot) and
+[silver](../silver-ingot/).
+
+
+Obtaining
+---------
+
+Electrum can be obtained by combining
+[gold](https://minecraft.wiki/w/Gold_Ingot) and [silver](../silver-ingot/),
+either by crafting [electrum blend](../electrum-blend/) or by using an
+[induction smelter](../induction-smelter/).
+
+### Smelting
+<RecipeTable recipes={[tfSmelting.electrumIngotFromDust]} noResult />
+
+### Redstone Furnace
+<RecipeTable recipes={[teRedstoneFurnace.electrumIngotFromDust]} noResult />
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.electrumIngot.nuggets,
+    tfCrafting.electrumIngot.block,
+  ]}
+  noResult
+/>
+
+### Induction Smelter
+<RecipeTable
+  recipes={[
+    teSmelter.dustSmelting.electrum,
+    teSmelter.electrumIngot.pulverizedGoldAndPulverizedSilver,
+    teSmelter.electrumIngot.pulverizedGoldAndSilverIngot,
+    teSmelter.electrumIngot.goldIngotAndPulverizedSilver,
+    teSmelter.electrumIngot.goldIngotAndSilverIngot,
+    teSmelter.recycling.electrumGear,
+    teSmelter.recycling.electrumPlate,
+    teSmelter.recycling.electrumPickaxe,
+    teSmelter.recycling.electrumShovel,
+    teSmelter.recycling.electrumAxe,
+    teSmelter.recycling.electrumHoe,
+    teSmelter.recycling.electrumFishingRod,
+    teSmelter.recycling.electrumShears,
+    teSmelter.recycling.electrumHammer,
+    teSmelter.recycling.electrumExcavator,
+    teSmelter.recycling.electrumSickle,
+    teSmelter.recycling.electrumSword,
+    teSmelter.recycling.electrumReinforcedBow,
+    teSmelter.recycling.electrumShield,
+    teSmelter.recycling.electrumHelmet,
+    teSmelter.recycling.electrumChestplate,
+    teSmelter.recycling.electrumLeggings,
+    teSmelter.recycling.electrumBoots,
+    teSmelter.recycling.electrumHorseArmor,
+  ]}
+  noResult
+/>
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.electrumNugget,
+    tfCrafting.electrumGear,
+    tfCrafting.blockOfElectrum,
+    tfCrafting.redstoneConductanceCoil,
+    tfCrafting.upgradeKit2,
+    teCrafting.enervationDynamo,
+    teCrafting.fluxCapacitor2,
+    teCrafting.reservoir2,
+    teCrafting.reservoir3,
+    teCrafting.satchel2,
+    teCrafting.augmentExcitationFieldLimiter,
+    tdCrafting.redstoneEnergyFluxductEmpty,
+    tdCrafting.cryoStabilizedFluxductEmpty,
+    tdCrafting.signalumPlatedFluiductThree,
+    tdCrafting.signalumPlatedItemductThree,
+    tdCrafting.signalumPlatedImpulseItemductThree,
+    tdCrafting.servo2,
+    tdCrafting.servo2Upgrade,
+    tdCrafting.filter2,
+    tdCrafting.filter2Upgrade,
+    tdCrafting.retriever2,
+    tdCrafting.retriever2Upgrade,
+    tcCrafting.wateringCan2,
+    tiCrafting.fluxbore2,
+    tiCrafting.fluxsaw2,
+    tiCrafting.fluxomagnet2,
+    tiCrafting.hypoinfuser2,
+    tiCrafting.alchemicalQuiver2,
+    tfCrafting.electrumPickaxe,
+    tfCrafting.electrumShovel,
+    tfCrafting.electrumAxe,
+    tfCrafting.electrumHoe,
+    tfCrafting.electrumFishingRod,
+    tfCrafting.electrumShears,
+    tfCrafting.electrumHammer,
+    tfCrafting.electrumExcavator,
+    tfCrafting.electrumSickle,
+    tfCrafting.electrumSword,
+    tfCrafting.electrumReinforcedBow,
+    tfCrafting.electrumShield,
+    tfCrafting.electrumHelmet,
+    tfCrafting.electrumChestplate,
+    tfCrafting.electrumLeggings,
+    tfCrafting.electrumBoots,
+    tfCrafting.electrumHorseArmor,
+  ]}
+/>
+
+### Pulverizer ingredient
+<RecipeTable recipes={[tePulverizer.electrumBlend]} />
+
+### Compactor ingredient
+<RecipeTable recipes={[teCompactor.electrumPlate]} />
+
+### Numismatic Press ingredient
+<RecipeTable recipes={[teCompactorCoin.electrumCoin]} />
+
+### Gearworking Die ingredient
+<RecipeTable recipes={[teCompactorGear.electrumGear]} />

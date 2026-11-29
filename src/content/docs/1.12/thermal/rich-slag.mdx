@@ -1,0 +1,87 @@
+---
+title: Rich Slag
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tf.richSlag];
+
+<PageImage images={[{ item: tf.richSlag }]} />
+
+
+**Rich slag** is a material obtained as a byproduct from [induction
+smelters](../induction-smelter/). It can be used to process ores more
+efficiently in an induction smelter, or to craft [rich
+Phyto-Gro](../rich-phyto-gro/).
+
+
+Obtaining
+---------
+
+### Induction Smelter
+<RecipeTable
+  recipes={[
+    teSmelter.oreProcessing.iron,
+    teSmelter.oreProcessing.gold,
+    teSmelter.oreProcessing.copper,
+    teSmelter.oreProcessing.tin,
+    teSmelter.oreProcessing.silver,
+    teSmelter.oreProcessing.lead,
+    teSmelter.oreProcessing.aluminum,
+    teSmelter.oreProcessing.nickel,
+    teSmelter.oreProcessing.platinum,
+    teSmelter.oreProcessing.iridium,
+    teSmelter.oreProcessing.mithril,
+    teSmelter.oreProcessing.lapisLazuli,
+    teSmelter.oreProcessing.redstone,
+    teSmelter.oreProcessing.netherQuartz,
+    teSmelter.oreProcessingCinnabar.gold,
+    teSmelter.hardenedGlassMetal,
+    teSmelter.recycling.clock,
+    teSmelter.recycling.compass,
+  ]}
+  noResult
+/>
+
+
+Usage
+-----
+
+### Induction Smelter ingredient
+<RecipeTable
+  recipes={[
+    teSmelter.oreProcessingRichSlag.iron,
+    teSmelter.oreProcessingRichSlag.gold,
+    teSmelter.oreProcessingRichSlag.copper,
+    teSmelter.oreProcessingRichSlag.tin,
+    teSmelter.oreProcessingRichSlag.silver,
+    teSmelter.oreProcessingRichSlag.lead,
+    teSmelter.oreProcessingRichSlag.aluminum,
+    teSmelter.oreProcessingRichSlag.nickel,
+    teSmelter.oreProcessingRichSlag.platinum,
+    teSmelter.oreProcessingRichSlag.iridium,
+    teSmelter.oreProcessingRichSlag.mithril,
+  ]}
+/>
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.richPhytoGroUsingSawdust,
+    tfCrafting.richPhytoGroUsingCharcoal,
+    teCrafting.augmentMetallurgicalRecovery,
+  ]}
+/>
+
+
+Trivia
+------
+
+* Rich slag can be seen as a byproduct that still contains trace amounts of
+  metal that hasn't been extracted yet. This explains how using it to process
+  ore yields more metal.

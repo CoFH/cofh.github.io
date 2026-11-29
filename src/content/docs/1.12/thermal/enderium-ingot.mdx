@@ -1,0 +1,105 @@
+---
+title: Enderium Ingot
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tcCrafting from '@/mods/1.12/thermal-cultivation/recipes/crafting.ts';
+import tdCrafting from '@/mods/1.12/thermal-dynamics/recipes/crafting.ts';
+import teCompactorCoin from '@/mods/1.12/thermal-expansion/recipes/compactor-coin.ts';
+import teCompactorGear from '@/mods/1.12/thermal-expansion/recipes/compactor-gear.ts';
+import teCompactor from '@/mods/1.12/thermal-expansion/recipes/compactor.ts';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
+import teSmelter from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+import tiCrafting from '@/mods/1.12/thermal-innovation/recipes/crafting.ts';
+
+export const subject = [tf.enderiumIngot];
+
+<PageImage images={[{ item: tf.enderiumIngot }]} />
+
+
+**Enderium ingots** are raw materials made from [lead](../lead-ingot/),
+[platinum](../platinum-ingot/) and [resonant ender](../resonant-ender/).
+
+
+Obtaining
+---------
+
+Enderium is an advanced alloy that can be obtained by crafting [enderium
+blend](../enderium-blend/). The blend can only be smelted into ingots in an
+[induction smelter](../induction-smelter/).
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tfCrafting.enderiumIngot.nuggets,
+    tfCrafting.enderiumIngot.block,
+  ]}
+  noResult
+/>
+
+### Induction Smelter
+<RecipeTable
+  recipes={[
+    teSmelter.dustSmelting.enderium,
+    teSmelter.recycling.enderiumGear,
+    teSmelter.recycling.enderiumPlate,
+  ]}
+  noResult
+/>
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.enderiumNugget,
+    tfCrafting.enderiumGear,
+    tfCrafting.blockOfEnderium,
+    tfCrafting.upgradeKit4,
+    teCrafting.fluxCapacitor4,
+    teCrafting.reservoir4,
+    teCrafting.satchel4,
+    tdCrafting.resonantFluxductEmptyThree,
+    tdCrafting.resonantFluxductThree,
+    tdCrafting.servo4,
+    tdCrafting.servo4Upgrade,
+    tdCrafting.filter4,
+    tdCrafting.filter4Upgrade,
+    tdCrafting.retriever4,
+    tdCrafting.retriever4Upgrade,
+    tcCrafting.wateringCan4,
+    tiCrafting.fluxbore4,
+    tiCrafting.fluxsaw4,
+    tiCrafting.fluxomagnet4,
+    tiCrafting.hypoinfuser4,
+    tiCrafting.alchemicalQuiver4,
+  ]}
+/>
+
+### Pulverizer ingredient
+<RecipeTable recipes={[tePulverizer.enderiumBlend]} />
+
+### Compactor ingredient
+<RecipeTable recipes={[teCompactor.enderiumPlate]} />
+
+### Numismatic Press ingredient
+<RecipeTable recipes={[teCompactorCoin.enderiumCoin]} />
+
+### Gearworking Die ingredient
+<RecipeTable recipes={[teCompactorGear.enderiumGear]} />
+
+
+Trivia
+------
+
+* If [Tinkers'
+  Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) is
+  installed, enderium can be molten down in a smeltery. Molten enderium can also
+  be made by mixing molten [lead](../lead-ingot/), molten
+  [platinum](../platinum-ingot/) and [resonant ender](../resonant-ender/).

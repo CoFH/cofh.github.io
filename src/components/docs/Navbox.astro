@@ -1,6 +1,6 @@
 ---
-import { getDocsHref, getDocsSections, getModsHref } from '../../lib/mods.ts';
-import type { DocNav, ModListVersion } from '../../mods/types.ts';
+import { getDocsSections, getModNavbox, getModOverviewHref, getModsHref } from '../../lib/mods.ts';
+import type { ModListVersion } from '../../mods/types.ts';
 import NavboxLink from './NavboxLink.astro';
 import NavboxTable from './NavboxTable.astro';
 
@@ -11,17 +11,10 @@ interface Props {
 
 const { version, currentMod } = Astro.props;
 
-const navs = import.meta.glob<DocNav>('../../mods/*/*/navbox.ts', {
-  eager: true,
-  import: 'default',
-});
-
-const getNav = (slug: string) => navs[`../../mods/${version.mc}/${slug}/navbox.ts`];
-
 const sections = (await getDocsSections(version))
   .map((section) => ({
     ...section,
-    mods: section.mods.filter((mod) => getNav(mod.slug) !== undefined),
+    mods: section.mods.filter((mod) => getModNavbox(version, mod.slug) !== undefined),
   }))
   .filter((section) => section.mods.length > 0);
 ---
@@ -71,10 +64,10 @@ const sections = (await getDocsSections(version))
     .map((mod) => (
       <div id={`navbox-panel-${mod.slug}`} hidden={mod.slug !== currentMod}>
         <div class="caption">
-          <NavboxLink href={getDocsHref(version, mod)} text={mod.title} icon={undefined} />
+          <NavboxLink href={getModOverviewHref(version, mod)} text={mod.title} icon={undefined} />
         </div>
 
-        <NavboxTable nav={getNav(mod.slug)} path={`${version.mc}/${mod.slug}`} />
+        <NavboxTable nav={getModNavbox(version, mod.slug)!} path={`${version.mc}/${mod.slug}`} />
       </div>
     ))}
 </section>

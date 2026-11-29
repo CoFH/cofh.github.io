@@ -1,0 +1,55 @@
+---
+title: Rosin
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import teRefinery from '@/mods/1.12/thermal-expansion/recipes/refinery.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
+
+export const subject = [tf.rosin];
+
+<PageImage images={[{ item: tf.rosin }]} />
+
+
+**Rosin** is a byproduct of processing [resin](../resin/) in a [fractionating
+still](../fractionating-still/). It can be used to craft
+[torches](https://minecraft.wiki/w/Torch), and can replace
+[slimeballs](https://minecraft.wiki/w/Slimeball) in some recipes.
+
+
+Obtaining
+---------
+
+### Fractionating Still
+<RecipeTable recipes={[teRefinery.treeOil]} noResult />
+
+
+Usage
+-----
+
+### Crafting ingredient
+<RecipeTable
+  recipes={[
+    tfCrafting.torchUsingRosin,
+    tfCrafting.stickyPistonUsingRosin,
+    tfCrafting.leadUsingRosin,
+    tfCrafting.aquaChowUsingRosin,
+    tfCrafting.richAquaChowUsingRosin,
+    teCrafting.florbUsingRosin,
+    teCrafting.magmaticFlorbUsingRosin,
+    teCrafting.morbUsingRosin,
+  ]}
+/>
+
+### Fuel
+When used as fuel in a [furnace](https://minecraft.wiki/w/Furnace), one
+piece of rosin lasts 40 seconds, which is enough to smelt up to 4 items.
+
+
+See also
+--------
+
+- [Tar](../tar/): another material with similar uses

@@ -46,7 +46,7 @@ export default {
     url: 'augment-pyrolytic-conversion/',
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal-foundation/coal-coke/">Coal coke</a>, <a href="https://minecraft.wiki/w/Charcoal">charcoal</a> and <a href="/docs/1.12/thermal-foundation/creosote-oil/">creosote oil</a> can be produced, but nothing else can be processed and the furnace runs much slower.',
+      '<a href="/docs/1.12/thermal/coal-coke/">Coal coke</a>, <a href="https://minecraft.wiki/w/Charcoal">charcoal</a> and <a href="/docs/1.12/thermal/creosote-oil/">creosote oil</a> can be produced, but nothing else can be processed and the furnace runs much slower.',
   },
   machinePulverizerPetrotheum: {
     name: 'Tectonic Initiator',
@@ -54,7 +54,7 @@ export default {
     url: 'augment-tectonic-initiator/',
     specialization: true,
     description:
-      'Ores are processed more efficiently using <a href="/docs/1.12/thermal-foundation/tectonic-petrotheum/">tectonic petrotheum</a>, but each operation uses much more energy.',
+      'Ores are processed more efficiently using <a href="/docs/1.12/thermal/tectonic-petrotheum/">tectonic petrotheum</a>, but each operation uses much more energy.',
   },
   machineSawmillTapper: {
     name: 'Resin Funnel',
@@ -62,7 +62,7 @@ export default {
     url: 'augment-resin-funnel/',
     specialization: true,
     description:
-      'Fluids such as <a href="/docs/1.12/thermal-foundation/resin/">resin</a> and <a href="/docs/1.12/thermal-foundation/sap/">sap</a> are extracted from <a href="https://minecraft.wiki/w/Log">wood</a> when processed, but each operation uses much more energy.',
+      'Fluids such as <a href="/docs/1.12/thermal/resin/">resin</a> and <a href="/docs/1.12/thermal/sap/">sap</a> are extracted from <a href="https://minecraft.wiki/w/Log">wood</a> when processed, but each operation uses much more energy.',
   },
   machineSmelterFlux: {
     name: 'Metallurgical Recovery',
@@ -70,7 +70,7 @@ export default {
     url: 'augment-metallurgical-recovery/',
     stackable: true,
     description:
-      'Metallurgical fluxes (such as <a href="https://minecraft.wiki/w/Sand">sand</a> and <a href="/docs/1.12/thermal-foundation/rich-slag/">rich slag</a>) have a chance of not being consumed, but each operation uses more energy.',
+      'Metallurgical fluxes (such as <a href="https://minecraft.wiki/w/Sand">sand</a> and <a href="/docs/1.12/thermal/rich-slag/">rich slag</a>) have a chance of not being consumed, but each operation uses more energy.',
   },
   machineSmelterPyrotheum: {
     name: 'Pyro-Concentrator',
@@ -78,7 +78,7 @@ export default {
     url: 'augment-pyro-concentrator/',
     specialization: true,
     description:
-      'Ores are processed more efficiently using <a href="/docs/1.12/thermal-foundation/blazing-pyrotheum/">blazing pyrotheum</a>, but each operation uses much more energy.',
+      'Ores are processed more efficiently using <a href="/docs/1.12/thermal/blazing-pyrotheum/">blazing pyrotheum</a>, but each operation uses much more energy.',
   },
   machineInsolatorFertilizer: {
     name: 'Nutrient Recovery',
@@ -139,7 +139,7 @@ export default {
     url: 'augment-alchemical-retort/',
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal-foundation/potion-fluid/">Fluid potions</a> can be refined to a higher potency level, but nothing else can be processed.',
+      '<a href="/docs/1.12/thermal/potion-fluid/">Fluid potions</a> can be refined to a higher potency level, but nothing else can be processed.',
   },
   machineChargerThroughput: {
     name: 'Flux Linkage Concentrator',
@@ -155,7 +155,7 @@ export default {
     url: 'augment-flux-reconstruction/',
     specialization: true,
     description:
-      'Damaged items can be repaired using <a href="/docs/1.12/thermal-foundation/essence-of-knowledge/">essence of knowledge</a>, but items can no longer be charged.',
+      'Damaged items can be repaired using <a href="/docs/1.12/thermal/essence-of-knowledge/">essence of knowledge</a>, but items can no longer be charged.',
   },
   machineChargerWireless: {
     name: 'Parabolic Flux Coupling',
@@ -163,7 +163,7 @@ export default {
     url: 'augment-parabolic-flux-coupling/',
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal-expansion/flux-capacitor/">Flux capacitors</a> of nearby players are recharged wirelessly, but items can no longer be charged or processed directly.',
+      '<a href="/docs/1.12/thermal/flux-capacitor/">Flux capacitors</a> of nearby players are recharged wirelessly, but items can no longer be charged or processed directly.',
   },
   machineCentrifugeMobs: {
     name: 'Enstabulation Apparatus',
@@ -171,7 +171,7 @@ export default {
     url: 'augment-enstabulation-apparatus/',
     specialization: true,
     description:
-      'Filled <a href="/docs/1.12/thermal-expansion/morb/">morbs</a> can be processed into <a href="https://minecraft.wiki/w/Mob">mob</a> drops and <a href="/docs/1.12/thermal-foundation/essence-of-knowledge/">essence of knowledge</a>, but nothing else can be processed.',
+      'Filled <a href="/docs/1.12/thermal/morb/">morbs</a> can be processed into <a href="https://minecraft.wiki/w/Mob">mob</a> drops and <a href="/docs/1.12/thermal/essence-of-knowledge/">essence of knowledge</a>, but nothing else can be processed.',
   },
   machineCrafterInput: {
     name: 'Pattern Validation',
@@ -244,7 +244,7 @@ export default {
     url: 'augment-boiler-conversion/',
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal-foundation/steam/">Steam</a> is produced instead of <a href="/faq/#what-is-redstone-flux-rf">Redstone Flux</a>, yielding more energy per unit of fuel through a <a href="/docs/1.12/thermal-expansion/augment-turbine-conversion/">turbine conversion</a>, but the dynamo always runs at maximum output.',
+      '<a href="/docs/1.12/thermal/steam/">Steam</a> is produced instead of <a href="/faq/#what-is-redstone-flux-rf">Redstone Flux</a>, yielding more energy per unit of fuel through a <a href="/docs/1.12/thermal/augment-turbine-conversion/">turbine conversion</a>, but the dynamo always runs at maximum output.',
   },
   dynamoSteamTurbine: {
     name: 'Turbine Conversion',
@@ -252,7 +252,7 @@ export default {
     url: 'augment-turbine-conversion/',
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal-foundation/steam/">Steam</a> from an external source is used instead of water and solid fuel, and maximum power output is greatly increased.',
+      '<a href="/docs/1.12/thermal/steam/">Steam</a> from an external source is used instead of water and solid fuel, and maximum power output is greatly increased.',
   },
   dynamoMagmaticCoolant: {
     name: 'Isentropic Reservoir',
@@ -260,7 +260,7 @@ export default {
     url: 'augment-isentropic-reservoir/',
     specialization: true,
     description:
-      'Maximum power output is greatly increased and more energy is generated per unit of fuel, but <a href="/docs/1.12/thermal-expansion/coolants/">coolant</a> is required alongside fuel.',
+      'Maximum power output is greatly increased and more energy is generated per unit of fuel, but <a href="/docs/1.12/thermal/coolants/">coolant</a> is required alongside fuel.',
   },
   dynamoCompressionCoolant: {
     name: 'Closed-Loop Cooling',
@@ -268,7 +268,7 @@ export default {
     url: 'augment-closed-loop-cooling/',
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal-expansion/coolants/">Coolant</a> is no longer consumed, as long as the dynamo contains at least some.',
+      '<a href="/docs/1.12/thermal/coolants/">Coolant</a> is no longer consumed, as long as the dynamo contains at least some.',
   },
   dynamoCompressionFuel: {
     name: 'Ignition Plugs',
@@ -276,7 +276,7 @@ export default {
     url: 'augment-ignition-plugs/',
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal-foundation/refined-fuel/">Refined fuel</a> generates more energy per unit and maximum power output is greatly increased, but nothing else can be used as fuel.',
+      '<a href="/docs/1.12/thermal/refined-fuel/">Refined fuel</a> generates more energy per unit and maximum power output is greatly increased, but nothing else can be used as fuel.',
   },
   dynamoCompressionBiofuel: {
     name: 'Agitative Manifold',
@@ -284,7 +284,7 @@ export default {
     url: 'augment-agitative-manifold/',
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal-foundation/grassoline/">Grassoline</a> generates more energy per unit and maximum power output is greatly increased, but nothing else can be used as fuel.',
+      '<a href="/docs/1.12/thermal/grassoline/">Grassoline</a> generates more energy per unit and maximum power output is greatly increased, but nothing else can be used as fuel.',
   },
   dynamoReactantElemental: {
     name: 'Elemental Catalyzer',
@@ -292,7 +292,7 @@ export default {
     url: 'augment-elemental-catalyzer/',
     specialization: true,
     description:
-      'Elemental reactions (like between <a href="/docs/1.12/thermal-foundation/blazing-pyrotheum/">blazing pyrotheum</a> and <a href="/docs/1.12/thermal-foundation/cryotheum-dust/">cryotheum dust</a>) generate more energy and maximum power output is greatly increased, but no other reactions can be used.',
+      'Elemental reactions (like between <a href="/docs/1.12/thermal/blazing-pyrotheum/">blazing pyrotheum</a> and <a href="/docs/1.12/thermal/cryotheum-dust/">cryotheum dust</a>) generate more energy and maximum power output is greatly increased, but no other reactions can be used.',
   },
   dynamoEnervationEnchant: {
     name: 'Disjunctive Extraction',

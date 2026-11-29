@@ -317,7 +317,7 @@ export default defineRecipes(smelter, {
     ],
     energy: 6_000,
     results: [
-      { html: '<a href="/docs/1.12/thermal-foundation/hardened-glass/">Metal Hardened Glass</a>' },
+      { html: '<a href="/docs/1.12/thermal/hardened-glass/">Metal Hardened Glass</a>' },
       { item: tf.richSlag },
     ],
     ingredients: [{ itemGroup: tfItemGroups.hardenedGlass }, { html: 'Metal Dust' }],

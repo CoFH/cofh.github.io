@@ -1,0 +1,231 @@
+---
+title: Retrievers
+---
+
+import PageImage from '@/components/docs/PageImage.astro';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import td from '@/mods/1.12/thermal-dynamics/items.ts';
+import tdCrafting from '@/mods/1.12/thermal-dynamics/recipes/crafting.ts';
+
+export const subject = [td.retriever0, td.retriever1, td.retriever2, td.retriever3, td.retriever4];
+
+<PageImage
+  images={[
+    { item: td.retriever0 },
+    { item: td.retriever1 },
+    { item: td.retriever2 },
+    { item: td.retriever3 },
+    { item: td.retriever4 },
+  ]}
+/>
+
+**Retrievers** are items that can be installed on [itemduct](../itemduct/)
+and [fluiduct](../fluiduct/) connections. They pull items or fluids towards
+themselves from other blocks connected to the duct network.
+
+
+Obtaining
+--------
+
+### Crafting
+<RecipeTable
+  recipes={[
+    tdCrafting.retriever0,
+    tdCrafting.retriever1,
+    tdCrafting.retriever2,
+    tdCrafting.retriever3,
+    tdCrafting.retriever4,
+    tdCrafting.retriever1Upgrade,
+    tdCrafting.retriever2Upgrade,
+    tdCrafting.retriever3Upgrade,
+    tdCrafting.retriever4Upgrade,
+  ]}
+/>
+
+
+Usage
+-----
+
+### Installation
+A retriever can be installed on an [itemduct](../itemduct/) or
+[fluiduct](../fluiduct/) connection by using it on the connection. It can be
+removed by using a [wrench](../../wrenches/) on it.
+
+### Configuration
+An installed retriever can be configured by using it. The available options
+depend on whether the retriever is installed on an [itemduct](../itemduct/)
+or on a [fluiduct](../fluiduct/).
+
+A retriever's configuration can be saved on a [redprint](../redprint/) to be
+copied to other retrievers, [servos](../servos/) or [filters](../filters/).
+
+### Redstone control
+A retriever is only active when powered with
+[redstone](https://minecraft.wiki/w/Redstone_mechanics) by default. It can be
+configured to ignore redstone signals or to be active only when unpowered using
+the Redstone Control tab in the retriever's GUI.
+
+### Item transfer
+When installed on an [itemduct](../itemduct/) connection, an active retriever
+extracts items from blocks in the network and inserts them into the block it is
+connected to.
+
+Items are extracted from blocks in stacks. The maximum size of each stack and
+the speed at which stacks are extracted depends on the retriever's
+[tier](#tiers). The maximum stack size can be configured to be lower.
+
+Retrievers at higher tiers give extracted items a speed boost, causing them to move
+faster through the itemducts.
+
+A retriever can be configured to limit the total stored amount of an item in the
+connected block. This option is only available at higher tiers, and its maximum
+value depends on the tier. By default, any amount of items is allowed.
+
+### Item filtering
+A retriever can be configured to only retrieve items that match a given list of
+items. It has various options that determine how this list is used to match
+items. Some of these are only available at higher [tiers](#tiers).
+
+Blacklist/Whitelist
+: Treat the list of items as a blacklist (retrieve all items except these) or as
+a whitelist (only retrieve these items). The list is used as a blacklist by
+default.
+
+Metadata
+: Match items by their exact metadata / damage value. This is used by default.
+
+NBT
+: Match items by their exact NBT data. This is used by default.
+
+Ore Dictionary
+: Match items that are considered equivalent, like the various versions of
+copper and tin ingots added by different mods. This is ignored by default.
+
+Mod Owner
+: Match items that are added by the same mod. This is ignored by default.
+
+### Item routing
+At higher [tiers](#tiers), a retriever can be configured to prefer extracting
+items from certain blocks in the network.
+
+Nearest-First
+: Items are extracted from the connected block that has the shortest path to it
+first, taking into account [dense and vacuum
+itemducts](../itemduct/#item-transfer). This is the default mode.
+
+Furthest-First
+: Items are extracted from the connected block that has the longest path to it
+first, taking into account [dense and vacuum
+itemducts](../itemduct/#item-transfer).
+
+Random
+: Each item is extracted from a random connected block.
+
+Round Robin
+: Items are extracted from each connected block in a repeating order.
+
+### Fluid transfer
+When installed on a [fluiduct](../fluiduct/) connection, an active retriever
+extracts fluids from blocks in the network and inserts them into the block it is
+connected to. The rate at which fluids are extracted depends on the retriever's
+[tier](#tiers).
+
+### Fluid filtering
+A retriever can be configured to only retrieve fluids that match a given list of
+fluids. The retriever has various options that determine how this list is used
+to match fluids.
+
+Blacklist/Whitelist
+: Treat the list of fluids as a blacklist (retrieve all fluids except these) or
+as a whitelist (only retrieve these fluids). The list is used as a blacklist by
+default.
+
+NBT
+: Match fluids by their exact NBT data. This is used by default.
+
+
+Tiers
+-----
+
+Retrievers come in five [tiers](../tiers/).
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Tier</th>
+        <th>Item extraction rate</th>
+        <th>Max. item stack size</th>
+        <th>Item speed boost</th>
+        <th>Item filter options</th>
+        <th>Max. total stored items limit</th>
+        <th>Extracts from multiple slots</th>
+        <th>Configurable item routing</th>
+        <th>Fluid extraction rate</th>
+        <th>Filter slots</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Basic</td>
+        <td>3s</td>
+        <td>8</td>
+        <td>-</td>
+        <td>Blacklist/Whitelist</td>
+        <td>-</td>
+        <td>No</td>
+        <td>No</td>
+        <td>50%</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>Hardened</td>
+        <td>2s</td>
+        <td>16</td>
+        <td>-</td>
+        <td>Blacklist/Whitelist, Metadata</td>
+        <td>-</td>
+        <td>No</td>
+        <td>No</td>
+        <td>75%</td>
+        <td>6</td>
+      </tr>
+      <tr>
+        <td>Reinforced</td>
+        <td>1s</td>
+        <td>32</td>
+        <td>-</td>
+        <td>All</td>
+        <td>64</td>
+        <td>No</td>
+        <td>Yes</td>
+        <td>100%</td>
+        <td>9</td>
+      </tr>
+      <tr>
+        <td>Signalum</td>
+        <td>0.5s</td>
+        <td>64</td>
+        <td>× 2</td>
+        <td>All</td>
+        <td>128</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>150%</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>Resonant</td>
+        <td>0.5s</td>
+        <td>64</td>
+        <td>× 3</td>
+        <td>All</td>
+        <td>320</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>200%</td>
+        <td>15</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
