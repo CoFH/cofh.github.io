@@ -49,16 +49,21 @@ generate [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). 100 mB
 of fluid fuel and one unit of reactant are consumed together at a time. Every
 reaction yields a certain amount of energy.
 
-The speed at which energy is generated and fuel and reactants are consumed
-depends on how much power can be emitted, and on the dynamo's maximum power
-output. A basic reactant dynamo has a maximum power output of 40 RF/t. This can
-be increased by upgrading the dynamo to a higher [tier](#tiers), and by
-installing certain [augments](#augmentation).
+A reactant dynamo stores the energy it generates in an internal buffer. The
+speed at which energy is generated and fuel and reactants are consumed depends
+on how full this buffer is. The fuller the buffer, the lower the dynamo's power
+output, from its maximum power output down to its minimum (a tenth of the
+maximum). When it can emit less power than it generates, its buffer fills up and
+it slows down to match.
 
-When an active reactant dynamo cannot emit the energy it generates, it will keep
-working at its minimum power output (a tenth of its maximum power output). Any
-more energy that is generated in this case is lost. This can be resolved by
-installing an [excitation field limiter](augment-excitation-field-limiter.mdx).
+A basic reactant dynamo has a maximum power output of 40 RF/t. This can be
+increased by upgrading the dynamo to a higher [tier](#tiers), and by installing
+certain [augments](#augmentation).
+
+When the buffer of an active reactant dynamo is full, it will keep working at
+its minimum power output, consuming fuel and reactants. The energy it generates
+in this case is lost. This can be resolved by installing an [excitation field
+limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
 A reactant dynamo emits [Redstone
@@ -88,6 +93,12 @@ be copied to other dynamos.
 
 ### Light source
 When a reactant dynamo is active, it emits a light level of 7.
+
+### Redstone comparators
+When placed next to a reactant dynamo, a [redstone
+comparator](https://minecraft.wiki/w/Redstone_Comparator) emits a signal
+strength of between 0 and 15, depending on how full the dynamo's internal energy
+buffer is.
 
 
 Tiers

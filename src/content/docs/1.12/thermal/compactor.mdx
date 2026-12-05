@@ -52,11 +52,15 @@ process them. Every item requires a certain amount of energy to process. When
 enough energy has been consumed for an item, the input is consumed and the
 output is placed in the output slot.
 
-The speed at which a compactor processes items depends on how much energy it can
-use per tick. This in turn depends on how much power is being supplied, and on
-the machine's maximum power usage. A basic compactor has a maximum power usage
-of 20 RF/t. This can be increased by upgrading the machine to a higher
-[tier](#tiers), and by installing certain [augments](#augmentation).
+The speed at which a compactor processes items depends on how much energy it
+uses per tick. It stores the energy it receives in an internal buffer, and the
+fuller the buffer, the more it uses, up to its maximum power usage. When its
+power supply cannot keep up, it slows down, using energy only as fast as it
+receives it.
+
+A basic compactor has a maximum power usage of 20 RF/t. This can be increased by
+upgrading the machine to a higher [tier](#tiers), and by installing certain
+[augments](#augmentation).
 
 ### Input and output
 Items can enter and exit a compactor through its sides. Every side of a
@@ -75,6 +79,11 @@ amount can be increased by upgrading the machine to a higher [tier](#tiers).
 
 Which sides correspond to which slots and whether auto-output and auto-input are
 enabled can be configured using the Configuration tab in the machine's GUI.
+
+[Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) can enter a
+compactor through any side. It can also draw energy from items such as a [flux
+capacitor](flux-capacitor.mdx) or [energy cell](energy-cell.mdx) when placed in
+the charging slot in its GUI.
 
 ### Redstone control
 A compactor ignores [redstone](https://minecraft.wiki/w/Redstone_mechanics)

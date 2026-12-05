@@ -34,7 +34,6 @@ An excitation field limiter can be installed in the Augmentation tab in a
 An installed excitation field limiter lowers the minimum power output of a
 [dynamo](dynamos.mdx) to zero.
 
-Normally, when an active dynamo cannot emit the energy it generates, it will
-keep working at its minimum power output. Any more [Redstone
-Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) that is generated in this
-case is lost. An installed excitation field limiter prevents this energy loss.
+Normally, when the internal energy buffer of an active dynamo is full, it keeps
+working at its minimum power output, and the energy it generates is lost. An
+installed excitation field limiter prevents this energy loss.

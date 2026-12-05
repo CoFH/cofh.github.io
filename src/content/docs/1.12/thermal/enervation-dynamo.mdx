@@ -49,16 +49,20 @@ enervation dynamo's fuel slot, the dynamo will start extracting energy from it.
 Every unit of fuel yields a certain amount of energy when consumed. Items that
 hold energy are not consumed, only drained.
 
-The speed at which energy is extracted from items depends on how much power can
-be emitted, and on the dynamo's maximum power output. A basic enervation dynamo
-has a maximum power output of 40 RF/t. This can be increased by upgrading the
-dynamo to a higher [tier](#tiers), and by installing certain
-[augments](#augmentation).
+An enervation dynamo stores the energy it extracts in an internal buffer. The
+speed at which energy is extracted from items depends on how full this buffer
+is. The fuller the buffer, the lower the dynamo's power output, from its maximum
+power output down to its minimum (a tenth of the maximum). When it can emit less
+power than it extracts, its buffer fills up and it slows down to match.
 
-When an active enervation dynamo cannot emit the energy it generates, it will
-keep working at its minimum power output (a tenth of its maximum power output).
-Any more energy that is extracted in this case is lost. This can be resolved by
-installing an [excitation field limiter](augment-excitation-field-limiter.mdx).
+A basic enervation dynamo has a maximum power output of 40 RF/t. This can be
+increased by upgrading the dynamo to a higher [tier](#tiers), and by installing
+certain [augments](#augmentation).
+
+When the buffer of an active enervation dynamo is full, it will keep working at
+its minimum power output, using up its fuel. The energy it extracts in this case
+is lost. This can be resolved by installing an [excitation field
+limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
 An enervation dynamo emits [Redstone
@@ -88,6 +92,12 @@ to be copied to other dynamos.
 
 ### Light source
 When an enervation dynamo is active, it emits a light level of 7.
+
+### Redstone comparators
+When placed next to an enervation dynamo, a [redstone
+comparator](https://minecraft.wiki/w/Redstone_Comparator) emits a signal
+strength of between 0 and 15, depending on how full the dynamo's internal energy
+buffer is.
 
 
 Tiers

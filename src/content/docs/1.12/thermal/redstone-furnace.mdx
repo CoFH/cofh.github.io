@@ -57,10 +57,14 @@ redstone furnace produce [creosote oil](creosote-oil.mdx), which is placed in an
 added output tank.
 
 The speed at which a redstone furnace processes items depends on how much energy
-it can use per tick. This in turn depends on how much power is being supplied,
-and on the machine's maximum power usage. A basic redstone furnace has a maximum
-power usage of 20 RF/t. This can be increased by upgrading the machine to a
-higher [tier](#tiers), and by installing certain [augments](#augmentation).
+it uses per tick. It stores the energy it receives in an internal buffer, and
+the fuller the buffer, the more it uses, up to its maximum power usage. When its
+power supply cannot keep up, it slows down, using energy only as fast as it
+receives it.
+
+A basic redstone furnace has a maximum power usage of 20 RF/t. This can be
+increased by upgrading the machine to a higher [tier](#tiers), and by installing
+certain [augments](#augmentation).
 
 ### Input and output
 Items and fluids can enter and exit a redstone furnace through its sides. Every
@@ -82,6 +86,11 @@ machine to a higher [tier](#tiers).
 Which sides correspond to which slots/tanks and whether auto-output and
 auto-input are enabled can be configured using the Configuration tab in the
 machine's GUI.
+
+[Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) can enter a
+redstone furnace through any side. It can also draw energy from items such as a
+[flux capacitor](flux-capacitor.mdx) or [energy cell](energy-cell.mdx) when
+placed in the charging slot in its GUI.
 
 ### Redstone control
 A redstone furnace ignores

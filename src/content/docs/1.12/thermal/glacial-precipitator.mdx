@@ -57,10 +57,14 @@ When enough energy has been consumed for an item, the input is consumed and the
 output is placed in the output slot.
 
 The speed at which a glacial precipitator produces items depends on how much
-energy it can use per tick. This in turn depends on how much power is being
-supplied, and on the machine's maximum power usage. A basic precipitator has a
-maximum power usage of 20 RF/t. This can be increased by upgrading the machine
-to a higher [tier](#tiers), and by installing certain [augments](#augmentation).
+energy it uses per tick. It stores the energy it receives in an internal buffer,
+and the fuller the buffer, the more it uses, up to its maximum power usage. When
+its power supply cannot keep up, it slows down, using energy only as fast as it
+receives it.
+
+A basic precipitator has a maximum power usage of 20 RF/t. This can be increased
+by upgrading the machine to a higher [tier](#tiers), and by installing certain
+[augments](#augmentation).
 
 ### Input and output
 Fluids and items can enter and exit a glacial precipitator through its sides.
@@ -78,6 +82,11 @@ This amount can be increased by upgrading the machine to a higher
 
 Which sides correspond to which tanks/slots and whether auto-output is enabled
 can be configured using the Configuration tab in the machine's GUI.
+
+[Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) can enter a
+glacial precipitator through any side. It can also draw energy from items such
+as a [flux capacitor](flux-capacitor.mdx) or [energy cell](energy-cell.mdx) when
+placed in the charging slot in its GUI.
 
 ### Redstone control
 A glacial precipitator ignores
