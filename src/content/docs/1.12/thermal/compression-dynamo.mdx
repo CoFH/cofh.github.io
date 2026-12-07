@@ -9,14 +9,9 @@ import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 
-export const subject = [te.compressionDynamo, te.compressionDynamoBoilerConversion];
+export const subject = [te.compressionDynamo];
 
-<PageImage
-  images={[
-    { item: te.compressionDynamo },
-    { item: te.compressionDynamoBoilerConversion },
-  ]}
-/>
+<PageImage images={[{ item: te.compressionDynamo }]} />
 
 A **compression dynamo** is a [dynamo](dynamos.mdx) fueled by fluid fuel and
 [coolant](coolants.mdx).

@@ -6,7 +6,7 @@ import GameImage from './GameImage.astro';
 import '../../scripts/cycle.css';
 
 interface Props {
-  images: PageImageEntry[];
+  images: PageImageEntry[] | PageImageEntry[][];
   height?: number;
 }
 
@@ -24,25 +24,35 @@ type PageImageEntry =
 
 const { images, height = 128 } = Astro.props;
 
-// MDX isn't type-checked, so a mistyped key reaches this component as undefined
-const missingIndex = images.findIndex(
-  (entry) => Object.hasOwn(entry, 'item') && entry.item === undefined,
-);
+const groups = images.every((entry) => Array.isArray(entry)) ? images : [images];
 
-if (missingIndex !== -1) {
-  throw new Error(`PageImage: images[${missingIndex}].item is undefined; check its key.`);
-}
+// MDX isn't type-checked, so a mistyped key reaches this component as undefined
+groups.forEach((group, groupIndex) => {
+  const missingIndex = group.findIndex(
+    (entry) => Object.hasOwn(entry, 'item') && entry.item === undefined,
+  );
+
+  if (missingIndex !== -1) {
+    const path = groups.length > 1 ? `[${groupIndex}][${missingIndex}]` : `[${missingIndex}]`;
+
+    throw new Error(`PageImage: images${path}.item is undefined; check its key.`);
+  }
+});
 ---
 
-<div class:list={['page-image', { cycle: images.length > 1 }]}>
-  {images.map((entry, index) => (
-    <GameImage
-      image={entry.item !== undefined ? entry.item.image : entry.image}
-      height={height}
-      alt={entry.item !== undefined ? entry.item.name : entry.alt}
-      class:list={{ hidden: index > 0 }}
-      loading="eager"
-    />
+<div class="page-image">
+  {groups.map((group) => (
+    <div class:list={['page-image-group', { cycle: group.length > 1 }]}>
+      {group.map((entry, index) => (
+        <GameImage
+          image={entry.item !== undefined ? entry.item.image : entry.image}
+          height={height}
+          alt={entry.item !== undefined ? entry.item.name : entry.alt}
+          class:list={{ hidden: index > 0 }}
+          loading="eager"
+        />
+      ))}
+    </div>
   ))}
 </div>
 
@@ -52,10 +62,17 @@ if (missingIndex !== -1) {
 
 <style>
   .page-image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
     margin-bottom: 20px;
   }
 
-  .page-image > :global(img) {
+  .page-image-group {
+    min-width: 0;
+  }
+
+  .page-image-group > :global(img) {
     max-width: 100%;
     vertical-align: top;
     width: auto;

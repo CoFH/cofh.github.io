@@ -7,9 +7,25 @@ import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 
-export const subject = [te.augmentBoilerConversion];
+export const subject = [
+  te.augmentBoilerConversion,
+  te.steamDynamoBoilerConversion,
+  te.magmaticDynamoBoilerConversion,
+  te.compressionDynamoBoilerConversion,
+];
 
-<PageImage images={[{ item: te.augmentBoilerConversion }]} />
+<PageImage
+  images={[
+    [
+      { item: te.augmentBoilerConversion },
+    ],
+    [
+      { item: te.steamDynamoBoilerConversion },
+      { item: te.magmaticDynamoBoilerConversion },
+      { item: te.compressionDynamoBoilerConversion },
+    ],
+  ]}
+/>
 
 A **boiler conversion** is an [augment](augments.mdx) that converts a
 [steam](steam-dynamo.mdx), [magmatic](magmatic-dynamo.mdx) or [compression

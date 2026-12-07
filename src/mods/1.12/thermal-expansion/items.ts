@@ -57,7 +57,7 @@ export default defineItems('1.12/thermal-expansion', {
   compressionDynamo: { name: 'Compression Dynamo' },
   compressionDynamoBoilerConversion: {
     name: 'Compression Dynamo (Boiler Conversion)',
-    url: 'compression-dynamo/',
+    url: 'augment-boiler-conversion/',
   },
   creatureEncaptulator: { name: 'Creature Encaptulator' },
   decoctiveDiffuser: { name: 'Decoctive Diffuser' },
@@ -93,7 +93,7 @@ export default defineItems('1.12/thermal-expansion', {
   magmaticDynamo: { name: 'Magmatic Dynamo' },
   magmaticDynamoBoilerConversion: {
     name: 'Magmatic Dynamo (Boiler Conversion)',
-    url: 'magmatic-dynamo/',
+    url: 'augment-boiler-conversion/',
   },
   magmaticFlorb: { name: 'Magmatic Florb (Empty)' },
   morb: { name: 'Morb (Empty)' },
@@ -126,7 +126,10 @@ export default defineItems('1.12/thermal-expansion', {
   sawmill: { name: 'Sawmill' },
   sequentialFabricator: { name: 'Sequential Fabricator' },
   steamDynamo: { name: 'Steam Dynamo' },
-  steamDynamoBoilerConversion: { name: 'Steam Dynamo (Boiler Conversion)', url: 'steam-dynamo/' },
+  steamDynamoBoilerConversion: {
+    name: 'Steam Dynamo (Boiler Conversion)',
+    url: 'augment-boiler-conversion/',
+  },
   strongbox0: { name: 'Strongbox (Basic)', url: 'strongbox/' },
   strongbox1: { name: 'Strongbox (Hardened)', url: 'strongbox/' },
   strongbox2: { name: 'Strongbox (Reinforced)', url: 'strongbox/' },
