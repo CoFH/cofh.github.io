@@ -4,6 +4,7 @@ title: Fluid Transposer
 
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import raTransposerFill from '@/mods/1.12/redstone-arsenal/recipes/transposer-fill.ts';
 import tdTransposerFill from '@/mods/1.12/thermal-dynamics/recipes/transposer-fill.ts';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
@@ -12,6 +13,7 @@ import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import teTransposerEmpty, { transposerEmpty } from '@/mods/1.12/thermal-expansion/recipes/transposer-empty.ts';
 import teTransposerFill, { transposerFill } from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
+import teSounds from '@/mods/1.12/thermal-expansion/sounds.ts';
 
 export const subject = [te.fluidTransposer, transposerFill, transposerEmpty];
 
@@ -113,6 +115,12 @@ lock](signalum-security-lock.mdx) installed to restrict who can access it.
 ### Redprints
 A fluid transposer's configuration can be saved on a [redprint](redprint.mdx) to
 be copied to other transposers.
+
+
+Sounds
+------
+
+<SoundTable sounds={[teSounds.machineTransposer]} />
 
 
 Tiers

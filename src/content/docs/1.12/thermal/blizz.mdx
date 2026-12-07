@@ -3,25 +3,15 @@ title: Blizz
 ---
 
 import PageImage from '@/components/docs/PageImage.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import blizzImage from '@/mods/1.12/thermal-foundation/images/blizz.webp';
+import tfSounds from '@/mods/1.12/thermal-foundation/sounds.ts';
 
 <PageImage images={[{ image: blizzImage, alt: 'Blizz' }]} height={197} />
 
 
-**Blizzes** are hostile mobs found in cold
+**Blizzes** (collective noun: **blizzard**) are hostile mobs found in cold
 [biomes](https://minecraft.wiki/w/Biome). They drop [blizz rods](blizz-rod.mdx).
-
-
-Appearance
-----------
-
-Blizzes closely resemble [blazes](https://minecraft.wiki/w/Blaze). This
-is because both mobs are elementals, with blazes being fire elementals and
-blizzes being ice elementals.
-
-Instead of smoke, blizzes produce snow particles.
-
-Blizzes make cold breathing sounds, as well as a cracking ice sound.
 
 
 Spawning
@@ -50,8 +40,23 @@ projectiles that deal damage and may apply the effect [Slowness
 II](https://minecraft.wiki/w/Slowness) for 5 seconds.
 
 
+Sounds
+------
+
+<SoundTable
+  sounds={[
+    tfSounds.mobBlizzAmbient,
+    tfSounds.mobBlizzAttack,
+    tfSounds.mobBlizzHurt,
+    tfSounds.mobBlizzDeath,
+  ]}
+/>
+
+
 Trivia
 ------
 
-* A group of blizzes is called a "blizzard".
+* Blizzes closely resemble [blazes](https://minecraft.wiki/w/Blaze). The idea
+  is that both mobs are elementals, with blazes being fire and blizzes being
+  ice.
 * During Christmas, blizzes may wear Santa hats.

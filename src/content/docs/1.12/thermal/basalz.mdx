@@ -3,7 +3,9 @@ title: Basalz
 ---
 
 import PageImage from '@/components/docs/PageImage.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import basalzImage from '@/mods/1.12/thermal-foundation/images/basalz.webp';
+import tfSounds from '@/mods/1.12/thermal-foundation/sounds.ts';
 
 <PageImage images={[{ image: basalzImage, alt: 'Basalz' }]} height={197} />
 
@@ -11,19 +13,6 @@ import basalzImage from '@/mods/1.12/thermal-foundation/images/basalz.webp';
 **Basalzes** are hostile mobs found in mountainous and/or barren
 [biomes](https://minecraft.wiki/w/Biome). They drop [basalz
 rods](basalz-rod.mdx).
-
-
-Appearance
-----------
-
-Basalzes closely resemble [blazes](https://minecraft.wiki/w/Blaze). This
-is because both mobs are elementals, with blazes being fire elementals and
-basalzes being earth elementals.
-
-Instead of smoke, basalzes produce small dust particles.
-
-Basalzes make muffled breathing sounds, as well as a sound that sounds like
-falling stones.
 
 
 Spawning
@@ -54,7 +43,23 @@ are projectiles that deal damage and may apply the effect [Weakness
 II](https://minecraft.wiki/w/Weakness) for 5 seconds.
 
 
+Sounds
+------
+
+<SoundTable
+  sounds={[
+    tfSounds.mobBasalzAmbient,
+    tfSounds.mobBasalzAttack,
+    tfSounds.mobBasalzHurt,
+    tfSounds.mobBasalzDeath,
+  ]}
+/>
+
+
 Trivia
 ------
 
+* Basalzes closely resemble [blazes](https://minecraft.wiki/w/Blaze). The idea
+  is that both mobs are elementals, with blazes being fire and basalzes being
+  earth.
 * During Christmas, basalzes may wear Santa hats.

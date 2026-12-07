@@ -4,11 +4,13 @@ title: Redstone Furnace
 
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import teRedstoneFurnace, { redstoneFurnace } from '@/mods/1.12/thermal-expansion/recipes/redstone-furnace.ts';
+import teSounds from '@/mods/1.12/thermal-expansion/sounds.ts';
 
 export const subject = [te.redstoneFurnace, redstoneFurnace];
 
@@ -108,6 +110,12 @@ be copied to other redstone furnaces.
 
 ### Light source
 When a redstone furnace is active, it emits a light level of 14.
+
+
+Sounds
+------
+
+<SoundTable sounds={[teSounds.machineFurnace]} />
 
 
 Tiers

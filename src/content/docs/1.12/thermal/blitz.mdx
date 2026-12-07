@@ -3,7 +3,9 @@ title: Blitz
 ---
 
 import PageImage from '@/components/docs/PageImage.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import blitzImage from '@/mods/1.12/thermal-foundation/images/blitz.webp';
+import tfSounds from '@/mods/1.12/thermal-foundation/sounds.ts';
 
 <PageImage images={[{ image: blitzImage, alt: 'Blitz' }]} height={197} />
 
@@ -11,18 +13,6 @@ import blitzImage from '@/mods/1.12/thermal-foundation/images/blitz.webp';
 **Blitzes** are hostile mobs found in [deserts](https://minecraft.wiki/w/Desert)
 and [savannas](https://minecraft.wiki/w/Savanna). They drop [blitz
 rods](blitz-rod.mdx).
-
-
-Appearance
-----------
-
-Blitzes closely resemble [blazes](https://minecraft.wiki/w/Blaze). This
-is because both mobs are elementals, with blazes being fire elementals and
-blitzes being air elementals.
-
-Instead of black smoke, blitzes produce white smoke.
-
-Blitzes make short breathing sounds, as well as a wind sound.
 
 
 Spawning
@@ -52,7 +42,23 @@ projectiles that deal damage and may apply the effect [Blindness
 II](https://minecraft.wiki/w/Blindness) for 5 seconds.
 
 
+Sounds
+------
+
+<SoundTable
+  sounds={[
+    tfSounds.mobBlitzAmbient,
+    tfSounds.mobBlitzAttack,
+    tfSounds.mobBlitzHurt,
+    tfSounds.mobBlitzDeath,
+  ]}
+/>
+
+
 Trivia
 ------
 
+* Blitzes closely resemble [blazes](https://minecraft.wiki/w/Blaze). The idea
+  is that both mobs are elementals, with blazes being fire and blitzes being
+  air.
 * During Christmas, blitzes may wear Santa hats.

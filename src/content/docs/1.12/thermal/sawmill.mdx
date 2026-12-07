@@ -4,11 +4,13 @@ title: Sawmill
 
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import teSawmill, { sawmill } from '@/mods/1.12/thermal-expansion/recipes/sawmill.ts';
+import teSounds from '@/mods/1.12/thermal-expansion/sounds.ts';
 
 export const subject = [te.sawmill, sawmill];
 
@@ -107,6 +109,12 @@ installed to restrict who can access it.
 ### Redprints
 A sawmill's configuration can be saved on a [redprint](redprint.mdx) to be
 copied to other sawmills.
+
+
+Sounds
+------
+
+<SoundTable sounds={[teSounds.machineSawmill]} />
 
 
 Tiers

@@ -53,6 +53,17 @@ export interface FluidGroup {
   fluids: Fluid[];
 }
 
+export interface SoundDefinition {
+  plays: string;
+  loop?: boolean;
+}
+
+export interface Sound {
+  plays: string;
+  loop: boolean;
+  files: string[];
+}
+
 export interface RecipeTypeDefinition {
   name: string;
   url: string;

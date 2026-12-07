@@ -4,8 +4,10 @@ title: Long Range Viaduct
 
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import td from '@/mods/1.12/thermal-dynamics/items.ts';
 import tdCrafting from '@/mods/1.12/thermal-dynamics/recipes/crafting.ts';
+import tdSounds from '@/mods/1.12/thermal-dynamics/sounds.ts';
 
 export const subject = [td.longRangeViaduct];
 
@@ -38,3 +40,9 @@ through a network of viaducts. They must be connected to regular viaducts using
 
 Players in a long range viaduct move at a speed of 20 blocks per second (1 block
 per tick); twice as fast as they would in a regular viaduct.
+
+
+Sounds
+------
+
+<SoundTable sounds={[tdSounds.ductTransportWoosh]} />

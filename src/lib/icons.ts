@@ -16,8 +16,10 @@ import {
   faRss,
   faShieldHalved,
   faStar,
+  faStop,
   faSun,
   faTriangleExclamation,
+  faVolumeHigh,
   faXmark,
   type IconDefinition,
 } from '@fortawesome/free-solid-svg-icons';
@@ -65,7 +67,9 @@ export const icons = {
   search: getFontAwesome(faMagnifyingGlass),
   shield: getFontAwesome(faShieldHalved),
   star: getFontAwesome(faStar),
+  stop: getFontAwesome(faStop),
   sun: getFontAwesome(faSun),
+  volume: getFontAwesome(faVolumeHigh),
   warning: getFontAwesome(faTriangleExclamation),
 };
 

@@ -4,9 +4,11 @@ title: Viaduct
 
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import td from '@/mods/1.12/thermal-dynamics/items.ts';
 import tdCrafting from '@/mods/1.12/thermal-dynamics/recipes/crafting.ts';
 import tdTransposerFill from '@/mods/1.12/thermal-dynamics/recipes/transposer-fill.ts';
+import tdSounds from '@/mods/1.12/thermal-dynamics/sounds.ts';
 
 export const subject = [td.viaductUntreated, td.viaduct];
 
@@ -58,3 +60,9 @@ viaducts](long-range-viaduct.mdx).
 
 ### Fluid Transposer ingredient
 <RecipeTable recipes={[tdTransposerFill.longRangeLinkingViaduct]} />
+
+
+Sounds
+------
+
+<SoundTable sounds={[tdSounds.ductTransportWoosh]} />

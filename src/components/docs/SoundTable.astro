@@ -1,0 +1,144 @@
+---
+import type { Sound } from '../../mods/types.ts';
+import Icon from '../Icon.astro';
+
+interface Props {
+  sounds: Sound[];
+}
+
+// MDX isn't type-checked, so a mistyped key reaches this component as undefined
+const missingIndex = Astro.props.sounds.findIndex((sound) => sound === undefined);
+
+if (missingIndex !== -1) {
+  throw new Error(`SoundTable: sounds[${missingIndex}] is undefined; check its key.`);
+}
+---
+
+<div class="table-scroll">
+  <table>
+    <thead data-pagefind-ignore="all">
+      <tr>
+        <th>Sound</th>
+        <th>Plays</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      {Astro.props.sounds.map((sound) => (
+        <tr>
+          <td class="buttons">
+            <div>
+              {sound.files.map((file, index) => {
+                const label =
+                  sound.files.length > 1
+                    ? `Play sound ${index + 1} of ${sound.files.length}`
+                    : 'Play';
+
+                return (
+                  <button
+                    class="icon-btn icon-btn-sm sound-btn"
+                    type="button"
+                    aria-pressed="false"
+                    aria-label={label}
+                    data-tooltip="Play"
+                    data-src={file}
+                    data-loop={sound.loop ? '' : undefined}
+                  >
+                    <span class="play">
+                      <Icon name="volume" />
+                    </span>
+                    <span class="stop">
+                      <Icon name="stop" />
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </td>
+
+          <td>{sound.plays}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<script>
+  let context: AudioContext | undefined;
+
+  function setPlaying(button: HTMLButtonElement, playing: boolean) {
+    button.setAttribute('aria-pressed', String(playing));
+    button.dataset.tooltip = playing ? 'Stop' : 'Play';
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('.sound-btn').forEach((button) => {
+    let source: AudioBufferSourceNode | undefined;
+    let latestClick = 0;
+
+    async function play() {
+      const click = latestClick;
+      context ??= new AudioContext();
+
+      const response = await fetch(button.dataset.src!);
+      const buffer = await context.decodeAudioData(await response.arrayBuffer());
+
+      if (click !== latestClick) {
+        return;
+      }
+
+      const playing = context.createBufferSource();
+      playing.buffer = buffer;
+      playing.loop = button.dataset.loop !== undefined;
+      playing.connect(context.destination);
+
+      playing.addEventListener('ended', () => {
+        if (source === playing) {
+          source = undefined;
+          setPlaying(button, false);
+        }
+      });
+
+      source = playing;
+      playing.start();
+    }
+
+    button.addEventListener('click', () => {
+      latestClick++;
+
+      if (button.getAttribute('aria-pressed') === 'true') {
+        source?.stop();
+        source = undefined;
+        setPlaying(button, false);
+      } else {
+        setPlaying(button, true);
+        void play();
+      }
+    });
+  });
+</script>
+
+<style>
+  .buttons {
+    padding-block: 4px;
+    padding-left: 7px;
+  }
+
+  .buttons div {
+    display: flex;
+    gap: 2px;
+  }
+
+  .sound-btn[aria-pressed='true'] {
+    color: var(--accent);
+  }
+
+  .stop,
+  .sound-btn[aria-pressed='true'] .play {
+    display: none;
+  }
+
+  .play,
+  .sound-btn[aria-pressed='true'] .stop {
+    display: contents;
+  }
+</style>

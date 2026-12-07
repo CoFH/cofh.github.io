@@ -300,6 +300,39 @@ main:focus {
   color: var(--accent);
 }
 
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  color: var(--fg);
+}
+
+.icon-btn:hover {
+  background: var(--band-hover);
+  color: var(--fg-strong);
+}
+
+.icon-btn .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.icon-btn-sm {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-btn-sm .icon {
+  width: 14px;
+  height: 14px;
+}
+
 .panel {
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);

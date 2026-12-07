@@ -15,6 +15,8 @@ import type {
   RecipeDefinition,
   RecipeType,
   RecipeTypeDefinition,
+  Sound,
+  SoundDefinition,
 } from './types.ts';
 
 function isAbsoluteUrl(url: string): boolean {
@@ -162,6 +164,53 @@ export function defineFluidGroups<const T extends Record<string, FluidGroupDefin
   }
 
   return fluidGroups as Record<keyof T, FluidGroup>;
+}
+
+const soundImports = import.meta.glob<string>('./*/*/sounds/*.mp3', {
+  eager: true,
+  import: 'default',
+});
+
+export function defineSounds<const T extends Record<string, SoundDefinition>>(
+  path: string,
+  definitions: T,
+): Record<keyof T, Sound> {
+  const sounds: Record<string, Sound> = {};
+
+  for (const [key, definition] of Object.entries(definitions)) {
+    const files: string[] = [];
+
+    const filename = toKebabCase(key);
+
+    const singleFile = soundImports[`./${path}/sounds/${filename}.mp3`];
+    if (singleFile !== undefined) {
+      files.push(singleFile);
+    }
+
+    for (let n = 1; ; n++) {
+      const variantFile = soundImports[`./${path}/sounds/${filename}-${n}.mp3`];
+      if (variantFile === undefined) {
+        break;
+      }
+
+      files.push(variantFile);
+    }
+
+    if (files.length === 0) {
+      throw new Error(
+        `No sound for ${key} in ${path}: expected src/mods/${path}/sounds/${filename}.mp3 for a ` +
+          'single sound, or -1.mp3, -2.mp3, etc. for multiple variants',
+      );
+    }
+
+    sounds[key] = {
+      plays: definition.plays,
+      loop: definition.loop ?? false,
+      files,
+    };
+  }
+
+  return sounds as Record<keyof T, Sound>;
 }
 
 export function defineRecipeType(

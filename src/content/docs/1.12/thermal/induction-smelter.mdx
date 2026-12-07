@@ -4,12 +4,14 @@ title: Induction Smelter
 
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import SoundTable from '@/components/docs/SoundTable.astro';
 import raSmelter from '@/mods/1.12/redstone-arsenal/recipes/smelter.ts';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import teSmelter, { smelter } from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
+import teSounds from '@/mods/1.12/thermal-expansion/sounds.ts';
 
 export const subject = [te.inductionSmelter, smelter];
 
@@ -118,6 +120,12 @@ to be copied to other induction smelters.
 
 ### Light source
 When an induction smelter is active, it emits a light level of 14.
+
+
+Sounds
+------
+
+<SoundTable sounds={[teSounds.machineSmelter]} />
 
 
 Tiers
