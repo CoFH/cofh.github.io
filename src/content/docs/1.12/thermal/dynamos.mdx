@@ -4,17 +4,9 @@ title: Dynamos
 
 import PageImage from '@/components/docs/PageImage.astro';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
+import cycle from '@/mods/1.12/thermal-expansion/images/dynamos.cycle.webp';
 
-<PageImage
-  images={[
-    { item: te.steamDynamo },
-    { item: te.magmaticDynamo },
-    { item: te.compressionDynamo },
-    { item: te.reactantDynamo },
-    { item: te.enervationDynamo },
-    { item: te.numismaticDynamo },
-  ]}
-/>
+<PageImage images={[{ image: cycle, alt: 'Dynamos' }]} />
 
 **Dynamos** are blocks that generate [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) by consuming various kinds

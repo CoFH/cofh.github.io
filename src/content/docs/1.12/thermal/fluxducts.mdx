@@ -4,17 +4,9 @@ title: Fluxducts
 
 import PageImage from '@/components/docs/PageImage.astro';
 import td from '@/mods/1.12/thermal-dynamics/items.ts';
+import cycle from '@/mods/1.12/thermal-dynamics/images/fluxducts.cycle.webp';
 
-<PageImage
-  images={[
-    { item: td.leadstoneFluxduct },
-    { item: td.hardenedFluxduct },
-    { item: td.redstoneEnergyFluxduct },
-    { item: td.signalumFluxduct },
-    { item: td.resonantFluxduct },
-    { item: td.cryoStabilizedFluxduct },
-  ]}
-/>
+<PageImage images={[{ image: cycle, alt: 'Fluxducts' }]} />
 
 **Fluxducts** are blocks that transfer [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) between blocks.

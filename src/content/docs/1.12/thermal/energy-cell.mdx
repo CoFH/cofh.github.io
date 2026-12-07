@@ -6,6 +6,7 @@ import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import cycle from '@/mods/1.12/thermal-expansion/images/energy-cell.cycle.webp';
 
 export const subject = [
   te.energyCellFrame,
@@ -17,16 +18,7 @@ export const subject = [
   te.energyCellCreative,
 ];
 
-<PageImage
-  images={[
-    { item: te.energyCell0 },
-    { item: te.energyCell1 },
-    { item: te.energyCell2 },
-    { item: te.energyCell3 },
-    { item: te.energyCell4 },
-    { item: te.energyCellCreative },
-  ]}
-/>
+<PageImage images={[{ image: cycle, alt: 'Energy Cell' }]} />
 
 An **energy cell** is a block that stores a large amount of [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf).

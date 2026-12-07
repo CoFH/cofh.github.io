@@ -6,6 +6,7 @@ import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import cycle from '@/mods/1.12/thermal-expansion/images/portable-tank.cycle.webp';
 
 export const subject = [
   te.portableTank0,
@@ -16,16 +17,7 @@ export const subject = [
   te.portableTankCreative,
 ];
 
-<PageImage
-  images={[
-    { item: te.portableTank0 },
-    { item: te.portableTank1 },
-    { item: te.portableTank2 },
-    { item: te.portableTank3 },
-    { item: te.portableTank4 },
-    { item: te.portableTankCreative },
-  ]}
-/>
+<PageImage images={[{ image: cycle, alt: 'Portable Tank' }]} />
 
 A **portable tank** is a block that stores a large amount of a fluid.
 
