@@ -1,5 +1,6 @@
 ---
 import type { Recipe } from '../../../mods/types.ts';
+import Icon from '../../Icon.astro';
 import background from './crafting.png';
 import { asSlot } from './narrow.ts';
 import RecipeFrame from './RecipeFrame.astro';
@@ -22,8 +23,23 @@ const position = (index: number) => index * 36 + 10;
   <Slot data={asSlot(recipe.outputs[0])} top={46} left={186} />
 
   {recipe.shapeless && (
-    <div class="recipe-floating-text" style="top: 8px; right: 8px; text-align: right">
-      Shapeless
-    </div>
+    <span
+      class="shapeless"
+      role="img"
+      aria-label="Shapeless recipe"
+      data-tooltip="Shapeless recipe"
+      data-tooltip-ingame
+    >
+      <Icon name="shuffle" />
+    </span>
   )}
 </RecipeFrame>
+
+<style>
+  .shapeless {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    color: #8b8b8b;
+  }
+</style>

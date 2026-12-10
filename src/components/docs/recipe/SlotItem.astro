@@ -4,9 +4,10 @@ import GameImage from '../GameImage.astro';
 
 interface Props {
   item: Item;
+  chance: number | undefined;
 }
 
-const { item } = Astro.props;
+const { item, chance } = Astro.props;
 
 const Link = item.href !== undefined ? 'a' : 'span';
 ---
@@ -15,7 +16,8 @@ const Link = item.href !== undefined ? 'a' : 'span';
   class="slot-item"
   href={item.href}
   aria-label={item.href !== undefined ? item.name : undefined}
-  data-tooltip={item.name}
+  data-tooltip={chance !== undefined ? `${item.name}\nChance: ${chance}%` : item.name}
+  data-tooltip-ingame
 >
   <GameImage image={item.slotImage ?? item.image} height={32} alt={item.name} />
 </Link>

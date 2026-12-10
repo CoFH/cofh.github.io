@@ -3,10 +3,9 @@ interface Props {
   value: number | undefined;
   top: number;
   right: number;
-  align: 'left' | 'center' | 'right';
 }
 
-const { value, top, right, align } = Astro.props;
+const { value, top, right } = Astro.props;
 ---
 
 {value !== undefined && (
@@ -15,7 +14,6 @@ const { value, top, right, align } = Astro.props;
     style={{
       top: `${top}px`,
       right: `${right}px`,
-      textAlign: align,
     }}
   >
     {value}%

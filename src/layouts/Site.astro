@@ -2,7 +2,7 @@
 import '../styles/site.css';
 
 import type { ImageMetadata } from 'astro';
-import { Image } from 'astro:assets';
+import { Font, Image } from 'astro:assets';
 
 import GameImage from '../components/docs/GameImage.astro';
 import Icon from '../components/Icon.astro';
@@ -85,6 +85,10 @@ const footLinks: { title: string; url: string; icon: IconName }[] = [
     <link rel="alternate" type="application/rss+xml" title="Team CoFH" href="/feed.xml" />
 
     <!-- Icons: Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0) Copyright 2026 Fonticons, Inc. -->
+
+    <!-- Fonts built from Minecraft's font textures - Copyright Mojang AB -->
+    <Font cssVariable="--font-minecraft" />
+    <Font cssVariable="--font-minecraft-old" />
 
     <script is:inline>
       try {

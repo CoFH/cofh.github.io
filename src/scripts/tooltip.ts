@@ -1,4 +1,5 @@
 import { arrow, autoUpdate, computePosition, flip, offset, shift } from '@floating-ui/dom';
+import type { ComputePositionConfig } from '@floating-ui/dom';
 
 import './tooltip.css';
 
@@ -15,12 +16,67 @@ tooltip.append(text, arrowEl);
 document.body.append(tooltip);
 
 let anchor: HTMLElement | null = null;
+let fromPointer = false;
 let stopUpdates: (() => void) | null = null;
 let shownByTouch = false;
 
+function renderText(value: string) {
+  text.replaceChildren(
+    ...value.split('\n').map((line) => {
+      const lineEl = document.createElement('span');
+      lineEl.className = 'tooltip-line';
+      lineEl.textContent = line;
+
+      return lineEl;
+    }),
+  );
+}
+
 const textObserver = new MutationObserver(() => {
-  text.textContent = anchor?.dataset.tooltip ?? '';
+  renderText(anchor?.dataset.tooltip ?? '');
 });
+
+const pointerPos = { x: 0, y: 0 };
+
+const pointerReference = {
+  getBoundingClientRect: () => new DOMRect(pointerPos.x, pointerPos.y - 30, 0, 0),
+};
+
+function updatePointerPos(event: PointerEvent) {
+  pointerPos.x = event.clientX;
+  pointerPos.y = event.clientY;
+}
+
+const defaultPosition: Partial<ComputePositionConfig> = {
+  strategy: 'fixed',
+  placement: 'top',
+  middleware: [
+    offset(8),
+    flip(),
+    shift({
+      padding: 8,
+    }),
+    arrow({
+      element: arrowEl,
+      padding: 6,
+    }),
+  ],
+};
+
+const ingamePosition: Partial<ComputePositionConfig> = {
+  strategy: 'fixed',
+  placement: 'right-start',
+  middleware: [
+    offset(18),
+    flip({
+      fallbackPlacements: ['left-start', 'right-end', 'left-end'],
+    }),
+    shift({
+      padding: 10,
+      crossAxis: true,
+    }),
+  ],
+};
 
 async function place() {
   if (anchor === null) {
@@ -32,42 +88,52 @@ async function place() {
     return;
   }
 
+  if (fromPointer && !anchor.contains(document.elementFromPoint(pointerPos.x, pointerPos.y))) {
+    hide();
+    return;
+  }
+
   const target = anchor;
 
-  const { x, y, placement, middlewareData } = await computePosition(target, tooltip, {
-    strategy: 'fixed',
-    placement: 'top',
-    middleware: [
-      offset(8),
-      flip(),
-      shift({
-        padding: 8,
-      }),
-      arrow({
-        element: arrowEl,
-        padding: 6,
-      }),
-    ],
-  });
+  const { x, y, placement, middlewareData } = await computePosition(
+    fromPointer ? pointerReference : target,
+    tooltip,
+    target.dataset.tooltipIngame !== undefined ? ingamePosition : defaultPosition,
+  );
 
   if (anchor !== target) {
     return;
   }
 
-  tooltip.style.left = `${x}px`;
-  tooltip.style.top = `${y}px`;
+  tooltip.style.left = `${Math.round(x * devicePixelRatio) / devicePixelRatio}px`;
+  tooltip.style.top = `${Math.round(y * devicePixelRatio) / devicePixelRatio}px`;
   tooltip.dataset.side = placement.split('-')[0];
   arrowEl.style.left = `${middlewareData.arrow?.x ?? 0}px`;
 }
 
-function show(target: HTMLElement) {
+function show(target: HTMLElement, event?: PointerEvent) {
+  const ingame = target.dataset.tooltipIngame !== undefined;
+
   if (anchor === target) {
+    if (event !== undefined && ingame && !fromPointer) {
+      fromPointer = true;
+      updatePointerPos(event);
+      void place();
+    }
+
     return;
   }
 
   hide();
   anchor = target;
-  text.textContent = target.dataset.tooltip ?? '';
+  fromPointer = ingame && event !== undefined;
+
+  if (event !== undefined) {
+    updatePointerPos(event);
+  }
+
+  tooltip.classList.toggle('tooltip-ingame', ingame);
+  renderText(target.dataset.tooltip ?? '');
   tooltip.hidden = false;
 
   if (target.getAttribute('aria-label') !== target.dataset.tooltip) {
@@ -91,6 +157,7 @@ function hide() {
   }
 
   anchor = null;
+  fromPointer = false;
   shownByTouch = false;
   tooltip.hidden = true;
 }
@@ -103,8 +170,17 @@ document.addEventListener('pointerover', (event) => {
   const target = getTarget(event.target);
 
   if (event.pointerType !== 'touch' && target !== null) {
-    show(target);
+    show(target, event);
   }
+});
+
+document.addEventListener('pointermove', (event) => {
+  if (!fromPointer || event.pointerType === 'touch') {
+    return;
+  }
+
+  updatePointerPos(event);
+  void place();
 });
 
 document.addEventListener('pointerout', (event) => {
@@ -139,7 +215,7 @@ document.addEventListener('click', (event) => {
   if (target === anchor) {
     hide();
   } else {
-    show(target);
+    show(target, event);
     shownByTouch = true;
   }
 });

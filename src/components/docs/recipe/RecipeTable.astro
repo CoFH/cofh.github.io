@@ -169,8 +169,7 @@ function getIngredientsColumnItems(recipe: Recipe): RecipeColumnItemData[] {
 
   .recipe {
     display: inline-block;
-    font-size: 11px;
-    line-height: 16px;
+    font: var(--font-ingame-old);
     vertical-align: top;
   }
 
@@ -186,10 +185,15 @@ function getIngredientsColumnItems(recipe: Recipe): RecipeColumnItemData[] {
 
   .recipe :global(.recipe-floating-text) {
     position: absolute;
-    min-width: 100px;
-    color: #6f6f6f;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 13px;
+    color: #808080;
+  }
+
+  .recipe :global(:is(.slot, .tank):hover)::after {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.5);
+    content: '';
+    pointer-events: none;
   }
 </style>
 

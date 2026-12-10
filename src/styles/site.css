@@ -36,6 +36,8 @@
   --mono:
     ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
     monospace;
+  --font-ingame: 16px/20px var(--font-minecraft);
+  --font-ingame-old: 16px/20px var(--font-minecraft-old);
 }
 
 @media (prefers-color-scheme: dark) {

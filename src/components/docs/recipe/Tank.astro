@@ -33,41 +33,37 @@ if (data !== undefined) {
 ---
 
 {data !== undefined && (
-  <>
-    <div
-      style={{
-        position: 'absolute',
-        top: `${top}px`,
-        left: `${left}px`,
-        width: '32px',
-        height: `${height}px`,
-      }}
-    >
-      {fluids.length > 1 ? (
-        <div class="cycle">
-          {fluids.map((fluid, index) => (
-            <div class:list={{ hidden: index > 0 }}>
-              <TankFluid fluid={fluid} amount={amount} height={height} fill={fill} />
-            </div>
-          ))}
-        </div>
-      ) : (
-        <TankFluid fluid={fluids[0]} amount={amount} height={height} fill={fill} />
-      )}
-    </div>
+  <div
+    class="tank"
+    style={{
+      position: 'absolute',
+      top: `${top}px`,
+      left: `${left}px`,
+      width: '32px',
+      height: `${height}px`,
+    }}
+  >
+    {fluids.length > 1 ? (
+      <div class="cycle">
+        {fluids.map((fluid, index) => (
+          <div class:list={{ hidden: index > 0 }}>
+            <TankFluid fluid={fluid} amount={amount} height={height} fill={fill} />
+          </div>
+        ))}
+      </div>
+    ) : (
+      <TankFluid fluid={fluids[0]} amount={amount} height={height} fill={fill} />
+    )}
 
     <div
       style={{
         position: 'absolute',
-        top: `${top}px`,
-        left: `${left}px`,
-        width: '32px',
-        height: `${height}px`,
+        inset: '0',
         background: `url('${gaugeImage.src}')`,
         pointerEvents: 'none',
       }}
     ></div>
-  </>
+  </div>
 )}
 
 <script>

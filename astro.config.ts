@@ -1,7 +1,7 @@
 import { satteri, satteriHeadingIdsPlugin } from '@astrojs/markdown-satteri';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
-import { defineConfig, sharpImageService } from 'astro/config';
+import { defineConfig, fontProviders, sharpImageService } from 'astro/config';
 import pagefind from 'astro-pagefind';
 
 import { REDIRECTS } from './redirects.ts';
@@ -25,6 +25,34 @@ export default defineConfig({
       hastPlugins: [satteriHeadingIdsPlugin(), headingAnchors, fileLinks],
     }),
   },
+  fonts: [
+    {
+      provider: fontProviders.local(),
+      name: 'Minecraft',
+      cssVariable: '--font-minecraft',
+      optimizedFallbacks: false,
+      options: {
+        variants: [
+          {
+            src: ['./src/fonts/minecraft.woff2'],
+          },
+        ],
+      },
+    },
+    {
+      provider: fontProviders.local(),
+      name: 'Minecraft (1.12 and below)',
+      cssVariable: '--font-minecraft-old',
+      optimizedFallbacks: false,
+      options: {
+        variants: [
+          {
+            src: ['./src/fonts/minecraft-old.woff2'],
+          },
+        ],
+      },
+    },
+  ],
   integrations: [
     mdx(),
     sitemap({

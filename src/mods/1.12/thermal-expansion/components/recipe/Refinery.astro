@@ -18,5 +18,5 @@ const { recipe } = Astro.props;
   <Tank data={asTank(recipe.inputs[0])} top={24} left={10} short size={500} />
   <Tank data={asTank(recipe.outputs[0])} top={10} left={166} size={500} />
   <Slot data={asSlot(recipe.outputs[1])} top={56} left={114} />
-  <Chance value={asSlot(recipe.outputs[1])?.chance} top={101} right={56} align="right" />
+  <Chance value={asSlot(recipe.outputs[1])?.chance} top={102} right={56} />
 </RecipeFrame>

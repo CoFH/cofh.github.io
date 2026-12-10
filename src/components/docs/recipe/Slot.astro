@@ -26,6 +26,7 @@ const amount = data?.amount ?? 1;
 
 {data !== undefined && (
   <div
+    class="slot"
     style={{
       position: 'absolute',
       top: `${top}px`,
@@ -38,12 +39,12 @@ const amount = data?.amount ?? 1;
       <div class:list={['cycle', { random: data.randomCycle }]}>
         {items.map((item, index) => (
           <div class:list={{ hidden: index > 0 }}>
-            <SlotItem item={item} />
+            <SlotItem item={item} chance={data.chance} />
           </div>
         ))}
       </div>
     ) : (
-      <SlotItem item={items[0]} />
+      <SlotItem item={items[0]} chance={data.chance} />
     )}
 
     {amount > 1 && <span class="amount">{amount.toLocaleString('en-US')}</span>}
@@ -57,13 +58,10 @@ const amount = data?.amount ?? 1;
 <style>
   .amount {
     position: absolute;
-    right: -3px;
-    bottom: -3px;
-    color: #fafafa;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 20px;
-    font-weight: bold;
-    text-shadow: #444444 2px 2px 1px;
+    right: -2px;
+    bottom: -4px;
+    color: #ffffff;
+    text-shadow: #3f3f3f 2px 2px 0;
     pointer-events: none;
   }
 </style>
