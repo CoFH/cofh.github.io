@@ -144,7 +144,11 @@ export default defineItemGroups('1.12/minecraft', {
       mc.darkOakLeaves,
     ],
   },
-  mushroom: { name: 'Mushroom', prefix: 'any', items: [mc.brownMushroom, mc.redMushroom] },
+  mushroom: {
+    name: 'Mushroom',
+    prefix: 'any',
+    items: [mc.brownMushroom, mc.redMushroom],
+  },
   rawFood: {
     name: 'Raw Food',
     url: 'Food',
@@ -164,7 +168,10 @@ export default defineItemGroups('1.12/minecraft', {
     url: 'Red_Sandstone',
     items: [mc.redSandstone, mc.chiseledRedSandstone, mc.smoothRedSandstone],
   },
-  sandstone: { name: 'Sandstone', items: [mc.sandstone, mc.chiseledSandstone, mc.smoothSandstone] },
+  sandstone: {
+    name: 'Sandstone',
+    items: [mc.sandstone, mc.chiseledSandstone, mc.smoothSandstone],
+  },
   sapling: {
     name: 'Sapling',
     prefix: 'any',

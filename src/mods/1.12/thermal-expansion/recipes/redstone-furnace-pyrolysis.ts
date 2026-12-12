@@ -12,7 +12,7 @@ export const redstoneFurnacePyrolysis = defineRecipeType('1.12/thermal-expansion
   component: RedstoneFurnacePyrolysis,
 });
 
-// Energies include the augment's 50% increase per operation.
+// Energy values include the augment's 50% increase per operation.
 export default defineRecipes(redstoneFurnacePyrolysis, {
   blockOfCoalCoke: {
     inputs: [{ item: mc.blockOfCoal }],

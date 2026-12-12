@@ -314,7 +314,7 @@ export default defineRecipes(pulverizer, {
       amountSuffix: true,
       energy: 4_000,
     },
-    mithril: {
+    manaInfused: {
       inputs: [{ item: tf.manaInfusedOre }],
       outputs: [
         { item: tf.pulverizedManaInfusedMetal, amount: 2 },
@@ -584,7 +584,11 @@ export default defineRecipes(pulverizer, {
       outputs: [{ item: mc.brick, amount: 3 }],
       energy: 4_000,
     },
-    glass: { inputs: [{ item: mc.glass }], outputs: [{ item: mc.sand }], energy: 4_000 },
+    glass: {
+      inputs: [{ item: mc.glass }],
+      outputs: [{ item: mc.sand }],
+      energy: 4_000,
+    },
     glassBottle: {
       inputs: [{ item: mc.glassBottle }],
       outputs: [{ item: mc.sand }],

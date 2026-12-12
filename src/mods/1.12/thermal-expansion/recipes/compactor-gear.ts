@@ -2,6 +2,7 @@ import Compactor from '../components/recipe/Compactor.astro';
 import { defineRecipeType, defineRecipes } from '../../../define.ts';
 import mc from '../../minecraft/items.ts';
 import ra from '../../redstone-arsenal/items.ts';
+import tfItemGroups from '../../thermal-foundation/item-groups.ts';
 import tf from '../../thermal-foundation/items.ts';
 
 export const compactorGear = defineRecipeType('1.12/thermal-expansion', {
@@ -55,6 +56,11 @@ export default defineRecipes(compactorGear, {
   fluxedElectrumGear: {
     inputs: [{ item: ra.fluxedElectrumIngot, amount: 4 }],
     outputs: [{ item: ra.fluxedElectrumGear }],
+    energy: 4_000,
+  },
+  gear: {
+    inputs: [{ itemGroup: tfItemGroups.metalIngot, amount: 4 }],
+    outputs: [{ itemGroup: tfItemGroups.metalGear }],
     energy: 4_000,
   },
   goldGear: {

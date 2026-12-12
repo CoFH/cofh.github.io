@@ -8,7 +8,10 @@ export default defineRecipes(smelting, {
     inputs: [{ item: tf.pulverizedAluminum }],
     outputs: [{ item: tf.aluminumIngot }],
   },
-  bronzeIngotFromDust: { inputs: [{ item: tf.bronzeBlend }], outputs: [{ item: tf.bronzeIngot }] },
+  bronzeIngotFromDust: {
+    inputs: [{ item: tf.bronzeBlend }],
+    outputs: [{ item: tf.bronzeIngot }],
+  },
   charcoalFromSawdust: {
     inputs: [{ item: tf.compressedSawdust }],
     outputs: [{ item: mc.charcoal }],
@@ -25,14 +28,26 @@ export default defineRecipes(smelting, {
     inputs: [{ item: tf.electrumBlend }],
     outputs: [{ item: tf.electrumIngot }],
   },
-  goldIngotFromDust: { inputs: [{ item: tf.pulverizedGold }], outputs: [{ item: mc.goldIngot }] },
-  invarIngotFromDust: { inputs: [{ item: tf.invarBlend }], outputs: [{ item: tf.invarIngot }] },
+  goldIngotFromDust: {
+    inputs: [{ item: tf.pulverizedGold }],
+    outputs: [{ item: mc.goldIngot }],
+  },
+  invarIngotFromDust: {
+    inputs: [{ item: tf.invarBlend }],
+    outputs: [{ item: tf.invarIngot }],
+  },
   iridiumIngotFromDust: {
     inputs: [{ item: tf.pulverizedIridium }],
     outputs: [{ item: tf.iridiumIngot }],
   },
-  ironIngotFromDust: { inputs: [{ item: tf.pulverizedIron }], outputs: [{ item: mc.ironIngot }] },
-  leadIngotFromDust: { inputs: [{ item: tf.pulverizedLead }], outputs: [{ item: tf.leadIngot }] },
+  ironIngotFromDust: {
+    inputs: [{ item: tf.pulverizedIron }],
+    outputs: [{ item: mc.ironIngot }],
+  },
+  leadIngotFromDust: {
+    inputs: [{ item: tf.pulverizedLead }],
+    outputs: [{ item: tf.leadIngot }],
+  },
   manaInfusedIngotFromDust: {
     inputs: [{ item: tf.pulverizedManaInfusedMetal }],
     outputs: [{ item: tf.manaInfusedIngot }],
@@ -57,8 +72,12 @@ export default defineRecipes(smelting, {
       outputs: [{ item: tf.iridiumIngot }],
       amountSuffix: true,
     },
-    lead: { inputs: [{ item: tf.leadOre }], outputs: [{ item: tf.leadIngot }], amountSuffix: true },
-    mithril: {
+    lead: {
+      inputs: [{ item: tf.leadOre }],
+      outputs: [{ item: tf.leadIngot }],
+      amountSuffix: true,
+    },
+    manaInfused: {
       inputs: [{ item: tf.manaInfusedOre }],
       outputs: [{ item: tf.manaInfusedIngot }],
       amountSuffix: true,
@@ -78,16 +97,26 @@ export default defineRecipes(smelting, {
       outputs: [{ item: tf.silverIngot }],
       amountSuffix: true,
     },
-    tin: { inputs: [{ item: tf.tinOre }], outputs: [{ item: tf.tinIngot }], amountSuffix: true },
+    tin: {
+      inputs: [{ item: tf.tinOre }],
+      outputs: [{ item: tf.tinIngot }],
+      amountSuffix: true,
+    },
   },
   platinumIngotFromDust: {
     inputs: [{ item: tf.pulverizedPlatinum }],
     outputs: [{ item: tf.platinumIngot }],
   },
-  rockwool: { inputs: [{ item: tf.slag }], outputs: [{ item: tf.lightGrayRockwool }] },
+  rockwool: {
+    inputs: [{ item: tf.slag }],
+    outputs: [{ item: tf.lightGrayRockwool }],
+  },
   silverIngotFromDust: {
     inputs: [{ item: tf.pulverizedSilver }],
     outputs: [{ item: tf.silverIngot }],
   },
-  tinIngotFromDust: { inputs: [{ item: tf.pulverizedTin }], outputs: [{ item: tf.tinIngot }] },
+  tinIngotFromDust: {
+    inputs: [{ item: tf.pulverizedTin }],
+    outputs: [{ item: tf.tinIngot }],
+  },
 });

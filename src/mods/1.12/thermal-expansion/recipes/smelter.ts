@@ -117,14 +117,14 @@ export default defineRecipes(smelter, {
       outputs: [{ item: tf.lumiumIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
+    manaInfused: {
+      inputs: [{ item: tf.pulverizedManaInfusedMetal }, { item: mc.sand }],
+      outputs: [{ item: tf.manaInfusedIngot }, { item: tf.slag, chance: 25 }],
+      energy: 1_000,
+    },
     metal: {
       inputs: [{ itemGroup: tfItemGroups.metalDust }, { item: mc.sand }],
       outputs: [{ itemGroup: tfItemGroups.metalIngot }, { item: tf.slag, chance: 25 }],
-      energy: 1_000,
-    },
-    mithril: {
-      inputs: [{ item: tf.pulverizedManaInfusedMetal }, { item: mc.sand }],
-      outputs: [{ item: tf.manaInfusedIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     nickel: {
@@ -254,17 +254,6 @@ export default defineRecipes(smelter, {
     outputs: [{ item: tf.hardenedGlass, amount: 2 }],
     energy: 8_000,
   },
-  hardenedGlassLead: {
-    inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
-      { item: tf.pulverizedLead },
-    ],
-    outputs: [
-      { item: tf.hardenedGlass, amount: 2 },
-      { item: tf.richSlag, chance: 15 },
-    ],
-    energy: 6_000,
-  },
   hardenedGlassMetal: {
     inputs: [
       { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
@@ -340,6 +329,17 @@ export default defineRecipes(smelter, {
     ],
     outputs: [
       { item: tf.hardenedIridiumGlass, amount: 2 },
+      { item: tf.richSlag, chance: 15 },
+    ],
+    energy: 6_000,
+  },
+  hardenedLeadGlass: {
+    inputs: [
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
+      { item: tf.pulverizedLead },
+    ],
+    outputs: [
+      { item: tf.hardenedGlass, amount: 2 },
       { item: tf.richSlag, chance: 15 },
     ],
     energy: 6_000,
@@ -526,7 +526,7 @@ export default defineRecipes(smelter, {
       amountSuffix: true,
       energy: 4_000,
     },
-    mithril: {
+    manaInfused: {
       inputs: [{ item: tf.manaInfusedOre }, { item: mc.sand }],
       outputs: [
         { item: tf.manaInfusedIngot, amount: 2 },
@@ -645,7 +645,7 @@ export default defineRecipes(smelter, {
       amountSuffix: true,
       energy: 4_000,
     },
-    mithril: {
+    manaInfused: {
       inputs: [{ item: tf.manaInfusedOre }, { item: tf.cinnabar }],
       outputs: [
         { item: tf.manaInfusedIngot, amount: 3 },
@@ -746,7 +746,7 @@ export default defineRecipes(smelter, {
       amountSuffix: true,
       energy: 4_000,
     },
-    mithril: {
+    manaInfused: {
       inputs: [{ item: tf.manaInfusedOre }, { item: tf.richSlag }],
       outputs: [
         { item: tf.manaInfusedIngot, amount: 3 },

@@ -68,7 +68,11 @@ export default defineRecipes(compactor, {
     outputs: [{ item: ra.fluxedElectrumPlate }],
     energy: 4_000,
   },
-  goldPlate: { inputs: [{ item: mc.goldIngot }], outputs: [{ item: tf.goldPlate }], energy: 4_000 },
+  goldPlate: {
+    inputs: [{ item: mc.goldIngot }],
+    outputs: [{ item: tf.goldPlate }],
+    energy: 4_000,
+  },
   invarPlate: {
     inputs: [{ item: tf.invarIngot }],
     outputs: [{ item: tf.invarPlate }],
@@ -79,8 +83,16 @@ export default defineRecipes(compactor, {
     outputs: [{ item: tf.iridiumPlate }],
     energy: 4_000,
   },
-  ironPlate: { inputs: [{ item: mc.ironIngot }], outputs: [{ item: tf.ironPlate }], energy: 4_000 },
-  leadPlate: { inputs: [{ item: tf.leadIngot }], outputs: [{ item: tf.leadPlate }], energy: 4_000 },
+  ironPlate: {
+    inputs: [{ item: mc.ironIngot }],
+    outputs: [{ item: tf.ironPlate }],
+    energy: 4_000,
+  },
+  leadPlate: {
+    inputs: [{ item: tf.leadIngot }],
+    outputs: [{ item: tf.leadPlate }],
+    energy: 4_000,
+  },
   lumiumPlate: {
     inputs: [{ item: tf.lumiumIngot }],
     outputs: [{ item: tf.lumiumPlate }],
@@ -121,5 +133,9 @@ export default defineRecipes(compactor, {
     outputs: [{ item: tf.steelPlate }],
     energy: 4_000,
   },
-  tinPlate: { inputs: [{ item: tf.tinIngot }], outputs: [{ item: tf.tinPlate }], energy: 4_000 },
+  tinPlate: {
+    inputs: [{ item: tf.tinIngot }],
+    outputs: [{ item: tf.tinPlate }],
+    energy: 4_000,
+  },
 });

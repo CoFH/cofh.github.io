@@ -2213,17 +2213,6 @@ export default defineRecipes(crafting, {
     outputs: [{ item: tf.hardenedGlass }],
     shapeless: true,
   },
-  hardenedGlassLead: {
-    inputs: [
-      { item: tf.pulverizedLead },
-      { itemGroup: tfItemGroups.hardenedGlass, randomCycle: true },
-      null,
-      { item: tf.pulverizedObsidian },
-      { item: tf.pyrotheumDust },
-    ],
-    outputs: [{ item: tf.hardenedGlass }],
-    shapeless: true,
-  },
   hardenedGlassMetal: {
     inputs: [
       {
@@ -2304,6 +2293,17 @@ export default defineRecipes(crafting, {
       { item: tf.pyrotheumDust },
     ],
     outputs: [{ item: tf.hardenedIridiumGlass }],
+    shapeless: true,
+  },
+  hardenedLeadGlass: {
+    inputs: [
+      { item: tf.pulverizedLead },
+      { itemGroup: tfItemGroups.hardenedGlass, randomCycle: true },
+      null,
+      { item: tf.pulverizedObsidian },
+      { item: tf.pyrotheumDust },
+    ],
+    outputs: [{ item: tf.hardenedGlass }],
     shapeless: true,
   },
   hardenedLumiumGlass: {
