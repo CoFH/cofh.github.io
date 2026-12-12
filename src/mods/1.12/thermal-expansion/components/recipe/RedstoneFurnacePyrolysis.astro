@@ -4,6 +4,7 @@ import { asSlot, asTank } from '../../../../../components/docs/recipe/narrow.ts'
 import RecipeFrame from '../../../../../components/docs/recipe/RecipeFrame.astro';
 import Slot from '../../../../../components/docs/recipe/Slot.astro';
 import Tank from '../../../../../components/docs/recipe/Tank.astro';
+import XpValue from '../../../../../components/docs/recipe/XpValue.astro';
 import background from './redstone-furnace-pyrolysis.png';
 
 interface Props {
@@ -16,5 +17,6 @@ const { recipe } = Astro.props;
 <RecipeFrame background={background}>
   <Slot data={asSlot(recipe.inputs[0])} top={38} left={10} />
   <Slot data={asSlot(recipe.outputs[0])} top={56} left={114} />
+  <XpValue value={recipe.xp} top={107} right={49} />
   <Tank data={asTank(recipe.outputs[1])} top={10} left={166} size={4000} />
 </RecipeFrame>

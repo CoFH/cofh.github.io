@@ -24,26 +24,31 @@ export default defineRecipes(redstoneFurnacePyrolysis, {
       inputs: [{ item: mc.cactus, amount: 4 }],
       outputs: [{ item: mc.charcoal }, { fluid: tfFluids.creosoteOil, amount: 50 }],
       energy: 3_000,
+      xp: 0.15,
     },
     hayBale: {
       inputs: [{ item: mc.hayBale }],
       outputs: [{ item: mc.charcoal }, { fluid: tfFluids.creosoteOil, amount: 100 }],
       energy: 3_000,
+      xp: 0.15,
     },
     sawdust: {
       inputs: [{ item: tf.compressedSawdust }],
       outputs: [{ item: mc.charcoal }, { fluid: tfFluids.creosoteOil, amount: 50 }],
       energy: 1_500,
+      xp: 0.15,
     },
     sugarCanes: {
       inputs: [{ item: mc.sugarCanes, amount: 8 }],
       outputs: [{ item: mc.charcoal }, { fluid: tfFluids.creosoteOil, amount: 50 }],
       energy: 1_500,
+      xp: 0.15,
     },
     wood: {
       inputs: [{ itemGroup: mcItemGroups.wood, randomCycle: true }],
       outputs: [{ item: mc.charcoal }, { fluid: tfFluids.creosoteOil, amount: 100 }],
       energy: 1_500,
+      xp: 0.15,
     },
   },
   coalCoke: {

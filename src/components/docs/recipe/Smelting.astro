@@ -4,6 +4,7 @@ import { asSlot } from './narrow.ts';
 import RecipeFrame from './RecipeFrame.astro';
 import Slot from './Slot.astro';
 import background from './smelting.png';
+import XpValue from './XpValue.astro';
 
 interface Props {
   recipe: Recipe;
@@ -15,4 +16,5 @@ const { recipe } = Astro.props;
 <RecipeFrame background={background}>
   <Slot data={asSlot(recipe.inputs[0])} top={10} left={10} />
   <Slot data={asSlot(recipe.outputs[0])} top={46} left={114} />
+  <XpValue value={recipe.xp} top={97} right={5} />
 </RecipeFrame>

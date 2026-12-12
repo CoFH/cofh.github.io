@@ -94,6 +94,16 @@ redstone furnace through any side. It can also draw energy from items such as a
 [flux capacitor](flux-capacitor.mdx) or [energy cell](energy-cell.mdx) when
 placed in the charging slot in its GUI.
 
+### Experience
+Like a regular [furnace](https://minecraft.wiki/w/Furnace), a redstone furnace
+gives [experience](https://minecraft.wiki/w/Experience) to a player who takes
+items from its output slot, depending on the [recipe](#recipes). This only
+happens when items are removed manually, not through other methods like
+auto-output or [itemducts](itemduct.mdx).
+
+The redstone furnace is the only type of [machine](machines.mdx) that gives
+players experience in this way.
+
 ### Redstone control
 A redstone furnace ignores
 [redstone](https://minecraft.wiki/w/Redstone_mechanics) signals by default. It
@@ -206,7 +216,21 @@ smelting recipes. The following table lists these recipes.
 
 <RecipeTable
   recipes={[
-    teRedstoneFurnace.ingotFromDust,
+    teRedstoneFurnace.ironIngotFromDust,
+    teRedstoneFurnace.goldIngotFromDust,
+    teRedstoneFurnace.copperIngotFromDust,
+    teRedstoneFurnace.tinIngotFromDust,
+    teRedstoneFurnace.silverIngotFromDust,
+    teRedstoneFurnace.leadIngotFromDust,
+    teRedstoneFurnace.aluminumIngotFromDust,
+    teRedstoneFurnace.nickelIngotFromDust,
+    teRedstoneFurnace.platinumIngotFromDust,
+    teRedstoneFurnace.iridiumIngotFromDust,
+    teRedstoneFurnace.manaInfusedIngotFromDust,
+    teRedstoneFurnace.electrumIngotFromDust,
+    teRedstoneFurnace.invarIngotFromDust,
+    teRedstoneFurnace.bronzeIngotFromDust,
+    teRedstoneFurnace.constantanIngotFromDust,
     teRedstoneFurnace.food,
     teRedstoneFurnace.cactusGreen,
     teRedstoneFurnace.oreProcessingLapisLazuli,

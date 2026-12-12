@@ -1,0 +1,21 @@
+---
+interface Props {
+  value: number | undefined;
+  top: number;
+  right: number;
+}
+
+const { value, top, right } = Astro.props;
+---
+
+{value !== undefined && (
+  <div
+    class="recipe-floating-text"
+    style={{
+      top: `${top}px`,
+      right: `${right}px`,
+    }}
+  >
+    {Number.isInteger(value) ? value.toFixed(1) : value} XP
+  </div>
+)}

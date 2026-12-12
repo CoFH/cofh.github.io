@@ -91,6 +91,7 @@ export interface RecipeDefinition extends RecipeData {
   results?: RecipeColumnItemData[];
   amountSuffix?: boolean;
   energy?: number;
+  xp?: number;
   note?: string;
 }
 
