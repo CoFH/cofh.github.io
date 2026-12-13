@@ -2,10 +2,12 @@
 title: Vacuumulator
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import ti from '@/mods/1.12/thermal-innovation/items.ts';
 
 export const subject = [te.vacuumulator];
 
@@ -91,8 +93,8 @@ copied to other vacuumulators.
 See also
 --------
 
-- [Insightful Condenser](insightful-condenser.mdx): a similar
-  [device](devices.mdx) that collects nearby [experience
-  orbs](https://minecraft.wiki/w/Experience)
-- [Fluxomagnet](fluxomagnet.mdx): a tool that attracts dropped items using
-  [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf)
+- <ItemLink item={te.insightfulCondenser} />: a similar [device](devices.mdx)
+  that collects nearby [experience orbs](https://minecraft.wiki/w/Experience)
+- <ItemLink item={ti.fluxomagnet0} title="Fluxomagnet" />: a tool that attracts
+  dropped items using [Redstone
+  Flux](/src/content/faq.mdx#what-is-redstone-flux-rf)

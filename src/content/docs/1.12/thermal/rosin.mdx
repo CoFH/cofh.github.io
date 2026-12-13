@@ -2,6 +2,7 @@
 title: Rosin
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
@@ -45,11 +46,11 @@ Usage
 />
 
 ### Fuel
-When used as fuel in a [furnace](https://minecraft.wiki/w/Furnace), one
+When used as [fuel](https://minecraft.wiki/w/Smelting#Fuel) in a furnace, one
 piece of rosin lasts 40 seconds, which is enough to smelt up to 4 items.
 
 
 See also
 --------
 
-- [Tar](tar.mdx): another material with similar uses
+- <ItemLink item={tf.tar} />: another material with similar uses

@@ -2,12 +2,16 @@
 title: Reactant Dynamo
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import mc from '@/mods/1.12/minecraft/items.ts';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
 
 export const subject = [te.reactantDynamo];
 
@@ -160,73 +164,77 @@ to generate varying amounts of energy.
     </thead>
     <tbody>
       <tr>
-        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
-        <td>[Sugar](https://minecraft.wiki/w/Sugar)</td>
+        <td><ItemLink item={tfFluids.destabilizedRedstone} /></td>
+        <td><ItemLink item={mc.sugar} /></td>
         <td>80,000 RF</td>
       </tr>
       <tr>
-        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
-        <td>[Nether Wart](https://minecraft.wiki/w/Nether_Wart)</td>
+        <td><ItemLink item={tfFluids.destabilizedRedstone} /></td>
+        <td><ItemLink item={mc.netherWart} /></td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
-        <td>[Gunpowder](https://minecraft.wiki/w/Gunpowder)</td>
+        <td><ItemLink item={tfFluids.destabilizedRedstone} /></td>
+        <td><ItemLink item={mc.gunpowder} /></td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
-        <td>[Blaze Powder](https://minecraft.wiki/w/Blaze_Powder)</td>
+        <td><ItemLink item={tfFluids.destabilizedRedstone} /></td>
+        <td><ItemLink item={mc.blazePowder} /></td>
         <td>150,000 RF</td>
       </tr>
       <tr>
-        <td>[Destabilized Redstone](destabilized-redstone.mdx)</td>
-        <td>[Ghast Tear](https://minecraft.wiki/w/Ghast_Tear)</td>
+        <td><ItemLink item={tfFluids.destabilizedRedstone} /></td>
+        <td><ItemLink item={mc.ghastTear} /></td>
         <td>150,000 RF</td>
       </tr>
+    </tbody>
+    <tbody>
       <tr>
-        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
-        <td>[Sugar](https://minecraft.wiki/w/Sugar)</td>
+        <td><ItemLink item={tfFluids.energizedGlowstone} /></td>
+        <td><ItemLink item={mc.sugar} /></td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
-        <td>[Nether Wart](https://minecraft.wiki/w/Nether_Wart)</td>
+        <td><ItemLink item={tfFluids.energizedGlowstone} /></td>
+        <td><ItemLink item={mc.netherWart} /></td>
         <td>125,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
-        <td>[Gunpowder](https://minecraft.wiki/w/Gunpowder)</td>
+        <td><ItemLink item={tfFluids.energizedGlowstone} /></td>
+        <td><ItemLink item={mc.gunpowder} /></td>
         <td>125,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
-        <td>[Blaze Powder](https://minecraft.wiki/w/Blaze_Powder)</td>
+        <td><ItemLink item={tfFluids.energizedGlowstone} /></td>
+        <td><ItemLink item={mc.blazePowder} /></td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>[Energized Glowstone](energized-glowstone.mdx)</td>
-        <td>[Ghast Tear](https://minecraft.wiki/w/Ghast_Tear)</td>
+        <td><ItemLink item={tfFluids.energizedGlowstone} /></td>
+        <td><ItemLink item={mc.ghastTear} /></td>
         <td>200,000 RF</td>
       </tr>
+    </tbody>
+    <tbody>
       <tr>
-        <td>[Blazing Pyrotheum](blazing-pyrotheum.mdx)</td>
-        <td>[Cryotheum Dust](cryotheum-dust.mdx)</td>
+        <td><ItemLink item={tfFluids.blazingPyrotheum} /></td>
+        <td><ItemLink item={tf.cryotheumDust} /></td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Gelid Cryotheum](gelid-cryotheum.mdx)</td>
-        <td>[Pyrotheum Dust](pyrotheum-dust.mdx)</td>
+        <td><ItemLink item={tfFluids.gelidCryotheum} /></td>
+        <td><ItemLink item={tf.pyrotheumDust} /></td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Zephyrean Aerotheum](zephyrean-aerotheum.mdx)</td>
-        <td>[Petrotheum Dust](petrotheum-dust.mdx)</td>
+        <td><ItemLink item={tfFluids.zephyreanAerotheum} /></td>
+        <td><ItemLink item={tf.petrotheumDust} /></td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Tectonic Petrotheum](tectonic-petrotheum.mdx)</td>
-        <td>[Aerotheum Dust](aerotheum-dust.mdx)</td>
+        <td><ItemLink item={tfFluids.tectonicPetrotheum} /></td>
+        <td><ItemLink item={tf.aerotheumDust} /></td>
         <td>400,000 RF</td>
       </tr>
     </tbody>

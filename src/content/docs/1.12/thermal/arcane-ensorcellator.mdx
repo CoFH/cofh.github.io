@@ -2,12 +2,15 @@
 title: Arcane Ensorcellator
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import mc from '@/mods/1.12/minecraft/items.ts';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
 
 export const subject = [te.arcaneEnsorcellator];
 
@@ -199,13 +202,13 @@ knowledge](essence-of-knowledge.mdx).
     <tbody>
       <tr>
         <td>[Unbreaking I](https://minecraft.wiki/w/Unbreaking)</td>
-        <td>[Obsidian](https://minecraft.wiki/w/Obsidian)</td>
+        <td><ItemLink item={mc.obsidian} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Mending](https://minecraft.wiki/w/Mending)</td>
-        <td>[Nether Star](https://minecraft.wiki/w/Nether_Star)</td>
+        <td><ItemLink item={mc.netherStar} /></td>
         <td>5,000 mB</td>
         <td>40,000 RF</td>
       </tr>
@@ -213,61 +216,61 @@ knowledge](essence-of-knowledge.mdx).
     <tbody>
       <tr>
         <td>[Protection I](https://minecraft.wiki/w/Protection)</td>
-        <td>[Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)</td>
+        <td><ItemLink item={mc.ironIngot} /></td>
         <td>500 mB</td>
         <td>4,000 RF</td>
       </tr>
       <tr>
         <td>[Fire Protection I](https://minecraft.wiki/w/Fire_Protection)</td>
-        <td>[Magma Cream](https://minecraft.wiki/w/Magma_Cream)</td>
+        <td><ItemLink item={mc.magmaCream} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Feather Falling I](https://minecraft.wiki/w/Feather_Falling)</td>
-        <td>[Feather](https://minecraft.wiki/w/Feather)</td>
+        <td><ItemLink item={mc.feather} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Blast Protection I](https://minecraft.wiki/w/Blast_Protection)</td>
-        <td>[Gunpowder](https://minecraft.wiki/w/Gunpowder)</td>
+        <td><ItemLink item={mc.gunpowder} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Projectile Protection I](https://minecraft.wiki/w/Projectile_Protection)</td>
-        <td>[Shield](https://minecraft.wiki/w/Shield)</td>
+        <td><ItemLink item={mc.shield} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Respiration I](https://minecraft.wiki/w/Respiration)</td>
-        <td>[Pufferfish](https://minecraft.wiki/w/Pufferfish)</td>
+        <td><ItemLink item={mc.pufferfish} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Aqua Affinity](https://minecraft.wiki/w/Aqua_Affinity)</td>
-        <td>[Prismarine Crystals](https://minecraft.wiki/w/Prismarine_Crystals)</td>
+        <td><ItemLink item={mc.prismarineCrystals} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Depth Strider I](https://minecraft.wiki/w/Depth_Strider)</td>
-        <td>[Prismarine Shard](https://minecraft.wiki/w/Prismarine_Shard)</td>
+        <td><ItemLink item={mc.prismarineShard} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Thorns I](https://minecraft.wiki/w/Thorns)</td>
-        <td>[Rose Bush](https://minecraft.wiki/w/Rose_Bush)</td>
+        <td><ItemLink item={mc.roseBush} /></td>
         <td>5,000 mB</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
         <td>[Frost Walker I](https://minecraft.wiki/w/Frost_Walker)</td>
-        <td>[Ice](https://minecraft.wiki/w/Ice)</td>
+        <td><ItemLink item={mc.ice} /></td>
         <td>5,000 mB</td>
         <td>40,000 RF</td>
       </tr>
@@ -275,43 +278,43 @@ knowledge](essence-of-knowledge.mdx).
     <tbody>
       <tr>
         <td>[Sharpness I](https://minecraft.wiki/w/Sharpness)</td>
-        <td>[Nether Quartz](https://minecraft.wiki/w/Nether_Quartz)</td>
+        <td><ItemLink item={mc.netherQuartz} /></td>
         <td>500 mB</td>
         <td>4,000 RF</td>
       </tr>
       <tr>
         <td>[Smite I](https://minecraft.wiki/w/Smite)</td>
-        <td>[Rotten Flesh](https://minecraft.wiki/w/Rotten_Flesh)</td>
+        <td><ItemLink item={mc.rottenFlesh} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Bane of Arthropods I](https://minecraft.wiki/w/Bane_of_Arthropods)</td>
-        <td>[Spider Eye](https://minecraft.wiki/w/Spider_Eye)</td>
+        <td><ItemLink item={mc.spiderEye} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Knockback I](https://minecraft.wiki/w/Knockback)</td>
-        <td>[Piston](https://minecraft.wiki/w/Piston)</td>
+        <td><ItemLink item={mc.piston} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Fire Aspect I](https://minecraft.wiki/w/Fire_Aspect)</td>
-        <td>[Blaze Rod](https://minecraft.wiki/w/Blaze_Rod)</td>
+        <td><ItemLink item={mc.blazeRod} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Looting I](https://minecraft.wiki/w/Looting)</td>
-        <td>[Gold Ingot](https://minecraft.wiki/w/Gold_Ingot)</td>
+        <td><ItemLink item={mc.goldIngot} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Sweeping Edge I](https://minecraft.wiki/w/Sweeping_Edge)</td>
-        <td>[Sugar Canes](https://minecraft.wiki/w/Sugar_Cane)</td>
+        <td><ItemLink item={mc.sugarCanes} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
@@ -319,19 +322,19 @@ knowledge](essence-of-knowledge.mdx).
     <tbody>
       <tr>
         <td>[Efficiency I](https://minecraft.wiki/w/Efficiency)</td>
-        <td>[Redstone](https://minecraft.wiki/w/Redstone_Dust)</td>
+        <td><ItemLink item={mc.redstone} /></td>
         <td>500 mB</td>
         <td>4,000 RF</td>
       </tr>
       <tr>
         <td>[Fortune I](https://minecraft.wiki/w/Fortune)</td>
-        <td>[Emerald](https://minecraft.wiki/w/Emerald)</td>
+        <td><ItemLink item={mc.emerald} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Silk Touch](https://minecraft.wiki/w/Silk_Touch)</td>
-        <td>[Glowstone Dust](https://minecraft.wiki/w/Glowstone_Dust)</td>
+        <td><ItemLink item={mc.glowstoneDust} /></td>
         <td>5,000 mB</td>
         <td>40,000 RF</td>
       </tr>
@@ -339,25 +342,25 @@ knowledge](essence-of-knowledge.mdx).
     <tbody>
       <tr>
         <td>[Power I](https://minecraft.wiki/w/Power)</td>
-        <td>[Flint](https://minecraft.wiki/w/Flint)</td>
+        <td><ItemLink item={mc.flint} /></td>
         <td>500 mB</td>
         <td>4,000 RF</td>
       </tr>
       <tr>
         <td>[Punch I](https://minecraft.wiki/w/Punch)</td>
-        <td>[String](https://minecraft.wiki/w/String)</td>
+        <td><ItemLink item={mc.string} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Flame](https://minecraft.wiki/w/Flame)</td>
-        <td>[Blaze Powder](https://minecraft.wiki/w/Blaze_Powder)</td>
+        <td><ItemLink item={mc.blazePowder} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Infinity](https://minecraft.wiki/w/Infinity)</td>
-        <td>[Eye of Ender](https://minecraft.wiki/w/Eye_of_Ender)</td>
+        <td><ItemLink item={mc.eyeOfEnder} /></td>
         <td>5,000 mB</td>
         <td>40,000 RF</td>
       </tr>
@@ -365,13 +368,13 @@ knowledge](essence-of-knowledge.mdx).
     <tbody>
       <tr>
         <td>[Luck of the Sea I](https://minecraft.wiki/w/Luck_of_the_Sea)</td>
-        <td>[Clownfish](https://minecraft.wiki/w/Tropical_Fish)</td>
+        <td><ItemLink item={mc.clownfish} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Lure I](https://minecraft.wiki/w/Lure)</td>
-        <td>[Carrot on a Stick](https://minecraft.wiki/w/Carrot_on_a_Stick)</td>
+        <td><ItemLink item={mc.carrotOnAStick} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
@@ -379,13 +382,13 @@ knowledge](essence-of-knowledge.mdx).
     <tbody>
       <tr>
         <td>[Curse of Binding](https://minecraft.wiki/w/Curse_of_Binding)</td>
-        <td>[Popped Chorus Fruit](https://minecraft.wiki/w/Popped_Chorus_Fruit)</td>
+        <td><ItemLink item={mc.poppedChorusFruit} /></td>
         <td>5,000 mB</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
         <td>[Curse of Vanishing](https://minecraft.wiki/w/Curse_of_Vanishing)</td>
-        <td>[Ghast Tear](https://minecraft.wiki/w/Ghast_Tear)</td>
+        <td><ItemLink item={mc.ghastTear} /></td>
         <td>5,000 mB</td>
         <td>40,000 RF</td>
       </tr>
@@ -393,49 +396,49 @@ knowledge](essence-of-knowledge.mdx).
     <tbody>
       <tr>
         <td>[Holding I](../cofh-core/holding.mdx)</td>
-        <td>[Chest](https://minecraft.wiki/w/Chest)</td>
+        <td><ItemLink item={mc.chest} /></td>
         <td>1,500 mB</td>
         <td>500 RF</td>
       </tr>
       <tr>
         <td>[Insight I](../cofh-core/insight.mdx)</td>
-        <td>[Bottle o' Enchanting](https://minecraft.wiki/w/Bottle_o%27_Enchanting)</td>
+        <td><ItemLink item={mc.bottleOEnchanting} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Leech I](../cofh-core/leech.mdx)</td>
-        <td>[Nether Wart](https://minecraft.wiki/w/Nether_Wart)</td>
+        <td><ItemLink item={mc.netherWart} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Soulbound I](../cofh-core/soulbound.mdx)</td>
-        <td>[Soul Sand](https://minecraft.wiki/w/Soul_Sand)</td>
+        <td><ItemLink item={mc.soulSand} /></td>
         <td>1,500 mB</td>
         <td>12,000 RF</td>
       </tr>
       <tr>
         <td>[Multishot I](../cofh-core/multishot.mdx)</td>
-        <td>[Arrow](https://minecraft.wiki/w/Arrow)</td>
+        <td><ItemLink item={mc.arrow} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Smashing](../cofh-core/smashing.mdx)</td>
-        <td>[Petrotheum Dust](petrotheum-dust.mdx)</td>
+        <td><ItemLink item={tf.petrotheumDust} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Smelting](../cofh-core/smelting.mdx)</td>
-        <td>[Pyrotheum Dust](pyrotheum-dust.mdx)</td>
+        <td><ItemLink item={tf.pyrotheumDust} /></td>
         <td>3,000 mB</td>
         <td>24,000 RF</td>
       </tr>
       <tr>
         <td>[Vorpal I](../cofh-core/vorpal.mdx)</td>
-        <td>[Wither Skeleton Skull](https://minecraft.wiki/w/Wither_Skeleton_Skull)</td>
+        <td><ItemLink item={mc.witherSkeletonSkull} /></td>
         <td>5,000 mB</td>
         <td>40,000 RF</td>
       </tr>

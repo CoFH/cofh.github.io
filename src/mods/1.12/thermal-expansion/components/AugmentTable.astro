@@ -1,5 +1,4 @@
 ---
-import { getDocsPageHref } from '../../../define.ts';
 import type { Augment } from '../../../types.ts';
 import GameImage from '../../../../components/docs/GameImage.astro';
 
@@ -7,19 +6,16 @@ interface Props {
   augments: Augment[];
 }
 
+const { augments } = Astro.props;
+
 // MDX isn't type-checked, so a mistyped key reaches this component as undefined
-const missingIndex = Astro.props.augments.findIndex((augment) => augment === undefined);
+const missingIndex = augments.findIndex((augment) => augment === undefined);
 
 if (missingIndex !== -1) {
   throw new Error(`AugmentTable: augments[${missingIndex}] is undefined; check its key.`);
 }
 
-const rows = Astro.props.augments.map((augment) => ({
-  augment,
-  url: getDocsPageHref('1.12/thermal-expansion', augment.url),
-}));
-
-const showSpecializations = rows.filter(({ augment }) => augment.specialization).length > 1;
+const showSpecializations = augments.filter((augment) => augment.specialization).length > 1;
 ---
 
 <div class:list={['table-scroll', { 'with-note': showSpecializations }]}>
@@ -33,17 +29,17 @@ const showSpecializations = rows.filter(({ augment }) => augment.specialization)
     </thead>
 
     <tbody>
-      {rows.map(({ augment, url }) => (
+      {augments.map((augment) => (
         <tr>
           <td class="icon">
-            <a href={url}>
+            <a href={augment.item.href}>
               <GameImage image={augment.item.image} height={48} alt={augment.item.name} />
             </a>
           </td>
 
           <td class="nowrap">
             <strong>
-              <a href={url}>{augment.name}</a>
+              <a href={augment.item.href}>{augment.name}</a>
             </strong>
             {augment.stackable && <div class="label">Stackable</div>}
             {showSpecializations && augment.specialization && (

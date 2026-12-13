@@ -1,16 +1,19 @@
 ---
-import type { Item } from '../../mods/types.ts';
+import type { Fluid, Item } from '../../mods/types.ts';
 import GameImage from './GameImage.astro';
 
 interface Props {
-  item: Item;
+  item: Item | Fluid;
+  title?: string;
+  href?: string;
 }
 
-const { item } = Astro.props;
+const { item, title, href } = Astro.props;
 ---
 
-<a href={item.href} class="item-link">
-  <GameImage image={item.image} height={32} alt="" /> <span>{item.name}</span>
+<a href={href ?? item.href} class="item-link">
+  <GameImage image={item.iconImage ?? item.image} height={32} alt="" />
+  <span>{title ?? item.name}</span>
 </a>
 
 <style>
@@ -28,6 +31,7 @@ const { item } = Astro.props;
 
   .item-link > :global(img) {
     max-width: none;
-    vertical-align: middle;
+    margin-right: 6px;
+    vertical-align: calc(0.5cap - 16px);
   }
 </style>

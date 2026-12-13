@@ -2,10 +2,13 @@
 title: Arboreal Extractor
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
 
 export const subject = [te.arborealExtractor];
 
@@ -68,9 +71,9 @@ device's production for 8 cycles per item.
       <tr><th>Fertilizer type</th><th>Production multiplier</th></tr>
     </thead>
     <tbody>
-      <tr><td>[Phyto-Gro](phyto-gro.mdx)</td><td>× 2</td></tr>
-      <tr><td>[Rich Phyto-Gro](rich-phyto-gro.mdx)</td><td>× 3</td></tr>
-      <tr><td>[Fluxed Phyto-Gro](fluxed-phyto-gro.mdx)</td><td>× 4</td></tr>
+      <tr><td><ItemLink item={tf.phytoGro} /></td><td>× 2</td></tr>
+      <tr><td><ItemLink item={tf.richPhytoGro} /></td><td>× 3</td></tr>
+      <tr><td><ItemLink item={tf.fluxedPhytoGro} /></td><td>× 4</td></tr>
     </tbody>
   </table>
 </div>
@@ -124,43 +127,47 @@ produced per cycle depends on the type of tree.
     </thead>
     <tbody>
       <tr>
-        <td>Oak</td>
-        <td>[Sap](sap.mdx)</td>
-        <td>50 mB</td>
-      </tr>
-      <tr>
-        <td>Spruce</td>
-        <td>[Resin](resin.mdx)</td>
+        <td>[Spruce](https://minecraft.wiki/w/Spruce)</td>
+        <td><ItemLink item={tfFluids.resin} /></td>
         <td>100 mB</td>
       </tr>
       <tr>
-        <td>Birch</td>
-        <td>[Resin](resin.mdx)</td>
+        <td>[Birch](https://minecraft.wiki/w/Birch)</td>
+        <td><ItemLink item={tfFluids.resin} /></td>
         <td>50 mB</td>
       </tr>
       <tr>
-        <td>Jungle</td>
-        <td>[Resin](resin.mdx)</td>
+        <td>[Jungle](https://minecraft.wiki/w/Jungle_Tree)</td>
+        <td><ItemLink item={tfFluids.resin} /></td>
         <td>50 mB</td>
       </tr>
       <tr>
-        <td>Acacia</td>
-        <td>[Resin](resin.mdx)</td>
+        <td>[Acacia](https://minecraft.wiki/w/Acacia)</td>
+        <td><ItemLink item={tfFluids.resin} /></td>
+        <td>50 mB</td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr>
+        <td>[Oak](https://minecraft.wiki/w/Oak)</td>
+        <td><ItemLink item={tfFluids.sap} /></td>
         <td>50 mB</td>
       </tr>
       <tr>
-        <td>Dark Oak</td>
-        <td>[Sap](sap.mdx)</td>
+        <td>[Dark Oak](https://minecraft.wiki/w/Dark_Oak)</td>
+        <td><ItemLink item={tfFluids.sap} /></td>
         <td>100 mB</td>
       </tr>
+    </tbody>
+    <tbody>
       <tr>
-        <td>Huge brown mushroom</td>
-        <td>[Mushroom Stew](mushroom-stew.mdx)</td>
+        <td>[Huge Red Mushroom](https://minecraft.wiki/w/Huge_Mushroom#Red)</td>
+        <td><ItemLink item={tfFluids.mushroomStew} /></td>
         <td>50 mB</td>
       </tr>
       <tr>
-        <td>Huge red mushroom</td>
-        <td>[Mushroom Stew](mushroom-stew.mdx)</td>
+        <td>[Huge Brown Mushroom](https://minecraft.wiki/w/Huge_Mushroom#Brown)</td>
+        <td><ItemLink item={tfFluids.mushroomStew} /></td>
         <td>50 mB</td>
       </tr>
     </tbody>
@@ -171,6 +178,6 @@ produced per cycle depends on the type of tree.
 See also
 --------
 
-- [Augment: Resin Funnel](augment-resin-funnel.mdx): an [augment](augments.mdx)
-  that allows a [sawmill](sawmill.mdx) to produce [resin](resin.mdx) or
+- <ItemLink item={te.augmentResinFunnel} />: an [augment](augments.mdx) that
+  allows a [sawmill](sawmill.mdx) to produce [resin](resin.mdx) or
   [sap](sap.mdx) when processing [wood](https://minecraft.wiki/w/Log)

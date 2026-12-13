@@ -458,6 +458,7 @@ main:focus {
 .prose table {
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
+  overflow: hidden;
   border-collapse: separate;
   border-spacing: 0;
   background: var(--bg);
@@ -480,14 +481,6 @@ main:focus {
   letter-spacing: 0.01em;
 }
 
-.prose thead th:first-child {
-  border-top-left-radius: var(--radius-lg);
-}
-
-.prose thead th:last-child {
-  border-top-right-radius: var(--radius-lg);
-}
-
 .prose tbody tr + tr td {
   border-top: 1px solid var(--line);
 }
@@ -496,11 +489,17 @@ main:focus {
   white-space: nowrap;
 }
 
+.prose td[rowspan] {
+  border-right: 1px solid var(--line);
+  background: var(--surface);
+  vertical-align: top;
+}
+
 .prose tbody + tbody > tr:first-child > td {
   border-top: 8px solid var(--surface-2);
 }
 
-.prose tbody tr:hover td {
+.prose tbody tr:hover:not(:has(td[rowspan]:hover)) td:not([rowspan]) {
   background: var(--surface);
 }
 

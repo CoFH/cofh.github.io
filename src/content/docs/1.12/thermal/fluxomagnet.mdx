@@ -2,8 +2,10 @@
 title: Fluxomagnet
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
 import ti from '@/mods/1.12/thermal-innovation/items.ts';
 import tiCrafting from '@/mods/1.12/thermal-innovation/recipes/crafting.ts';
 
@@ -200,5 +202,5 @@ Fluxomagnets come in six [tiers](tiers.mdx).
 See also
 --------
 
-- [Vacuumulator](vacuumulator.mdx): a [device](devices.mdx) that collects nearby
-  dropped items
+- <ItemLink item={te.vacuumulator} />: a [device](devices.mdx) that collects
+  nearby dropped items

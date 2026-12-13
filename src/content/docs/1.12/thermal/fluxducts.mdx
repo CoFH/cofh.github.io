@@ -2,8 +2,10 @@
 title: Fluxducts
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import cycle from '@/mods/1.12/thermal-dynamics/images/fluxducts.cycle.webp';
+import td from '@/mods/1.12/thermal-dynamics/items.ts';
 
 <PageImage images={[{ image: cycle, alt: 'Fluxducts' }]} />
 
@@ -63,32 +65,32 @@ Fluxducts come in six [tiers](tiers.mdx).
     </thead>
     <tbody>
       <tr>
-        <td>[Leadstone](leadstone-fluxduct.mdx)</td>
+        <td><ItemLink item={td.leadstoneFluxduct} /></td>
         <td>1,000 RF/t</td>
         <td></td>
       </tr>
       <tr>
-        <td>[Hardened](hardened-fluxduct.mdx)</td>
+        <td><ItemLink item={td.hardenedFluxduct} /></td>
         <td>4,000 RF/t</td>
         <td></td>
       </tr>
       <tr>
-        <td>[Redstone Energy](redstone-energy-fluxduct.mdx)</td>
+        <td><ItemLink item={td.redstoneEnergyFluxduct} /></td>
         <td>9,000 RF/t</td>
         <td></td>
       </tr>
       <tr>
-        <td>[Signalum](signalum-fluxduct.mdx)</td>
+        <td><ItemLink item={td.signalumFluxduct} /></td>
         <td>16,000 RF/t</td>
         <td></td>
       </tr>
       <tr>
-        <td>[Resonant](resonant-fluxduct.mdx)</td>
+        <td><ItemLink item={td.resonantFluxduct} /></td>
         <td>25,000 RF/t</td>
         <td></td>
       </tr>
       <tr>
-        <td>[Cryo-Stabilized](cryo-stabilized-fluxduct.mdx)</td>
+        <td><ItemLink item={td.cryoStabilizedFluxduct} /></td>
         <td>N/A</td>
         <td>No transfer limit; does not store energy.</td>
       </tr>

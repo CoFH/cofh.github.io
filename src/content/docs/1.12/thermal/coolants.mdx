@@ -2,6 +2,10 @@
 title: Coolants
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
+import mcFluids from '@/mods/1.12/minecraft/fluids.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
+
 In [Thermal Expansion](../thermal-expansion.mdx), certain fluids are registered
 as **coolants**. They may be used when generating or consuming [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf).
@@ -30,27 +34,46 @@ which specifies how effective it is.
     </thead>
     <tbody>
       <tr>
-        <td>[Water](https://minecraft.wiki/w/Water)</td>
+        <td><ItemLink item={mcFluids.water} /></td>
         <td>250,000 TC</td>
         <td>20%</td>
       </tr>
       <tr>
-        <td>[Gelid Cryotheum](gelid-cryotheum.mdx)</td>
+        <td><ItemLink item={tfFluids.gelidCryotheum} /></td>
         <td>3,000,000 TC</td>
         <td>60%</td>
       </tr>
+    </tbody>
+  </table>
+</div>
+
+The following fluids from other mods can also be used.
+
+<div class="table-scroll">
+  <table>
+    <thead>
       <tr>
-        <td>Crushed Ice ([Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry))</td>
+        <th>Mod</th>
+        <th>Fluid</th>
+        <th>Thermal capacity (1,000 mB)</th>
+        <th>Coolant factor</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="1">[Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry)</td>
+        <td>Crushed Ice</td>
         <td>1,500,000 TC</td>
         <td>40%</td>
       </tr>
       <tr>
-        <td>Distilled Water ([IndustrialCraft²](https://www.industrial-craft.net/))</td>
+        <td rowspan="2">[IndustrialCraft²](https://www.industrial-craft.net/)</td>
+        <td>Distilled Water</td>
         <td>300,000 TC</td>
         <td>30%</td>
       </tr>
       <tr>
-        <td>Coolant ([IndustrialCraft²](https://www.industrial-craft.net/))</td>
+        <td>Coolant</td>
         <td>2,000,000 TC</td>
         <td>50%</td>
       </tr>

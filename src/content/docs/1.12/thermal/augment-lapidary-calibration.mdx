@@ -2,8 +2,11 @@
 title: 'Augment: Lapidary Calibration'
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import mc from '@/mods/1.12/minecraft/items.ts';
+import ra from '@/mods/1.12/redstone-arsenal/items.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 
@@ -62,80 +65,86 @@ dynamo](numismatic-dynamo.mdx) with a lapidary calibration augment installed.
     </thead>
     <tbody>
       <tr>
-        <td>[Nether Quartz](https://minecraft.wiki/w/Nether_Quartz)</td>
+        <td><ItemLink item={mc.netherQuartz} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Lapis Lazuli](https://minecraft.wiki/w/Lapis_Lazuli)</td>
+        <td><ItemLink item={mc.lapisLazuli} /></td>
         <td>80,000 RF</td>
       </tr>
       <tr>
-        <td>[Prismarine Shard](https://minecraft.wiki/w/Prismarine_Shard)</td>
+        <td><ItemLink item={mc.prismarineShard} /></td>
         <td>150,000 RF</td>
       </tr>
       <tr>
-        <td>[Emerald](https://minecraft.wiki/w/Emerald)</td>
+        <td><ItemLink item={mc.emerald} /></td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>[Diamond](https://minecraft.wiki/w/Diamond)</td>
+        <td><ItemLink item={mc.diamond} /></td>
         <td>1,200,000 RF</td>
       </tr>
       <tr>
-        <td>[Flux Crystal](../redstone-arsenal/flux-crystal.mdx)</td>
+        <td><ItemLink item={ra.fluxCrystal} /></td>
         <td>1,500,000 RF</td>
       </tr>
+    </tbody>
+  </table>
+</div>
+
+The following gems from other mods can also be used.
+
+<div class="table-scroll">
+  <table>
+    <thead>
       <tr>
-        <td>Amethyst ([Biomes O'
-          Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty))</td>
+        <th>Fuel</th>
+        <th>Energy per unit</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Amber</td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>Ruby ([Biomes O'
-          Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty))</td>
+        <td>Amethyst</td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>Peridot ([Biomes O'
-          Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty))</td>
-        <td>200,000 RF</td>
-      </tr>
-      <tr>
-        <td>Topaz ([Biomes O'
-          Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty))</td>
-        <td>200,000 RF</td>
-      </tr>
-      <tr>
-        <td>Tanzanite ([Biomes O'
-          Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty))</td>
-        <td>200,000 RF</td>
-      </tr>
-      <tr>
-        <td>Malachite ([Biomes O'
-          Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty))</td>
-        <td>200,000 RF</td>
-      </tr>
-      <tr>
-        <td>Sapphire ([Biomes O'
-          Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty))</td>
-        <td>200,000 RF</td>
-      </tr>
-      <tr>
-        <td>Amber ([Biomes O'
-          Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty))</td>
-        <td>200,000 RF</td>
-      </tr>
-      <tr>
-        <td>Apatite ([Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry))</td>
+        <td>Apatite</td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>Red Garnet ([Tech Reborn](https://www.curseforge.com/minecraft/mc-mods/techreborn))</td>
+        <td>Malachite</td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>Yellow Garnet ([Tech
-          Reborn](https://www.curseforge.com/minecraft/mc-mods/techreborn))</td>
+        <td>Peridot</td>
+        <td>200,000 RF</td>
+      </tr>
+      <tr>
+        <td>Red Garnet</td>
+        <td>200,000 RF</td>
+      </tr>
+      <tr>
+        <td>Ruby</td>
+        <td>200,000 RF</td>
+      </tr>
+      <tr>
+        <td>Sapphire</td>
+        <td>200,000 RF</td>
+      </tr>
+      <tr>
+        <td>Tanzanite</td>
+        <td>200,000 RF</td>
+      </tr>
+      <tr>
+        <td>Topaz</td>
+        <td>200,000 RF</td>
+      </tr>
+      <tr>
+        <td>Yellow Garnet</td>
         <td>200,000 RF</td>
       </tr>
     </tbody>

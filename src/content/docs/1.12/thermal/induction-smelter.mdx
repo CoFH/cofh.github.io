@@ -2,6 +2,7 @@
 title: Induction Smelter
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import SoundTable from '@/components/docs/SoundTable.astro';
@@ -12,6 +13,7 @@ import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 import teSmelter, { smelter } from '@/mods/1.12/thermal-expansion/recipes/smelter.ts';
 import teSounds from '@/mods/1.12/thermal-expansion/sounds.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
 
 export const subject = [te.inductionSmelter, smelter];
 
@@ -345,10 +347,10 @@ Recipes
 See also
 --------
 
-- [Pulverizer](pulverizer.mdx): another [machine](machines.mdx) that can be used
-  for ore processing and recycling
-- [Augment: Flux Anodizers](augment-flux-anodizers.mdx): an
-  [augment](augments.mdx) that lets a [redstone furnace](redstone-furnace.mdx)
-  process ores more efficiently as well
-- [Pyrotheum Dust](pyrotheum-dust.mdx): a material with a similar set of recipes
+- <ItemLink item={te.pulverizer} />: another [machine](machines.mdx) that can be
+  used for ore processing and recycling
+- <ItemLink item={te.augmentFluxAnodizers} />: an [augment](augments.mdx) that
+  lets a [redstone furnace](redstone-furnace.mdx) process ores more efficiently
+  as well
+- <ItemLink item={tf.pyrotheumDust} />: a material with a similar set of recipes
   through crafting

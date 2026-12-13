@@ -2,12 +2,15 @@
 title: Numismatic Dynamo
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import mc from '@/mods/1.12/minecraft/items.ts';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
 
 export const subject = [te.numismaticDynamo];
 
@@ -162,83 +165,83 @@ amounts of energy.
     </thead>
     <tbody>
       <tr>
-        <td>[Emerald](https://minecraft.wiki/w/Emerald)</td>
+        <td><ItemLink item={mc.emerald} /></td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>[Iron Coin](iron-coin.mdx)</td>
+        <td><ItemLink item={tf.ironCoin} /></td>
         <td>30,000 RF</td>
       </tr>
       <tr>
-        <td>[Gold Coin](gold-coin.mdx)</td>
+        <td><ItemLink item={tf.goldCoin} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Copper Coin](copper-coin.mdx)</td>
+        <td><ItemLink item={tf.copperCoin} /></td>
         <td>30,000 RF</td>
       </tr>
       <tr>
-        <td>[Tin Coin](tin-coin.mdx)</td>
+        <td><ItemLink item={tf.tinCoin} /></td>
         <td>30,000 RF</td>
       </tr>
       <tr>
-        <td>[Silver Coin](silver-coin.mdx)</td>
+        <td><ItemLink item={tf.silverCoin} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Lead Coin](lead-coin.mdx)</td>
+        <td><ItemLink item={tf.leadCoin} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Aluminum Coin](aluminum-coin.mdx)</td>
+        <td><ItemLink item={tf.aluminumCoin} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Nickel Coin](nickel-coin.mdx)</td>
+        <td><ItemLink item={tf.nickelCoin} /></td>
         <td>60,000 RF</td>
       </tr>
       <tr>
-        <td>[Platinum Coin](platinum-coin.mdx)</td>
+        <td><ItemLink item={tf.platinumCoin} /></td>
         <td>80,000 RF</td>
       </tr>
       <tr>
-        <td>[Iridium Coin](iridium-coin.mdx)</td>
+        <td><ItemLink item={tf.iridiumCoin} /></td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Mana Infused Coin](mana-infused-coin.mdx)</td>
+        <td><ItemLink item={tf.manaInfusedCoin} /></td>
         <td>150,000 RF</td>
       </tr>
       <tr>
-        <td>[Steel Coin](steel-coin.mdx)</td>
+        <td><ItemLink item={tf.steelCoin} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Electrum Coin](electrum-coin.mdx)</td>
+        <td><ItemLink item={tf.electrumCoin} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Invar Coin](invar-coin.mdx)</td>
+        <td><ItemLink item={tf.invarCoin} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Bronze Coin](bronze-coin.mdx)</td>
+        <td><ItemLink item={tf.bronzeCoin} /></td>
         <td>30,000 RF</td>
       </tr>
       <tr>
-        <td>[Constantan Coin](constantan-coin.mdx)</td>
+        <td><ItemLink item={tf.constantanCoin} /></td>
         <td>45,000 RF</td>
       </tr>
       <tr>
-        <td>[Signalum Coin](signalum-coin.mdx)</td>
+        <td><ItemLink item={tf.signalumCoin} /></td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Lumium Coin](lumium-coin.mdx)</td>
+        <td><ItemLink item={tf.lumiumCoin} /></td>
         <td>100,000 RF</td>
       </tr>
       <tr>
-        <td>[Enderium Coin](enderium-coin.mdx)</td>
+        <td><ItemLink item={tf.enderiumCoin} /></td>
         <td>150,000 RF</td>
       </tr>
     </tbody>

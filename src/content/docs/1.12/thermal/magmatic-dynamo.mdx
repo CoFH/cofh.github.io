@@ -2,12 +2,15 @@
 title: Magmatic Dynamo
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import mcFluids from '@/mods/1.12/minecraft/fluids.ts';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
 
 export const subject = [te.magmaticDynamo];
 
@@ -160,19 +163,36 @@ amounts of energy.
     </thead>
     <tbody>
       <tr>
-        <td>[Lava](https://minecraft.wiki/w/Lava)</td>
+        <td><ItemLink item={mcFluids.lava} /></td>
         <td>120,000 RF</td>
       </tr>
       <tr>
-        <td>[Blazing Pyrotheum](blazing-pyrotheum.mdx)</td>
+        <td><ItemLink item={tfFluids.blazingPyrotheum} /></td>
         <td>2,000,000 RF</td>
       </tr>
+    </tbody>
+  </table>
+</div>
+
+The following fluids from other mods can also be used.
+
+<div class="table-scroll">
+  <table>
+    <thead>
       <tr>
-        <td>Pahoehoe Lava ([IndustrialCraft²](https://www.industrial-craft.net/))</td>
+        <th>Mod</th>
+        <th>Fuel</th>
+        <th>Energy per 1,000 mB</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="2">[IndustrialCraft²](https://www.industrial-craft.net/)</td>
+        <td>Pahoehoe Lava</td>
         <td>80,000 RF</td>
       </tr>
       <tr>
-        <td>Hot Coolant ([IndustrialCraft²](https://www.industrial-craft.net/))</td>
+        <td>Hot Coolant</td>
         <td>40,000 RF</td>
       </tr>
     </tbody>

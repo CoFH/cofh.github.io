@@ -2,6 +2,11 @@
 title: Tiers
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
+import tc from '@/mods/1.12/thermal-cultivation/items.ts';
+import te from '@/mods/1.12/thermal-expansion/items.ts';
+import ti from '@/mods/1.12/thermal-innovation/items.ts';
+
 Certain blocks and items added by the mods in the Thermal Series come in up to
 six different **tiers**. They can be upgraded to higher tiers to make them more
 powerful.
@@ -16,19 +21,19 @@ crafting recipes.
 
 The following blocks and items can be upgraded:
 
-* All [machines](machines.mdx)
-* All [dynamos](dynamos.mdx)
-* [Energy Cell](energy-cell.mdx)
-* [Flux Capacitor](flux-capacitor.mdx)
-* [Portable Tank](portable-tank.mdx)
-* [Reservoir](reservoir.mdx)
-* [Cache](cache.mdx)
-* [Strongbox](strongbox.mdx)
-* [Satchel](satchel.mdx)
-* [Watering Can](watering-can.mdx)
-* [Fluxbore](fluxbore.mdx)
-* [Fluxomagnet](fluxomagnet.mdx)
-* [Hypoinfuser](hypoinfuser.mdx)
+* <ItemLink item={te.redstoneFurnace} title="All machines" href="/docs/1.12/thermal/machines/" />
+* <ItemLink item={te.steamDynamo} title="All dynamos" href="/docs/1.12/thermal/dynamos/" />
+* <ItemLink item={te.energyCell0} title="Energy Cell" />
+* <ItemLink item={te.fluxCapacitor0} title="Flux Capacitor" />
+* <ItemLink item={te.portableTank0} title="Portable Tank" />
+* <ItemLink item={te.reservoir0} title="Reservoir" />
+* <ItemLink item={te.cache0} title="Cache" />
+* <ItemLink item={te.strongbox0} title="Strongbox" />
+* <ItemLink item={te.satchel0} title="Satchel" />
+* <ItemLink item={tc.wateringCan0} title="Watering Can" />
+* <ItemLink item={ti.fluxbore0} title="Fluxbore" />
+* <ItemLink item={ti.fluxomagnet0} title="Fluxomagnet" />
+* <ItemLink item={ti.hypoinfuser0} title="Hypoinfuser" />
 
 
 List of tiers

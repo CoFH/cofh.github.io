@@ -2,9 +2,11 @@
 title: Enervation Dynamo
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import mc from '@/mods/1.12/minecraft/items.ts';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
@@ -158,11 +160,11 @@ amounts of energy.
     </thead>
     <tbody>
       <tr>
-        <td>[Redstone](https://minecraft.wiki/w/Redstone_Dust)</td>
+        <td><ItemLink item={mc.redstone} /></td>
         <td>64,000 RF</td>
       </tr>
       <tr>
-        <td>[Block of Redstone](https://minecraft.wiki/w/Block_of_Redstone)</td>
+        <td><ItemLink item={mc.blockOfRedstone} /></td>
         <td>640,000 RF</td>
       </tr>
     </tbody>

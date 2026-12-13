@@ -2,8 +2,10 @@
 title: Decoctive Diffuser
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import mc from '@/mods/1.12/minecraft/items.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 
@@ -59,11 +61,11 @@ item.
     </thead>
     <tbody>
       <tr>
-        <td>[Redstone](https://minecraft.wiki/w/Redstone_Dust)</td>
+        <td><ItemLink item={mc.redstone} /></td>
         <td>Doubles the duration of the applied effect.</td>
       </tr>
       <tr>
-        <td>[Glowstone Dust](https://minecraft.wiki/w/Glowstone_Dust)</td>
+        <td><ItemLink item={mc.glowstoneDust} /></td>
         <td>Increases the potency of the applied effect by one level.</td>
       </tr>
     </tbody>

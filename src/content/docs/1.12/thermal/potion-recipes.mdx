@@ -2,6 +2,10 @@
 title: Potion recipes
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
+import mc from '@/mods/1.12/minecraft/items.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
+
 [Thermal Foundation](../thermal-foundation.mdx) adds recipes to obtain the new
 [potions](../cofh-core/potions.mdx) added by [CoFH
 Core](../cofh-core/index.mdx).
@@ -21,11 +25,11 @@ potions](https://minecraft.wiki/w/Potion#Base_potions).
       <tr><th>Potion</th><th>Ingredient</th></tr>
     </thead>
     <tbody>
-      <tr><td>Potion of Haste</td><td>[Basalz Powder](basalz-powder.mdx)</td></tr>
-      <tr><td>Potion of Resistance</td><td>[Pulverized Obsidian](pulverized-obsidian.mdx)</td></tr>
-      <tr><td>Potion of Levitation</td><td>[Blitz Powder](blitz-powder.mdx)</td></tr>
-      <tr><td>Potion of Absorption</td><td>[Blizz Powder](blizz-powder.mdx)</td></tr>
-      <tr><td>Potion of Luck</td><td>[Emerald](https://minecraft.wiki/w/Emerald)</td></tr>
+      <tr><td>Potion of Haste</td><td><ItemLink item={tf.basalzPowder} /></td></tr>
+      <tr><td>Potion of Resistance</td><td><ItemLink item={tf.pulverizedObsidian} /></td></tr>
+      <tr><td>Potion of Levitation</td><td><ItemLink item={tf.blitzPowder} /></td></tr>
+      <tr><td>Potion of Absorption</td><td><ItemLink item={tf.blizzPowder} /></td></tr>
+      <tr><td>Potion of Luck</td><td><ItemLink item={mc.emerald} /></td></tr>
     </tbody>
   </table>
 </div>

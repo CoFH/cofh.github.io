@@ -2,12 +2,15 @@
 title: Steam Dynamo
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
+import mc from '@/mods/1.12/minecraft/items.ts';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tf from '@/mods/1.12/thermal-foundation/items.ts';
 
 export const subject = [te.steamDynamo];
 
@@ -149,9 +152,9 @@ Augments can be installed in the Augmentation tab in a steam dynamo's GUI.
 Fuels
 -----
 
-A steam dynamo accepts all items that can be used as fuel in a
-[furnace](https://minecraft.wiki/w/Furnace), except for those that leave
-items in a furnace's fuel slot after being consumed, like [lava
+A steam dynamo accepts all items that can be used as
+[fuel](https://minecraft.wiki/w/Smelting#Fuel) in a furnace, except for those
+that leave items in a furnace's fuel slot after being consumed, like [lava
 buckets](https://minecraft.wiki/w/Lava_Bucket).
 
 <div class="table-scroll">
@@ -164,44 +167,41 @@ buckets](https://minecraft.wiki/w/Lava_Bucket).
     </thead>
     <tbody>
       <tr>
-        <td>[Coal](https://minecraft.wiki/w/Coal)</td>
+        <td><ItemLink item={mc.coal} /></td>
         <td>24,000 RF</td>
       </tr>
       <tr>
-        <td>[Block of Coal](https://minecraft.wiki/w/Block_of_Coal)</td>
+        <td><ItemLink item={mc.blockOfCoal} /></td>
         <td>240,000 RF</td>
       </tr>
       <tr>
-        <td>[Pulverized Coal](pulverized-coal.mdx)</td>
+        <td><ItemLink item={tf.pulverizedCoal} /></td>
         <td>24,000 RF</td>
       </tr>
       <tr>
-        <td>[Charcoal](https://minecraft.wiki/w/Charcoal)</td>
+        <td><ItemLink item={mc.charcoal} /></td>
         <td>16,000 RF</td>
       </tr>
       <tr>
-        <td>[Block of Charcoal](block-of-charcoal.mdx)</td>
+        <td><ItemLink item={tf.blockOfCharcoal} /></td>
         <td>160,000 RF</td>
       </tr>
       <tr>
-        <td>[Pulverized Charcoal](pulverized-charcoal.mdx)</td>
+        <td><ItemLink item={tf.pulverizedCharcoal} /></td>
         <td>16,000 RF</td>
       </tr>
       <tr>
-        <td>[Coal Coke](coal-coke.mdx)</td>
+        <td><ItemLink item={tf.coalCoke} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Block of Coal Coke](block-of-coal-coke.mdx)</td>
+        <td><ItemLink item={tf.blockOfCoalCoke} /></td>
         <td>400,000 RF</td>
-      </tr>
-      <tr>
-        <td>Any other [furnace](https://minecraft.wiki/w/Furnace) fuel*</td>
-        <td>(Burn time in ticks × 10) RF</td>
       </tr>
     </tbody>
   </table>
 </div>
 
-*: Items with very short burn times (less than 300 ticks) cannot be used as
-fuel.
+Any other [furnace fuel](https://minecraft.wiki/w/Smelting#Fuel) generates 10 RF
+per tick of its burn time. Items with very short burn times (less than 300
+ticks) cannot be used as fuel.

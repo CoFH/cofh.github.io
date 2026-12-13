@@ -2,12 +2,14 @@
 title: Compression Dynamo
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
 
 export const subject = [te.compressionDynamo];
 
@@ -176,127 +178,149 @@ amounts of energy.
     </thead>
     <tbody>
       <tr>
-        <td>[Creosote Oil](creosote-oil.mdx)</td>
+        <td><ItemLink item={tfFluids.creosoteOil} /></td>
         <td>40,000 RF</td>
       </tr>
       <tr>
-        <td>[Seed Oil](seed-oil.mdx)</td>
+        <td><ItemLink item={tfFluids.seedOil} /></td>
         <td>80,000 RF</td>
       </tr>
       <tr>
-        <td>[Liquifacted Coal](liquifacted-coal.mdx)</td>
+        <td><ItemLink item={tfFluids.liquifactedCoal} /></td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Crude Oil](crude-oil.mdx)</td>
+        <td><ItemLink item={tfFluids.crudeOil} /></td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Tree Oil](tree-oil.mdx)</td>
+        <td><ItemLink item={tfFluids.treeOil} /></td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>[Grassoline](grassoline.mdx)</td>
+        <td><ItemLink item={tfFluids.grassoline} /></td>
         <td>800,000 RF</td>
       </tr>
       <tr>
-        <td>[Naphtha](naphtha.mdx)</td>
+        <td><ItemLink item={tfFluids.naphtha} /></td>
         <td>1,000,000 RF</td>
       </tr>
       <tr>
-        <td>[Refined Fuel](refined-fuel.mdx)</td>
+        <td><ItemLink item={tfFluids.refinedFuel} /></td>
         <td>1,500,000 RF</td>
       </tr>
+    </tbody>
+  </table>
+</div>
+
+The following fluids from other mods can also be used.
+
+<div class="table-scroll">
+  <table>
+    <thead>
       <tr>
-        <td>Gaseous Fuel ([BuildCraft](https://www.mod-buildcraft.com/))</td>
+        <th>Mod</th>
+        <th>Fuel</th>
+        <th>Energy per 1,000 mB</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="9">[BuildCraft](https://www.mod-buildcraft.com/)</td>
+        <td>Gaseous Fuel</td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>Mixed Light Fuels ([BuildCraft](https://www.mod-buildcraft.com/))</td>
+        <td>Mixed Light Fuels</td>
         <td>320,000 RF</td>
       </tr>
       <tr>
-        <td>Distilled Oil ([BuildCraft](https://www.mod-buildcraft.com/))</td>
+        <td>Distilled Oil</td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>Mixed Heavy Fuels ([BuildCraft](https://www.mod-buildcraft.com/))</td>
+        <td>Oil</td>
+        <td>400,000 RF</td>
+      </tr>
+      <tr>
+        <td>Mixed Heavy Fuels</td>
         <td>640,000 RF</td>
       </tr>
       <tr>
-        <td>Light Fuel ([BuildCraft](https://www.mod-buildcraft.com/))</td>
+        <td>Light Fuel</td>
         <td>800,000 RF</td>
       </tr>
       <tr>
-        <td>Heavy Oil ([BuildCraft](https://www.mod-buildcraft.com/))</td>
+        <td>Heavy Oil</td>
         <td>1,000,000 RF</td>
       </tr>
       <tr>
-        <td>Dense Oil ([BuildCraft](https://www.mod-buildcraft.com/))</td>
+        <td>Dense Oil</td>
         <td>1,600,000 RF</td>
       </tr>
       <tr>
-        <td>Dense Fuel ([BuildCraft](https://www.mod-buildcraft.com/))</td>
+        <td>Dense Fuel</td>
         <td>2,400,000 RF</td>
       </tr>
       <tr>
-        <td>Canola Oil ([Actually
-          Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions))</td>
+        <td rowspan="4">[Actually
+          Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions)</td>
+        <td>Canola Oil</td>
         <td>80,000 RF</td>
       </tr>
       <tr>
-        <td>Oil ([Actually
-          Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions))</td>
+        <td>Oil</td>
         <td>200,000 RF</td>
       </tr>
       <tr>
-        <td>Crystallized Oil ([Actually
-          Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions))</td>
+        <td>Crystallized Oil</td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>Empowered Oil ([Actually
-          Additions](https://www.curseforge.com/minecraft/mc-mods/actually-additions))</td>
+        <td>Empowered Oil</td>
         <td>700,000 RF</td>
       </tr>
       <tr>
-        <td>Hootch ([Ender IO](http://enderio.com/))</td>
+        <td rowspan="3">[Ender IO](http://enderio.com/)</td>
+        <td>Hootch</td>
         <td>300,000 RF</td>
       </tr>
       <tr>
-        <td>Fire Water ([Ender IO](http://enderio.com/))</td>
+        <td>Fire Water</td>
         <td>750,000 RF</td>
       </tr>
       <tr>
-        <td>Rocket Fuel ([Ender IO](http://enderio.com/))</td>
+        <td>Rocket Fuel</td>
         <td>1,000,000 RF</td>
       </tr>
       <tr>
-        <td>Ethanol ([Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry))</td>
+        <td rowspan="1">[Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry)</td>
+        <td>Ethanol</td>
         <td>500,000 RF</td>
       </tr>
       <tr>
-        <td>Biodiesel ([Immersive
-          Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering))</td>
+        <td rowspan="1">[Immersive
+          Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering)</td>
+        <td>Biodiesel</td>
         <td>500,000 RF</td>
       </tr>
       <tr>
-        <td>Crude Oil ([Immersive
-          Petroleum](https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum))</td>
+        <td rowspan="3">[Immersive
+          Petroleum](https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum)</td>
+        <td>Crude Oil</td>
         <td>400,000 RF</td>
       </tr>
       <tr>
-        <td>Diesel ([Immersive
-          Petroleum](https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum))</td>
+        <td>Diesel</td>
         <td>800,000 RF</td>
       </tr>
       <tr>
-        <td>Gasoline ([Immersive
-          Petroleum](https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum))</td>
+        <td>Gasoline</td>
         <td>1,200,000 RF</td>
       </tr>
       <tr>
-        <td>Biogas ([IndustrialCraft²](https://www.industrial-craft.net/))</td>
+        <td rowspan="1">[IndustrialCraft²](https://www.industrial-craft.net/)</td>
+        <td>Biogas</td>
         <td>50,000 RF</td>
       </tr>
     </tbody>

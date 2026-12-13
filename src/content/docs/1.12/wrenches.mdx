@@ -2,6 +2,7 @@
 title: Wrenches
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import ra from '@/mods/1.12/redstone-arsenal/items.ts';
 import tf from '@/mods/1.12/thermal-foundation/items.ts';
@@ -25,11 +26,11 @@ These are the wrenches added by the CoFH mods. Many mods add a type of wrench or
 a similar item, some of which are compatible with the CoFH mods.
 
 ### Thermal Series
-* [Crescent Hammer](thermal/crescent-hammer.mdx)
+* <ItemLink item={tf.crescentHammer} />
 
 ### Redstone Arsenal
-* [Flux-Infused OmniWrench](redstone-arsenal/flux-infused-omniwrench.mdx)
-* [Flux-Infused BattleWrench](redstone-arsenal/flux-infused-battlewrench.mdx)
+* <ItemLink item={ra.fluxInfusedOmniwrench} />
+* <ItemLink item={ra.fluxInfusedBattlewrench} />
 
 
 Usage
