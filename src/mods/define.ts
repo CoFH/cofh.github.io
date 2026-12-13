@@ -70,12 +70,12 @@ export function findImage(path: string, name: string): ImageMetadata;
 export function findImage(
   path: string,
   name: string,
-  variant: 'icon' | 'slot',
+  variant: 'navbox' | 'slot',
 ): ImageMetadata | undefined;
 export function findImage(
   path: string,
   name: string,
-  variant?: 'icon' | 'slot',
+  variant?: 'navbox' | 'slot',
 ): ImageMetadata | undefined {
   let filename = toKebabCase(name);
   if (variant !== undefined) {
@@ -104,7 +104,7 @@ export function defineItems<const T extends Record<string, ItemDefinition>>(
       name: definition.name,
       href: getHref(path, key, definition.name, definition.url),
       image: findImage(path, key),
-      iconImage: findImage(path, key, 'icon'),
+      navboxImage: findImage(path, key, 'navbox'),
       slotImage: findImage(path, key, 'slot'),
     };
   }
@@ -141,7 +141,7 @@ export function defineFluids<const T extends Record<string, FluidDefinition>>(
       name: definition.name,
       href: getHref(path, key, definition.name, definition.url),
       image: findImage(path, key),
-      iconImage: findImage(path, key, 'icon'),
+      navboxImage: findImage(path, key, 'navbox'),
     };
   }
 

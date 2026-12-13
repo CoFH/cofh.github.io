@@ -19,9 +19,9 @@ const href = item.url !== undefined ? getDocsPageHref(path, item.url) : item.ite
 
 const icon =
   item.item !== undefined
-    ? (item.item.iconImage ?? item.item.image)
+    ? (item.item.navboxImage ?? item.item.image)
     : item.url !== undefined
-      ? findImage(path, item.url.replace(/\/$/, '').replace(/^.*\//, ''), 'icon')
+      ? findImage(path, item.url.replace(/\/$/, '').replace(/^.*\//, ''), 'navbox')
       : undefined;
 ---
 

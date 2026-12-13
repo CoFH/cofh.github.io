@@ -9,7 +9,7 @@ export interface Item {
   name: string;
   href: string | undefined;
   image: ImageMetadata;
-  iconImage: ImageMetadata | undefined;
+  navboxImage: ImageMetadata | undefined;
   slotImage: ImageMetadata | undefined;
 }
 
@@ -36,7 +36,7 @@ export interface Fluid {
   name: string;
   href: string | undefined;
   image: ImageMetadata;
-  iconImage: ImageMetadata | undefined;
+  navboxImage: ImageMetadata | undefined;
 }
 
 export interface FluidGroupDefinition {
