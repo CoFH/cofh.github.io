@@ -42,6 +42,7 @@ export default {
           items: [
             {
               title: 'Fluxed Electrum',
+              url: 'fluxed-electrum/',
               subitems: [
                 { title: 'Ingot', item: ra.fluxedElectrumIngot },
                 { title: 'Blend', item: ra.fluxedElectrumBlend },

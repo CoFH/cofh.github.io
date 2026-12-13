@@ -45,6 +45,32 @@ export default {
       title: 'Materials',
       groups: [
         {
+          title: 'Overview',
+          items: [
+            { title: 'Iron', url: 'iron/' },
+            { title: 'Gold', url: 'gold/' },
+            { title: 'Copper', url: 'copper/' },
+            { title: 'Tin', url: 'tin/' },
+            { title: 'Silver', url: 'silver/' },
+            { title: 'Lead', url: 'lead/' },
+            { title: 'Aluminum', url: 'aluminum/' },
+            { title: 'Nickel', url: 'nickel/' },
+            { title: 'Platinum', url: 'platinum/' },
+            { title: 'Iridium', url: 'iridium/' },
+            { title: 'Mana Infused Metal', url: 'mana-infused-metal/' },
+            { title: 'Steel', url: 'steel/' },
+            { title: 'Electrum', url: 'electrum/' },
+            { title: 'Invar', url: 'invar/' },
+            { title: 'Bronze', url: 'bronze/' },
+            { title: 'Constantan', url: 'constantan/' },
+            { title: 'Signalum', url: 'signalum/' },
+            { title: 'Lumium', url: 'lumium/' },
+            { title: 'Enderium', url: 'enderium/' },
+            { title: 'Diamond', url: 'diamond/' },
+            { title: 'Emerald', url: 'emerald/' },
+          ],
+        },
+        {
           title: 'Ingots',
           items: [
             { title: 'Copper', item: tf.copperIngot },

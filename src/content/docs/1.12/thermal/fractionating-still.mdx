@@ -17,8 +17,8 @@ export const subject = [te.fractionatingStill, refinery];
 > Products may or may not be drinkable.
 
 
-A **fractionating still** (or **still** for short, also known as a **refinery**)
-is a [machine](machines.mdx) that refines fluids.
+A **fractionating still** (internally: **refinery**) is a
+[machine](machines.mdx) that refines fluids.
 
 
 Obtaining
@@ -59,14 +59,14 @@ and the fuller the buffer, the more it uses, up to its maximum power usage. When
 its power supply cannot keep up, it slows down, using energy only as fast as it
 receives it.
 
-A basic still has a maximum power usage of 20 RF/t. This can be increased by
-upgrading the machine to a higher [tier](#tiers), and by installing certain
-[augments](#augmentation).
+A basic fractionating still has a maximum power usage of 20 RF/t. This can be
+increased by upgrading the machine to a higher [tier](#tiers), and by installing
+certain [augments](#augmentation).
 
 ### Input and output
 Fluids and items can enter and exit a fractionating still through its sides.
-Every side of a still may correspond to its input tank, its output tank, its
-secondary output slot, or certain tanks/slots at the same time.
+Every side of a fractionating still may correspond to its input tank, its output
+tank, its secondary output slot, or certain tanks/slots at the same time.
 
 A fractionating still can automatically transfer fluids or items out of any
 sides that directly correspond to its output tank or secondary output slot. This
@@ -97,7 +97,7 @@ lock](signalum-security-lock.mdx) installed to restrict who can access it.
 
 ### Redprints
 A fractionating still's configuration can be saved on a [redprint](redprint.mdx)
-to be copied to other stills.
+to be copied to other fractionating stills.
 
 
 Tiers
@@ -162,10 +162,11 @@ Augmentation
 
 A fractionating still can have [augments](augments.mdx) installed to improve
 certain properties or to change how it works. The amount of augments that can be
-installed depends on the machine's [tier](#tiers). A basic still cannot be
-augmented.
+installed depends on the machine's [tier](#tiers). A basic fractionating still
+cannot be augmented.
 
-Augments can be installed in the Augmentation tab in a still's GUI.
+Augments can be installed in the Augmentation tab in a fractionating still's
+GUI.
 
 <AugmentTable
   augments={[
