@@ -107,6 +107,7 @@ export function defineItems<const T extends Record<string, ItemDefinition>>(
       iconImage: findImage(path, key, 'icon'),
       navboxImage: findImage(path, key, 'navbox'),
       slotImage: findImage(path, key, 'slot'),
+      tooltip: definition.tooltip ?? [],
     };
   }
 
@@ -144,6 +145,7 @@ export function defineFluids<const T extends Record<string, FluidDefinition>>(
       image: findImage(path, key),
       iconImage: findImage(path, key, 'icon'),
       navboxImage: findImage(path, key, 'navbox'),
+      tooltip: definition.tooltip ?? [],
     };
   }
 

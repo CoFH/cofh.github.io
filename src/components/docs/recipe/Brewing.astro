@@ -1,0 +1,21 @@
+---
+import type { Recipe } from '../../../mods/types.ts';
+import background from './brewing.png';
+import { asSlot } from './narrow.ts';
+import RecipeFrame from './RecipeFrame.astro';
+import Slot from './Slot.astro';
+
+interface Props {
+  recipe: Recipe;
+}
+
+const { recipe } = Astro.props;
+---
+
+<RecipeFrame background={background}>
+  <Slot data={asSlot(recipe.inputs[0])} top={80} left={10} />
+  <Slot data={asSlot(recipe.inputs[0])} top={94} left={56} />
+  <Slot data={asSlot(recipe.inputs[0])} top={80} left={102} />
+  <Slot data={asSlot(recipe.inputs[1])} top={12} left={56} />
+  <Slot data={asSlot(recipe.outputs[0])} top={12} left={146} />
+</RecipeFrame>

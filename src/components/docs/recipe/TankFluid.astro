@@ -1,20 +1,25 @@
 ---
-import type { Fluid } from '../../../mods/types.ts';
+import type { Fluid, RecipePotionVersion } from '../../../mods/types.ts';
+import { getRecipeTooltipLines } from './tooltip.ts';
 
 interface Props {
   fluid: Fluid;
   amount: string;
   height: number;
   fill: number;
+  potion: RecipePotionVersion | undefined;
 }
 
-const { fluid, amount, height, fill } = Astro.props;
+const { fluid, amount, height, fill, potion } = Astro.props;
+
+const lines = getRecipeTooltipLines(fluid.name, [...fluid.tooltip, amount], potion);
 ---
 
 <a
   href={fluid.href}
   aria-label={`${fluid.name}, ${amount}`}
-  data-tooltip={`${fluid.name}\n${amount}`}
+  data-tooltip={lines.map((line) => line.text).join('\n')}
+  data-tooltip-styles={lines.map((line) => line.style).join(',')}
   data-tooltip-ingame
 >
   <div

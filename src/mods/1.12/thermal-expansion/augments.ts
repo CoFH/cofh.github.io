@@ -121,7 +121,7 @@ export default {
     item: te.augmentAlchemicalRetort,
     specialization: true,
     description:
-      '<a href="/docs/1.12/thermal/potion-fluid/">Fluid potions</a> can be refined to a higher potency level, but nothing else can be processed.',
+      '<a href="/docs/1.12/thermal/potion-fluid/">Potions</a> can be refined to higher potency levels, but nothing else can be processed.',
   },
   machineChargerThroughput: {
     name: 'Flux Linkage Concentrator',

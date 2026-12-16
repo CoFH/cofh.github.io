@@ -3,6 +3,26 @@ import mc from '../minecraft/items.ts';
 import tf from './items.ts';
 
 export default defineItemGroups('1.12/thermal-foundation', {
+  brewablePotionIngredient: {
+    name: 'Brewing ingredient',
+    url: 'https://minecraft.wiki/w/Brewing',
+    items: [
+      mc.goldenCarrot,
+      mc.rabbitsFoot,
+      mc.magmaCream,
+      mc.sugar,
+      mc.pufferfish,
+      mc.glisteringMelon,
+      mc.spiderEye,
+      mc.ghastTear,
+      mc.blazePowder,
+      tf.basalzPowder,
+      tf.pulverizedObsidian,
+      tf.blitzPowder,
+      tf.blizzPowder,
+      mc.emerald,
+    ],
+  },
   equipmentMetalIngot: {
     name: 'Ingot',
     url: null,

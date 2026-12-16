@@ -1,4 +1,5 @@
 import { defineItems } from '../../define.ts';
+import mcPotions from './potions.ts';
 
 export default defineItems('1.12/minecraft', {
   acaciaBoat: { name: 'Acacia Boat', url: 'Boat#Acacia' },
@@ -14,6 +15,90 @@ export default defineItems('1.12/minecraft', {
   andesite: { name: 'Andesite' },
   anvil: { name: 'Anvil' },
   arrow: { name: 'Arrow' },
+  arrowOfFireResistance: {
+    name: 'Arrow of Fire Resistance',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.fireResistance, durationFactor: 0.125 }],
+  },
+  arrowOfHarming: {
+    name: 'Arrow of Harming',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.harming, durationFactor: 0.125 }],
+  },
+  arrowOfHealing: {
+    name: 'Arrow of Healing',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.healing, durationFactor: 0.125 }],
+  },
+  arrowOfInvisibility: {
+    name: 'Arrow of Invisibility',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.invisibility, durationFactor: 0.125 }],
+  },
+  arrowOfLeaping: {
+    name: 'Arrow of Leaping',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.leaping, durationFactor: 0.125 }],
+  },
+  arrowOfNightVision: {
+    name: 'Arrow of Night Vision',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.nightVision, durationFactor: 0.125 }],
+  },
+  arrowOfPoison: {
+    name: 'Arrow of Poison',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.poison, durationFactor: 0.125 }],
+  },
+  arrowOfRegeneration: {
+    name: 'Arrow of Regeneration',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.regeneration, durationFactor: 0.125 }],
+  },
+  arrowOfSlowness: {
+    name: 'Arrow of Slowness',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.slowness, durationFactor: 0.125 }],
+  },
+  arrowOfSplashing: {
+    name: 'Arrow of Splashing',
+    url: 'Tipped_Arrow',
+    tooltip: ['No Effects'],
+  },
+  arrowOfStrength: {
+    name: 'Arrow of Strength',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.strength, durationFactor: 0.125 }],
+  },
+  arrowOfSwiftness: {
+    name: 'Arrow of Swiftness',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.swiftness, durationFactor: 0.125 }],
+  },
+  arrowOfWaterBreathing: {
+    name: 'Arrow of Water Breathing',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.waterBreathing, durationFactor: 0.125 }],
+  },
+  arrowOfWeakness: {
+    name: 'Arrow of Weakness',
+    url: 'Tipped_Arrow',
+    tooltip: [{ potion: mcPotions.weakness, durationFactor: 0.125 }],
+  },
+  awkwardLingeringPotion: {
+    name: 'Awkward Lingering Potion',
+    url: 'Awkward_Potion#Lingering_potion',
+    tooltip: ['No Effects'],
+  },
+  awkwardPotion: {
+    name: 'Awkward Potion',
+    tooltip: ['No Effects'],
+  },
+  awkwardSplashPotion: {
+    name: 'Awkward Splash Potion',
+    url: 'Awkward_Potion',
+    tooltip: ['No Effects'],
+  },
   azureBluet: { name: 'Azure Bluet' },
   bakedPotato: { name: 'Baked Potato' },
   beetroot: { name: 'Beetroot' },
@@ -124,6 +209,7 @@ export default defineItems('1.12/minecraft', {
   diorite: { name: 'Diorite' },
   dirt: { name: 'Dirt' },
   dispenser: { name: 'Dispenser' },
+  dragonsBreath: { name: "Dragon's Breath" },
   emerald: { name: 'Emerald' },
   emeraldOre: { name: 'Emerald Ore' },
   enchantmentTable: { name: 'Enchantment Table', url: 'Enchanting_Table' },
@@ -131,16 +217,19 @@ export default defineItems('1.12/minecraft', {
   endStoneBricks: { name: 'End Stone Bricks' },
   eyeOfEnder: { name: 'Eye of Ender' },
   feather: { name: 'Feather' },
+  fermentedSpiderEye: { name: 'Fermented Spider Eye' },
   fishingRod: { name: 'Fishing Rod' },
   flint: { name: 'Flint' },
   flowerPot: { name: 'Flower Pot' },
   ghastTear: { name: 'Ghast Tear' },
   glass: { name: 'Glass' },
   glassBottle: { name: 'Glass Bottle' },
+  glisteringMelon: { name: 'Glistering Melon', url: 'Glistering_Melon_Slice' },
   glowstone: { name: 'Glowstone' },
   glowstoneDust: { name: 'Glowstone Dust' },
   goldenAxe: { name: 'Golden Axe' },
   goldenBoots: { name: 'Golden Boots' },
+  goldenCarrot: { name: 'Golden Carrot' },
   goldenChestplate: { name: 'Golden Chestplate' },
   goldenHelmet: { name: 'Golden Helmet' },
   goldenHoe: { name: 'Golden Hoe' },
@@ -232,6 +321,76 @@ export default defineItems('1.12/minecraft', {
   limeStainedGlass: { name: 'Lime Stained Glass', url: 'Stained_Glass#Lime' },
   limeTerracotta: { name: 'Lime Terracotta', url: 'Stained_Terracotta#Lime' },
   limeWool: { name: 'Lime Wool', url: 'Wool#Lime' },
+  lingeringPotionOfFireResistance: {
+    name: 'Lingering Potion of Fire Resistance',
+    url: 'Potion_of_Fire_Resistance',
+    tooltip: [{ potion: mcPotions.fireResistance, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfHarming: {
+    name: 'Lingering Potion of Harming',
+    url: 'Potion_of_Harming',
+    tooltip: [{ potion: mcPotions.harming, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfHealing: {
+    name: 'Lingering Potion of Healing',
+    url: 'Potion_of_Healing',
+    tooltip: [{ potion: mcPotions.healing, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfInvisibility: {
+    name: 'Lingering Potion of Invisibility',
+    url: 'Potion_of_Invisibility',
+    tooltip: [{ potion: mcPotions.invisibility, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfLeaping: {
+    name: 'Lingering Potion of Leaping',
+    url: 'Potion_of_Leaping',
+    tooltip: [{ potion: mcPotions.leaping, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfNightVision: {
+    name: 'Lingering Potion of Night Vision',
+    url: 'Potion_of_Night_Vision',
+    tooltip: [{ potion: mcPotions.nightVision, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfPoison: {
+    name: 'Lingering Potion of Poison',
+    url: 'Potion_of_Poison',
+    tooltip: [{ potion: mcPotions.poison, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfRegeneration: {
+    name: 'Lingering Potion of Regeneration',
+    url: 'Potion_of_Regeneration',
+    tooltip: [{ potion: mcPotions.regeneration, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfSlowness: {
+    name: 'Lingering Potion of Slowness',
+    url: 'Potion_of_Slowness',
+    tooltip: [{ potion: mcPotions.slowness, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfStrength: {
+    name: 'Lingering Potion of Strength',
+    url: 'Potion_of_Strength',
+    tooltip: [{ potion: mcPotions.strength, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfSwiftness: {
+    name: 'Lingering Potion of Swiftness',
+    url: 'Potion_of_Swiftness',
+    tooltip: [{ potion: mcPotions.swiftness, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfWaterBreathing: {
+    name: 'Lingering Potion of Water Breathing',
+    url: 'Potion_of_Water_Breathing',
+    tooltip: [{ potion: mcPotions.waterBreathing, durationFactor: 0.25 }],
+  },
+  lingeringPotionOfWeakness: {
+    name: 'Lingering Potion of Weakness',
+    url: 'Potion_of_Weakness',
+    tooltip: [{ potion: mcPotions.weakness, durationFactor: 0.25 }],
+  },
+  lingeringWaterBottle: {
+    name: 'Lingering Water Bottle',
+    url: 'Water_Bottle#Splash_and_lingering_water_bottles',
+    tooltip: ['No Effects'],
+  },
   magentaConcrete: { name: 'Magenta Concrete', url: 'Concrete#Magenta' },
   magentaConcretePowder: { name: 'Magenta Concrete Powder', url: 'Concrete_Powder#Magenta' },
   magentaDye: { name: 'Magenta Dye' },
@@ -248,6 +407,20 @@ export default defineItems('1.12/minecraft', {
   minecartWithHopper: { name: 'Minecart with Hopper' },
   mossStone: { name: 'Moss Stone', url: 'Mossy_Cobblestone' },
   mossyStoneBricks: { name: 'Mossy Stone Bricks' },
+  mundaneLingeringPotion: {
+    name: 'Mundane Lingering Potion',
+    url: 'Mundane_Potion#Lingering_potion',
+    tooltip: ['No Effects'],
+  },
+  mundanePotion: {
+    name: 'Mundane Potion',
+    tooltip: ['No Effects'],
+  },
+  mundaneSplashPotion: {
+    name: 'Mundane Splash Potion',
+    url: 'Mundane_Potion',
+    tooltip: ['No Effects'],
+  },
   mushroomStew: { name: 'Mushroom Stew' },
   mycelium: { name: 'Mycelium' },
   netherBrick: { name: 'Nether Brick' },
@@ -298,6 +471,58 @@ export default defineItems('1.12/minecraft', {
   poppedChorusFruit: { name: 'Popped Chorus Fruit' },
   poppy: { name: 'Poppy' },
   potato: { name: 'Potato' },
+  potionOfFireResistance: {
+    name: 'Potion of Fire Resistance',
+    tooltip: [mcPotions.fireResistance],
+  },
+  potionOfHarming: {
+    name: 'Potion of Harming',
+    tooltip: [mcPotions.harming],
+  },
+  potionOfHealing: {
+    name: 'Potion of Healing',
+    tooltip: [mcPotions.healing],
+  },
+  potionOfInvisibility: {
+    name: 'Potion of Invisibility',
+    tooltip: [mcPotions.invisibility],
+  },
+  potionOfLeaping: {
+    name: 'Potion of Leaping',
+    tooltip: [mcPotions.leaping],
+  },
+  potionOfNightVision: {
+    name: 'Potion of Night Vision',
+    tooltip: [mcPotions.nightVision],
+  },
+  potionOfPoison: {
+    name: 'Potion of Poison',
+    tooltip: [mcPotions.poison],
+  },
+  potionOfRegeneration: {
+    name: 'Potion of Regeneration',
+    tooltip: [mcPotions.regeneration],
+  },
+  potionOfSlowness: {
+    name: 'Potion of Slowness',
+    tooltip: [mcPotions.slowness],
+  },
+  potionOfStrength: {
+    name: 'Potion of Strength',
+    tooltip: [mcPotions.strength],
+  },
+  potionOfSwiftness: {
+    name: 'Potion of Swiftness',
+    tooltip: [mcPotions.swiftness],
+  },
+  potionOfWaterBreathing: {
+    name: 'Potion of Water Breathing',
+    tooltip: [mcPotions.waterBreathing],
+  },
+  potionOfWeakness: {
+    name: 'Potion of Weakness',
+    tooltip: [mcPotions.weakness],
+  },
   poweredRail: { name: 'Powered Rail' },
   prismarineCrystals: { name: 'Prismarine Crystals' },
   prismarineShard: { name: 'Prismarine Shard' },
@@ -312,6 +537,7 @@ export default defineItems('1.12/minecraft', {
   purpleWool: { name: 'Purple Wool', url: 'Wool#Purple' },
   quartzSlab: { name: 'Quartz Slab' },
   quartzStairs: { name: 'Quartz Stairs' },
+  rabbitsFoot: { name: "Rabbit's Foot" },
   rail: { name: 'Rail' },
   rawBeef: { name: 'Raw Beef' },
   rawChicken: { name: 'Raw Chicken' },
@@ -353,6 +579,76 @@ export default defineItems('1.12/minecraft', {
   snowLayer: { name: 'Snow (layer)', url: 'Snow' },
   soulSand: { name: 'Soul Sand' },
   spiderEye: { name: 'Spider Eye' },
+  splashPotionOfFireResistance: {
+    name: 'Splash Potion of Fire Resistance',
+    url: 'Potion_of_Fire_Resistance',
+    tooltip: [mcPotions.fireResistance],
+  },
+  splashPotionOfHarming: {
+    name: 'Splash Potion of Harming',
+    url: 'Potion_of_Harming',
+    tooltip: [mcPotions.harming],
+  },
+  splashPotionOfHealing: {
+    name: 'Splash Potion of Healing',
+    url: 'Potion_of_Healing',
+    tooltip: [mcPotions.healing],
+  },
+  splashPotionOfInvisibility: {
+    name: 'Splash Potion of Invisibility',
+    url: 'Potion_of_Invisibility',
+    tooltip: [mcPotions.invisibility],
+  },
+  splashPotionOfLeaping: {
+    name: 'Splash Potion of Leaping',
+    url: 'Potion_of_Leaping',
+    tooltip: [mcPotions.leaping],
+  },
+  splashPotionOfNightVision: {
+    name: 'Splash Potion of Night Vision',
+    url: 'Potion_of_Night_Vision',
+    tooltip: [mcPotions.nightVision],
+  },
+  splashPotionOfPoison: {
+    name: 'Splash Potion of Poison',
+    url: 'Potion_of_Poison',
+    tooltip: [mcPotions.poison],
+  },
+  splashPotionOfRegeneration: {
+    name: 'Splash Potion of Regeneration',
+    url: 'Potion_of_Regeneration',
+    tooltip: [mcPotions.regeneration],
+  },
+  splashPotionOfSlowness: {
+    name: 'Splash Potion of Slowness',
+    url: 'Potion_of_Slowness',
+    tooltip: [mcPotions.slowness],
+  },
+  splashPotionOfStrength: {
+    name: 'Splash Potion of Strength',
+    url: 'Potion_of_Strength',
+    tooltip: [mcPotions.strength],
+  },
+  splashPotionOfSwiftness: {
+    name: 'Splash Potion of Swiftness',
+    url: 'Potion_of_Swiftness',
+    tooltip: [mcPotions.swiftness],
+  },
+  splashPotionOfWaterBreathing: {
+    name: 'Splash Potion of Water Breathing',
+    url: 'Potion_of_Water_Breathing',
+    tooltip: [mcPotions.waterBreathing],
+  },
+  splashPotionOfWeakness: {
+    name: 'Splash Potion of Weakness',
+    url: 'Potion_of_Weakness',
+    tooltip: [mcPotions.weakness],
+  },
+  splashWaterBottle: {
+    name: 'Splash Water Bottle',
+    url: 'Water_Bottle#Splash_and_lingering_water_bottles',
+    tooltip: ['No Effects'],
+  },
   sponge: { name: 'Sponge' },
   spruceBoat: { name: 'Spruce Boat', url: 'Boat#Spruce' },
   spruceDoor: { name: 'Spruce Door', url: 'Wooden_Door#Spruce' },
@@ -373,9 +669,31 @@ export default defineItems('1.12/minecraft', {
   sugarCanes: { name: 'Sugar Canes', url: 'Sugar_Cane' },
   sunflower: { name: 'Sunflower' },
   terracotta: { name: 'Terracotta' },
+  thickLingeringPotion: {
+    name: 'Thick Lingering Potion',
+    url: 'Thick_Potion#Lingering_potion',
+    tooltip: ['No Effects'],
+  },
+  thickPotion: {
+    name: 'Thick Potion',
+    tooltip: ['No Effects'],
+  },
+  thickSplashPotion: {
+    name: 'Thick Splash Potion',
+    url: 'Thick_Potion',
+    tooltip: ['No Effects'],
+  },
+  tippedArrow: {
+    name: 'Tipped Arrow',
+    tooltip: ['No Effects'],
+  },
   torch: { name: 'Torch' },
   veryDamagedAnvil: { name: 'Very Damaged Anvil', url: 'Anvil#Damaged' },
   vines: { name: 'Vines' },
+  waterBottle: {
+    name: 'Water Bottle',
+    tooltip: ['No Effects'],
+  },
   waterBucket: { name: 'Water Bucket' },
   weightedPressurePlateHeavy: {
     name: 'Weighted Pressure Plate (Heavy)',

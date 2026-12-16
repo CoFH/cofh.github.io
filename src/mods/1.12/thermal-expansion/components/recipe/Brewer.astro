@@ -1,0 +1,20 @@
+---
+import type { Recipe } from '../../../../types.ts';
+import { asSlot, asTank } from '../../../../../components/docs/recipe/narrow.ts';
+import RecipeFrame from '../../../../../components/docs/recipe/RecipeFrame.astro';
+import Slot from '../../../../../components/docs/recipe/Slot.astro';
+import Tank from '../../../../../components/docs/recipe/Tank.astro';
+import background from './brewer.png';
+
+interface Props {
+  recipe: Recipe;
+}
+
+const { recipe } = Astro.props;
+---
+
+<RecipeFrame background={background}>
+  <Tank data={asTank(recipe.inputs[0])} top={40} left={10} short size={1000} />
+  <Slot data={asSlot(recipe.inputs[1])} top={52} left={84} />
+  <Tank data={asTank(recipe.outputs[0])} top={10} left={180} size={1000} />
+</RecipeFrame>

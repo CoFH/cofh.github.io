@@ -2,9 +2,10 @@
 title: Potion recipes
 ---
 
-import ItemLink from '@/components/docs/ItemLink.astro';
-import mc from '@/mods/1.12/minecraft/items.ts';
-import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import tfBrewing from '@/mods/1.12/thermal-foundation/recipes/brewing.ts';
+
+export const skipRecipeCheck = true;
 
 [Thermal Foundation](../thermal-foundation.mdx) adds recipes to obtain the new
 [potions](../cofh-core/potions.mdx) added by [CoFH
@@ -14,30 +15,27 @@ Core](../cofh-core/index.mdx).
 Brewing
 -------
 
-Most [potions](../cofh-core/potions.mdx) added by [CoFH
-Core](../cofh-core/index.mdx) can be [brewed](https://minecraft.wiki/w/Brewing)
-by adding certain ingredients to [awkward
-potions](https://minecraft.wiki/w/Potion#Base_potions).
-
-<div class="table-scroll">
-  <table>
-    <thead>
-      <tr><th>Potion</th><th>Ingredient</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Potion of Haste</td><td><ItemLink item={tf.basalzPowder} /></td></tr>
-      <tr><td>Potion of Resistance</td><td><ItemLink item={tf.pulverizedObsidian} /></td></tr>
-      <tr><td>Potion of Levitation</td><td><ItemLink item={tf.blitzPowder} /></td></tr>
-      <tr><td>Potion of Absorption</td><td><ItemLink item={tf.blizzPowder} /></td></tr>
-      <tr><td>Potion of Luck</td><td><ItemLink item={mc.emerald} /></td></tr>
-    </tbody>
-  </table>
-</div>
-
-Potions of misfortune and decay can be brewed by adding [fermented spider
-eyes](https://minecraft.wiki/w/Fermented_Spider_Eye) to potions of luck
-and regeneration, respectively.
-
-Like with other potions, [redstone](https://minecraft.wiki/w/Redstone_Dust)
-and [glowstone dust](https://minecraft.wiki/w/Glowstone_Dust) can be used
-to extend the duration and increase the strength of these potions.
+<RecipeTable
+  recipes={[
+    tfBrewing.potionOfHaste.base,
+    tfBrewing.potionOfHaste.extended,
+    tfBrewing.potionOfHaste.level2,
+    tfBrewing.potionOfResistance.base,
+    tfBrewing.potionOfResistance.extended,
+    tfBrewing.potionOfResistance.level2,
+    tfBrewing.potionOfLevitation.base,
+    tfBrewing.potionOfLevitation.extended,
+    tfBrewing.potionOfAbsorption.base,
+    tfBrewing.potionOfAbsorption.extended,
+    tfBrewing.potionOfAbsorption.level2,
+    tfBrewing.potionOfLuck.base,
+    tfBrewing.potionOfLuck.extended,
+    tfBrewing.potionOfLuck.level2,
+    tfBrewing.potionOfMisfortune.base,
+    tfBrewing.potionOfMisfortune.extended,
+    tfBrewing.potionOfMisfortune.level2,
+    tfBrewing.potionOfDecay.base,
+    tfBrewing.potionOfDecay.extended,
+    tfBrewing.potionOfDecay.level2,
+  ]}
+/>

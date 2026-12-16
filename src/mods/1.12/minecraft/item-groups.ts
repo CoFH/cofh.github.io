@@ -144,6 +144,20 @@ export default defineItemGroups('1.12/minecraft', {
       mc.darkOakLeaves,
     ],
   },
+  mundanePotionIngredient: {
+    name: 'Brewing ingredient',
+    url: 'Brewing',
+    items: [
+      mc.rabbitsFoot,
+      mc.magmaCream,
+      mc.sugar,
+      mc.glisteringMelon,
+      mc.spiderEye,
+      mc.ghastTear,
+      mc.blazePowder,
+      mc.redstone,
+    ],
+  },
   mushroom: {
     name: 'Mushroom',
     prefix: 'any',

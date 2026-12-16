@@ -1,5 +1,6 @@
 import TransposerEmpty from '../components/recipe/TransposerEmpty.astro';
 import { defineRecipeType, defineRecipes } from '../../../define.ts';
+import cofhItemGroups from '../../cofh-core/item-groups.ts';
 import mcFluids from '../../minecraft/fluids.ts';
 import mc from '../../minecraft/items.ts';
 import tfFluidGroups from '../../thermal-foundation/fluid-groups.ts';
@@ -75,6 +76,11 @@ export default defineRecipes(transposerEmpty, {
     energy: 400,
     note: 'Also works with other fluid containers.',
   },
+  lingeringPotions: {
+    inputs: [{ itemGroup: cofhItemGroups.lingeringPotion }],
+    outputs: [{ fluidGroup: tfFluidGroups.lingeringPotion, amount: 250 }, { item: mc.glassBottle }],
+    energy: 800,
+  },
   liquifactedCoalBucket: {
     inputs: [{ item: tf.liquifactedCoalBucket }],
     outputs: [{ fluid: tfFluids.liquifactedCoal, amount: 1_000 }, { item: mc.bucket }],
@@ -97,6 +103,11 @@ export default defineRecipes(transposerEmpty, {
     outputs: [{ fluid: tfFluids.naphtha, amount: 1_000 }, { item: mc.bucket }],
     energy: 400,
     note: 'Also works with other fluid containers.',
+  },
+  potions: {
+    inputs: [{ itemGroup: cofhItemGroups.potion }],
+    outputs: [{ fluidGroup: tfFluidGroups.potion, amount: 250 }, { item: mc.glassBottle }],
+    energy: 800,
   },
   primalManaBucket: {
     inputs: [{ item: tf.primalManaBucket }],
@@ -156,6 +167,11 @@ export default defineRecipes(transposerEmpty, {
     energy: 400,
     note: 'Also works with other fluid containers.',
   },
+  splashPotions: {
+    inputs: [{ itemGroup: cofhItemGroups.splashPotion }],
+    outputs: [{ fluidGroup: tfFluidGroups.splashPotion, amount: 250 }, { item: mc.glassBottle }],
+    energy: 800,
+  },
   steamBucket: {
     inputs: [{ item: tf.steamBucket }],
     outputs: [{ fluid: tfFluids.steam, amount: 1_000 }, { item: mc.bucket }],
@@ -191,6 +207,11 @@ export default defineRecipes(transposerEmpty, {
       outputs: [{ fluid: mcFluids.water, amount: 1_000 }, { item: mc.sponge }],
       energy: 4_000,
     },
+  },
+  waterBottle: {
+    inputs: [{ item: mc.waterBottle }],
+    outputs: [{ fluid: mcFluids.water, amount: 250 }, { item: mc.glassBottle }],
+    energy: 800,
   },
   zephyreanAerotheumBucket: {
     inputs: [{ item: tf.zephyreanAerotheumBucket }],

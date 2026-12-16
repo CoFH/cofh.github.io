@@ -1,13 +1,21 @@
 ---
-import type { Item } from '../../../mods/types.ts';
+import type { Item, RecipePotionVersion } from '../../../mods/types.ts';
 import GameImage from '../GameImage.astro';
+import { getRecipeTooltipLines } from './tooltip.ts';
 
 interface Props {
   item: Item;
   chance: number | undefined;
+  potion: RecipePotionVersion | undefined;
 }
 
-const { item, chance } = Astro.props;
+const { item, chance, potion } = Astro.props;
+
+const lines = getRecipeTooltipLines(
+  item.name,
+  chance !== undefined ? [...item.tooltip, `Chance: ${chance}%`] : item.tooltip,
+  potion,
+);
 
 const Link = item.href !== undefined ? 'a' : 'span';
 ---
@@ -16,7 +24,8 @@ const Link = item.href !== undefined ? 'a' : 'span';
   class="slot-item"
   href={item.href}
   aria-label={item.href !== undefined ? item.name : undefined}
-  data-tooltip={chance !== undefined ? `${item.name}\nChance: ${chance}%` : item.name}
+  data-tooltip={lines.map((line) => line.text).join('\n')}
+  data-tooltip-styles={lines.map((line) => line.style).join(',')}
   data-tooltip-ingame
 >
   <GameImage image={item.slotImage ?? item.image} height={32} alt={item.name} />

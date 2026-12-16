@@ -20,12 +20,19 @@ let fromPointer = false;
 let stopUpdates: (() => void) | null = null;
 let shownByTouch = false;
 
-function renderText(value: string) {
+function renderText(value: string, styles: string | undefined) {
+  const lineStyles = styles?.split(',') ?? [];
+
   text.replaceChildren(
-    ...value.split('\n').map((line) => {
+    ...value.split('\n').map((line, index) => {
       const lineEl = document.createElement('span');
       lineEl.className = 'tooltip-line';
       lineEl.textContent = line;
+
+      const style = lineStyles[index] ?? '';
+      if (style !== '') {
+        lineEl.classList.add(`tooltip-line-${style}`);
+      }
 
       return lineEl;
     }),
@@ -33,7 +40,7 @@ function renderText(value: string) {
 }
 
 const textObserver = new MutationObserver(() => {
-  renderText(anchor?.dataset.tooltip ?? '');
+  renderText(anchor?.dataset.tooltip ?? '', anchor?.dataset.tooltipStyles);
 });
 
 const pointerPos = { x: 0, y: 0 };
@@ -133,7 +140,7 @@ function show(target: HTMLElement, event?: PointerEvent) {
   }
 
   tooltip.classList.toggle('tooltip-ingame', ingame);
-  renderText(target.dataset.tooltip ?? '');
+  renderText(target.dataset.tooltip ?? '', target.dataset.tooltipStyles);
   tooltip.hidden = false;
 
   if (target.getAttribute('aria-label') !== target.dataset.tooltip) {

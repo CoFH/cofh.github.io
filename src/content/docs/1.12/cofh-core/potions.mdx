@@ -2,18 +2,22 @@
 title: Potions
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
+import cofh from '@/mods/1.12/cofh-core/items.ts';
+import mc from '@/mods/1.12/minecraft/items.ts';
+
 [CoFH Core](index.mdx) adds several new
 [potions](https://minecraft.wiki/w/Potion) to the game, along with stronger
-versions of some existing potions.
+versions of some existing ones.
 
 
 New potions
 -----------
 
 Several new potions are added, all of which apply
-[effects](https://minecraft.wiki/w/Effect) that do not have corresponding
-potions in the base game. [Thermal Foundation](../thermal-foundation.mdx) adds
-[recipes](../thermal/potion-recipes.mdx) to obtain these potions.
+[effects](https://minecraft.wiki/w/Effect) that no potion in the base game
+provides. [Thermal Foundation](../thermal-foundation.mdx) adds
+[recipes](../thermal/potion-recipes.mdx) to brew them.
 
 <div class="table-scroll">
   <table>
@@ -29,7 +33,7 @@ potions in the base game. [Thermal Foundation](../thermal-foundation.mdx) adds
     </thead>
     <tbody>
       <tr>
-        <td>Potion of Haste</td>
+        <td><ItemLink item={cofh.potionOfHaste} /></td>
         <td>[Haste](https://minecraft.wiki/w/Haste)</td>
         <td>Yes</td>
         <td>3:00</td>
@@ -37,7 +41,7 @@ potions in the base game. [Thermal Foundation](../thermal-foundation.mdx) adds
         <td>1:30</td>
       </tr>
       <tr>
-        <td>Potion of Resistance</td>
+        <td><ItemLink item={cofh.potionOfResistance} /></td>
         <td>[Resistance](https://minecraft.wiki/w/Resistance)</td>
         <td>Yes</td>
         <td>3:00</td>
@@ -45,7 +49,7 @@ potions in the base game. [Thermal Foundation](../thermal-foundation.mdx) adds
         <td>1:30</td>
       </tr>
       <tr>
-        <td>Potion of Levitation</td>
+        <td><ItemLink item={cofh.potionOfLevitation} /></td>
         <td>[Levitation](https://minecraft.wiki/w/Levitation)</td>
         <td>No</td>
         <td>3:00</td>
@@ -53,7 +57,7 @@ potions in the base game. [Thermal Foundation](../thermal-foundation.mdx) adds
         <td>-</td>
       </tr>
       <tr>
-        <td>Potion of Absorption</td>
+        <td><ItemLink item={cofh.potionOfAbsorption} /></td>
         <td>[Absorption](https://minecraft.wiki/w/Absorption)</td>
         <td>Yes</td>
         <td>3:00</td>
@@ -61,7 +65,7 @@ potions in the base game. [Thermal Foundation](../thermal-foundation.mdx) adds
         <td>1:30</td>
       </tr>
       <tr>
-        <td>Potion of Luck</td>
+        <td><ItemLink item={cofh.potionOfLuck} /></td>
         <td>[Luck](https://minecraft.wiki/w/Luck)</td>
         <td>Yes</td>
         <td>3:00</td>
@@ -69,7 +73,7 @@ potions in the base game. [Thermal Foundation](../thermal-foundation.mdx) adds
         <td>1:30</td>
       </tr>
       <tr>
-        <td>Potion of Misfortune</td>
+        <td><ItemLink item={cofh.potionOfMisfortune} /></td>
         <td>[Bad Luck](https://minecraft.wiki/w/Bad_Luck)</td>
         <td>Yes</td>
         <td>1:30</td>
@@ -77,7 +81,7 @@ potions in the base game. [Thermal Foundation](../thermal-foundation.mdx) adds
         <td>0:45</td>
       </tr>
       <tr>
-        <td>Potion of Decay</td>
+        <td><ItemLink item={cofh.potionOfDecay} /></td>
         <td>[Wither](https://minecraft.wiki/w/Wither_(effect))</td>
         <td>Yes</td>
         <td>0:45</td>
@@ -112,91 +116,91 @@ retort](../thermal/augment-alchemical-retort.mdx).
     </thead>
     <tbody>
       <tr>
-        <td>[Potion of Leaping](https://minecraft.wiki/w/Potion_of_Leaping)</td>
+        <td><ItemLink item={mc.potionOfLeaping} /></td>
         <td>0:45</td>
         <td>0:36</td>
         <td>2:40</td>
         <td>2:00</td>
       </tr>
       <tr>
-        <td>[Potion of Swiftness](https://minecraft.wiki/w/Potion_of_Swiftness)</td>
+        <td><ItemLink item={mc.potionOfSwiftness} /></td>
         <td>0:45</td>
         <td>0:36</td>
         <td>2:40</td>
         <td>2:00</td>
       </tr>
       <tr>
-        <td>[Potion of Healing](https://minecraft.wiki/w/Potion_of_Healing)</td>
+        <td><ItemLink item={mc.potionOfHealing} /></td>
         <td>-</td>
         <td>-</td>
         <td>-</td>
         <td>-</td>
       </tr>
       <tr>
-        <td>[Potion of Harming](https://minecraft.wiki/w/Potion_of_Harming)</td>
+        <td><ItemLink item={mc.potionOfHarming} /></td>
         <td>-</td>
         <td>-</td>
         <td>-</td>
         <td>-</td>
       </tr>
       <tr>
-        <td>[Potion of Poison](https://minecraft.wiki/w/Potion_of_Poison)</td>
+        <td><ItemLink item={mc.potionOfPoison} /></td>
         <td>0:11</td>
         <td>0:09</td>
         <td>0:30</td>
         <td>0:22</td>
       </tr>
       <tr>
-        <td>[Potion of Regeneration](https://minecraft.wiki/w/Potion_of_Regeneration)</td>
+        <td><ItemLink item={mc.potionOfRegeneration} /></td>
         <td>0:11</td>
         <td>0:09</td>
         <td>0:30</td>
         <td>0:22</td>
       </tr>
       <tr>
-        <td>[Potion of Strength](https://minecraft.wiki/w/Potion_of_Strength)</td>
+        <td><ItemLink item={mc.potionOfStrength} /></td>
         <td>0:45</td>
         <td>0:36</td>
         <td>2:40</td>
         <td>2:00</td>
       </tr>
       <tr>
-        <td>Potion of Haste</td>
+        <td><ItemLink item={cofh.potionOfHaste} /></td>
         <td>0:45</td>
         <td>0:36</td>
         <td>2:40</td>
         <td>2:00</td>
       </tr>
       <tr>
-        <td>Potion of Resistance</td>
+        <td><ItemLink item={cofh.potionOfResistance} /></td>
         <td>0:45</td>
         <td>0:36</td>
         <td>2:40</td>
         <td>2:00</td>
       </tr>
       <tr>
-        <td>Potion of Absorption</td>
+        <td><ItemLink item={cofh.potionOfAbsorption} /></td>
         <td>0:45</td>
         <td>0:36</td>
         <td>2:40</td>
         <td>2:00</td>
       </tr>
       <tr>
-        <td>Potion of Luck</td>
+        <td><ItemLink item={cofh.potionOfLuck} /></td>
         <td>0:45</td>
         <td>0:36</td>
         <td>2:40</td>
         <td>2:00</td>
       </tr>
       <tr>
-        <td>Potion of Misfortune</td>
+        <td><ItemLink item={cofh.potionOfMisfortune} /></td>
         <td>0:22</td>
         <td>0:18</td>
         <td>1:20</td>
         <td>1:00</td>
       </tr>
       <tr>
-        <td>Potion of Decay</td>
+        <td><ItemLink item={cofh.potionOfDecay} /></td>
         <td>0:11</td>
         <td>0:09</td>
         <td>0:30</td>

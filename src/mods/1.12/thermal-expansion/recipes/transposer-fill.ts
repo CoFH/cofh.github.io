@@ -1,5 +1,6 @@
 import TransposerFill from '../components/recipe/TransposerFill.astro';
 import { defineRecipeType, defineRecipes } from '../../../define.ts';
+import cofhItemGroups from '../../cofh-core/item-groups.ts';
 import mcFluids from '../../minecraft/fluids.ts';
 import mcItemGroups from '../../minecraft/item-groups.ts';
 import mc from '../../minecraft/items.ts';
@@ -148,6 +149,11 @@ export default defineRecipes(transposerFill, {
     outputs: [{ item: mc.ice }],
     energy: 400,
   },
+  lingeringPotions: {
+    inputs: [{ item: mc.glassBottle }, { fluidGroup: tfFluidGroups.lingeringPotion, amount: 250 }],
+    outputs: [{ itemGroup: cofhItemGroups.lingeringPotion }],
+    energy: 800,
+  },
   liquifactedCoalBucket: {
     inputs: [{ item: mc.bucket }, { fluid: tfFluids.liquifactedCoal, amount: 1_000 }],
     outputs: [{ item: tf.liquifactedCoalBucket }],
@@ -185,6 +191,11 @@ export default defineRecipes(transposerFill, {
     inputs: [{ item: mc.ice }, { fluid: tfFluids.gelidCryotheum, amount: 200 }],
     outputs: [{ item: mc.packedIce }],
     energy: 400,
+  },
+  potions: {
+    inputs: [{ item: mc.glassBottle }, { fluidGroup: tfFluidGroups.potion, amount: 250 }],
+    outputs: [{ itemGroup: cofhItemGroups.potion }],
+    energy: 800,
   },
   primalManaBucket: {
     inputs: [{ item: mc.bucket }, { fluid: tfFluids.primalMana, amount: 1_000 }],
@@ -249,6 +260,11 @@ export default defineRecipes(transposerFill, {
     energy: 400,
     note: 'Also works with other fluid containers.',
   },
+  splashPotions: {
+    inputs: [{ item: mc.glassBottle }, { fluidGroup: tfFluidGroups.splashPotion, amount: 250 }],
+    outputs: [{ itemGroup: cofhItemGroups.splashPotion }],
+    energy: 800,
+  },
   steamBucket: {
     inputs: [{ item: mc.bucket }, { fluid: tfFluids.steam, amount: 1_000 }],
     outputs: [{ item: tf.steamBucket }],
@@ -267,11 +283,21 @@ export default defineRecipes(transposerFill, {
     energy: 400,
     note: 'Also works with other fluid containers.',
   },
+  tippedArrows: {
+    inputs: [{ item: mc.arrow }, { fluidGroup: tfFluidGroups.lingeringPotion, amount: 25 }],
+    outputs: [{ itemGroup: cofhItemGroups.tippedArrow }],
+    energy: 400,
+  },
   treeOilBucket: {
     inputs: [{ item: mc.bucket }, { fluid: tfFluids.treeOil, amount: 1_000 }],
     outputs: [{ item: tf.treeOilBucket }],
     energy: 400,
     note: 'Also works with other fluid containers.',
+  },
+  waterBottle: {
+    inputs: [{ item: mc.glassBottle }, { fluid: mcFluids.water, amount: 250 }],
+    outputs: [{ item: mc.waterBottle }],
+    energy: 800,
   },
   wetSponge: {
     inputs: [{ item: mc.sponge }, { fluid: mcFluids.water, amount: 1_000 }],

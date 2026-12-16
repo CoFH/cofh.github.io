@@ -3,6 +3,7 @@ import type { ImageMetadata } from 'astro';
 export interface ItemDefinition {
   name: string;
   url?: string | null;
+  tooltip?: TooltipEntry[];
 }
 
 export interface Item {
@@ -12,6 +13,7 @@ export interface Item {
   iconImage: ImageMetadata | undefined;
   navboxImage: ImageMetadata | undefined;
   slotImage: ImageMetadata | undefined;
+  tooltip: TooltipEntry[];
 }
 
 export interface ItemGroupDefinition {
@@ -31,6 +33,7 @@ export interface ItemGroup {
 export interface FluidDefinition {
   name: string;
   url?: string | null;
+  tooltip?: TooltipEntry[];
 }
 
 export interface Fluid {
@@ -39,6 +42,7 @@ export interface Fluid {
   image: ImageMetadata;
   iconImage: ImageMetadata | undefined;
   navboxImage: ImageMetadata | undefined;
+  tooltip: TooltipEntry[];
 }
 
 export interface FluidGroupDefinition {
@@ -54,6 +58,23 @@ export interface FluidGroup {
   prefix: string | undefined;
   fluids: Fluid[];
 }
+
+export interface Potion {
+  effect: string;
+  negative?: boolean;
+  duration: {
+    base: number;
+    level2?: number;
+    level3?: number;
+    level4?: number;
+    extended?: number;
+    extendedLevel2?: number;
+    extendedLevel3?: number;
+    extendedLevel4?: number;
+  };
+}
+
+export type TooltipEntry = string | Potion | { potion: Potion; durationFactor: number };
 
 export interface SoundDefinition {
   plays: string;
@@ -82,6 +103,8 @@ export interface RecipeType {
   component: RecipeComponent;
 }
 
+export type RecipeComponent = (props: { recipe: Recipe }) => unknown;
+
 export interface RecipeData {
   inputs: RecipeSlotOrTank[];
   outputs: RecipeSlotOrTank[];
@@ -105,6 +128,7 @@ export type RecipeSlotOrTank = RecipeSlotData | RecipeTankData | null;
 
 export type RecipeSlotData = {
   amount?: number;
+  potion?: RecipePotionVersion;
   randomCycle?: boolean;
   chance?: number;
 } & (
@@ -118,7 +142,10 @@ export type RecipeSlotData = {
     }
 );
 
-export type RecipeTankData = { amount: number } & (
+export type RecipeTankData = {
+  amount: number;
+  potion?: RecipePotionVersion;
+} & (
   | {
       fluid: Fluid;
       fluidGroup?: never;
@@ -129,7 +156,10 @@ export type RecipeTankData = { amount: number } & (
     }
 );
 
-export type RecipeColumnItemData = { suffix?: string } & (
+export type RecipeColumnItemData = {
+  suffix?: string;
+  potion?: RecipePotionVersion;
+} & (
   | {
       item: Item;
       itemGroup?: never;
@@ -172,7 +202,10 @@ export type RecipeColumnItemData = { suffix?: string } & (
     }
 );
 
-export type RecipeComponent = (props: { recipe: Recipe }) => unknown;
+export interface RecipePotionVersion {
+  level?: 1 | 2 | 3 | 4;
+  extended?: boolean;
+}
 
 export interface DocNav {
   sections: {

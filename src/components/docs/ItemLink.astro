@@ -8,24 +8,28 @@ interface Props {
   href?: string;
 }
 
-const { item, title, href } = Astro.props;
+const { item, title, href = item.href } = Astro.props;
+
+const isCurrent = href === Astro.url.pathname.replace(/\/?$/, '/');
+
+const Link = isCurrent ? 'span' : 'a';
 ---
 
-<a href={href ?? item.href} class="item-link">
+<Link href={isCurrent ? undefined : href} class="item-link">
   <GameImage image={item.iconImage ?? item.image} height={32} alt="" />
   <span>{title ?? item.name}</span>
-</a>
+</Link>
 
 <style>
   .item-link {
     white-space: nowrap;
   }
 
-  .item-link:hover {
+  a.item-link:hover {
     text-decoration: none;
   }
 
-  .item-link:hover > span {
+  a.item-link:hover > span {
     text-decoration: underline;
   }
 

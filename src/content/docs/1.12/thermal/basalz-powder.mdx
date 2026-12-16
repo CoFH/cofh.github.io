@@ -4,11 +4,13 @@ title: Basalz Powder
 
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import teBrewer from '@/mods/1.12/thermal-expansion/recipes/brewer.ts';
 import teCentrifuge from '@/mods/1.12/thermal-expansion/recipes/centrifuge.ts';
 import teCompactor from '@/mods/1.12/thermal-expansion/recipes/compactor.ts';
 import tePulverizer from '@/mods/1.12/thermal-expansion/recipes/pulverizer.ts';
 import teTransposerFill from '@/mods/1.12/thermal-expansion/recipes/transposer-fill.ts';
 import tf from '@/mods/1.12/thermal-foundation/items.ts';
+import tfBrewing from '@/mods/1.12/thermal-foundation/recipes/brewing.ts';
 import tfCrafting from '@/mods/1.12/thermal-foundation/recipes/crafting.ts';
 
 export const subject = [tf.basalzPowder];
@@ -43,9 +45,10 @@ Usage
 <RecipeTable recipes={[tfCrafting.petrotheumDust]} />
 
 ### Brewing ingredient
-When [brewing](https://minecraft.wiki/w/Brewing), basalz powder can be added to
-an [awkward potion](https://minecraft.wiki/w/Potion#Base_potions) to make a
-[potion of haste](../cofh-core/potions.mdx).
+<RecipeTable recipes={[tfBrewing.potionOfHaste.base]} />
 
 ### Compactor ingredient
 <RecipeTable recipes={[teCompactor.basalzRodFromPowder]} />
+
+### Alchemical Imbuer ingredient
+<RecipeTable recipes={[teBrewer.potionOfHaste.base]} />

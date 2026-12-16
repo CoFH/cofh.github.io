@@ -2,14 +2,16 @@
 title: Alchemical Imbuer
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
 import AugmentTable from '@/mods/1.12/thermal-expansion/components/AugmentTable.astro';
 import augments from '@/mods/1.12/thermal-expansion/augments.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
+import teBrewer, { brewer } from '@/mods/1.12/thermal-expansion/recipes/brewer.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
 
-export const subject = [te.alchemicalImbuer];
+export const subject = [te.alchemicalImbuer, brewer];
 
 <PageImage images={[{ item: te.alchemicalImbuer }]} />
 
@@ -17,8 +19,8 @@ export const subject = [te.alchemicalImbuer];
 
 
 An **alchemical imbuer** (internally: **brewer**) is a [machine](machines.mdx)
-that brews [potions](https://minecraft.wiki/w/Potion). It works with potions in
-their [fluid forms](potion-fluid.mdx).
+that brews [potions](https://minecraft.wiki/w/Potion) in [fluid
+form](potion-fluid.mdx).
 
 
 Obtaining
@@ -47,14 +49,13 @@ cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Processing
 When an alchemical imbuer's input tank is filled with
-[water](https://minecraft.wiki/w/Water) or a [fluid potion](potion-fluid.mdx)
-and a reagent ([brewing](https://minecraft.wiki/w/Brewing) ingredient) is placed
-in its input slot, the machine will start consuming [Redstone
+[water](https://minecraft.wiki/w/Water) or a [potion](potion-fluid.mdx) and a
+reagent ([brewing](https://minecraft.wiki/w/Brewing) ingredient) is placed in
+its input slot, the machine will start consuming [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to brew the corresponding
-potion. Potions are brewed in batches of 500 mB (2
-[bottles](https://minecraft.wiki/w/Glass_Bottle) worth), with each batch costing
-4,800 RF. When enough energy has been consumed for a batch, the input is
-consumed and the resulting fluid potion is placed in the output tank.
+potion. Each batch of fluid requires a certain amount of energy to brew. When
+enough energy has been consumed for a batch, the input is consumed and the
+resulting potion is placed in the output tank.
 
 The speed at which an alchemical imbuer brews potions depends on how much energy
 it uses per tick. It stores the energy it receives in an internal buffer, and
@@ -183,3 +184,37 @@ Augments can be installed in the Augmentation tab in an alchemical imbuer's GUI.
     augments.machineBrewerReagent,
   ]}
 />
+
+
+Recipes
+-------
+
+The following recipes also work with [splash
+potions](https://minecraft.wiki/w/Splash_Potion) and [lingering
+potions](https://minecraft.wiki/w/Lingering_Potion).
+
+<RecipeTable
+  recipes={[
+    teBrewer.awkwardPotion,
+    teBrewer.mundanePotions,
+    teBrewer.thickPotion,
+    teBrewer.potions,
+    teBrewer.corruptedPotions,
+    teBrewer.extendedPotions,
+    teBrewer.level2Potions,
+    teBrewer.splashPotions,
+    teBrewer.lingeringPotions,
+  ]}
+/>
+
+
+See also
+--------
+
+- <ItemLink item={te.augmentAlchemicalRetort} />: an [augment](augments.mdx)
+  that lets a [fractionating still](fractionating-still.mdx) refine potions to
+  higher potency levels
+- <ItemLink item={te.fluidTransposer} />: a [machine](machines.mdx) that can
+  fill bottles with brewed potions
+- <ItemLink item={te.decoctiveDiffuser} />: a [device](devices.mdx) that spreads
+  the effects of a potion in an area

@@ -1,5 +1,6 @@
 ---
 import type { RecipeColumnItemData } from '../../../mods/types.ts';
+import { getRecipePotionLabel } from './potion.ts';
 
 interface Props {
   data: RecipeColumnItemData;
@@ -10,12 +11,19 @@ interface Props {
 const { data, role, first } = Astro.props;
 
 const capitalize = (text: string) => `${text.charAt(0).toUpperCase()}${text.slice(1)}`;
+
+const label = (name: string) =>
+  data.potion !== undefined ? getRecipePotionLabel(name, data.potion) : name;
 ---
 
 {data.html !== undefined && <Fragment set:html={data.html} />}
 
 {data.item !== undefined &&
-  (data.item.href === undefined ? data.item.name : <a href={data.item.href}>{data.item.name}</a>)}
+  (data.item.href === undefined ? (
+    label(data.item.name)
+  ) : (
+    <a href={data.item.href}>{label(data.item.name)}</a>
+  ))}
 
 {data.itemGroup !== undefined && (
   <>
@@ -23,16 +31,16 @@ const capitalize = (text: string) => `${text.charAt(0).toUpperCase()}${text.slic
       <>{first ? capitalize(data.itemGroup.prefix) : data.itemGroup.prefix}&nbsp;</>
     )}
     {data.itemGroup.href !== undefined ? (
-      <a href={data.itemGroup.href}>{data.itemGroup.name}</a>
+      <a href={data.itemGroup.href}>{label(data.itemGroup.name)}</a>
     ) : (
-      data.itemGroup.name
+      label(data.itemGroup.name)
     )}
   </>
 )}
 
 {data.fluid !== undefined && (
   <>
-    <a href={data.fluid.href}>{data.fluid.name}</a>
+    <a href={data.fluid.href}>{label(data.fluid.name)}</a>
     &nbsp;({data.fluidAmount.toLocaleString('en-US')}&nbsp;mB)
   </>
 )}
@@ -43,9 +51,9 @@ const capitalize = (text: string) => `${text.charAt(0).toUpperCase()}${text.slic
       <>{first ? capitalize(data.fluidGroup.prefix) : data.fluidGroup.prefix}&nbsp;</>
     )}
     {data.fluidGroup.href !== undefined ? (
-      <a href={data.fluidGroup.href}>{data.fluidGroup.name}</a>
+      <a href={data.fluidGroup.href}>{label(data.fluidGroup.name)}</a>
     ) : (
-      data.fluidGroup.name
+      label(data.fluidGroup.name)
     )}
     &nbsp;({data.fluidAmount.toLocaleString('en-US')}&nbsp;mB)
   </>

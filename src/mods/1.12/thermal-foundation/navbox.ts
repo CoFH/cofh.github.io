@@ -403,7 +403,7 @@ export default {
             { item: tfFluids.creosoteOil },
             { item: tfFluids.mushroomStew },
             { item: tfFluids.essenceOfKnowledge },
-            { item: tfFluids.potion },
+            { title: 'Potion', url: 'potion-fluid/' },
             { item: tfFluids.syrup },
             { item: tfFluids.primalMana },
           ],

@@ -47,12 +47,24 @@ if (data !== undefined) {
       <div class="cycle">
         {fluids.map((fluid, index) => (
           <div class:list={{ hidden: index > 0 }}>
-            <TankFluid fluid={fluid} amount={amount} height={height} fill={fill} />
+            <TankFluid
+              fluid={fluid}
+              amount={amount}
+              height={height}
+              fill={fill}
+              potion={data.potion}
+            />
           </div>
         ))}
       </div>
     ) : (
-      <TankFluid fluid={fluids[0]} amount={amount} height={height} fill={fill} />
+      <TankFluid
+        fluid={fluids[0]}
+        amount={amount}
+        height={height}
+        fill={fill}
+        potion={data.potion}
+      />
     )}
 
     <div

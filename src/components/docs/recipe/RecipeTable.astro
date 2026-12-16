@@ -34,15 +34,17 @@ if (Astro.props.recipes.some((recipe) => recipe.type !== type)) {
 const withNote = Astro.props.recipes.some((recipe) => recipe.note !== undefined);
 
 function asColumnItem(input: RecipeSlotData | RecipeTankData): RecipeColumnItemData {
+  const { potion } = input;
+
   if (!isTank(input)) {
     return input.item !== undefined
-      ? { item: Array.isArray(input.item) ? input.item[0] : input.item }
-      : { itemGroup: input.itemGroup };
+      ? { item: Array.isArray(input.item) ? input.item[0] : input.item, potion }
+      : { itemGroup: input.itemGroup, potion };
   }
 
   return input.fluid !== undefined
-    ? { fluid: input.fluid, fluidAmount: input.amount }
-    : { fluidGroup: input.fluidGroup, fluidAmount: input.amount };
+    ? { fluid: input.fluid, fluidAmount: input.amount, potion }
+    : { fluidGroup: input.fluidGroup, fluidAmount: input.amount, potion };
 }
 
 function getResultsColumnItems(recipe: Recipe): RecipeColumnItemData[] {

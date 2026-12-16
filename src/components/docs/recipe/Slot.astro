@@ -39,12 +39,12 @@ const amount = data?.amount ?? 1;
       <div class:list={['cycle', { random: data.randomCycle }]}>
         {items.map((item, index) => (
           <div class:list={{ hidden: index > 0 }}>
-            <SlotItem item={item} chance={data.chance} />
+            <SlotItem item={item} chance={data.chance} potion={data.potion} />
           </div>
         ))}
       </div>
     ) : (
-      <SlotItem item={items[0]} chance={data.chance} />
+      <SlotItem item={items[0]} chance={data.chance} potion={data.potion} />
     )}
 
     {amount > 1 && <span class="amount">{amount.toLocaleString('en-US')}</span>}
