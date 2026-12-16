@@ -12,7 +12,12 @@ const { icon } = Astro.props;
 
 {icon !== undefined && (
   <>
-    <GameImage image={icon} height={16} alt="" class="navbox-icon" />{' '}
+    <GameImage
+      image={icon}
+      height={16}
+      alt=""
+      class:list={['navbox-icon', { 'navbox-icon-downscaled': icon.height > 16 }]}
+    />{' '}
   </>
 )}
 
@@ -20,5 +25,11 @@ const { icon } = Astro.props;
   :global(.navbox-icon) {
     max-width: none;
     vertical-align: -3px;
+  }
+
+  @media (resolution < 2dppx) {
+    :global(.navbox-icon-downscaled) {
+      image-rendering: auto !important;
+    }
   }
 </style>
