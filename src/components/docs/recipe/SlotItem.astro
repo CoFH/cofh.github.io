@@ -13,6 +13,7 @@ const { item, chance, potion } = Astro.props;
 
 const lines = getRecipeTooltipLines(
   item.name,
+  item.rarity,
   chance !== undefined ? [...item.tooltip, `Chance: ${chance}%`] : item.tooltip,
   potion,
 );

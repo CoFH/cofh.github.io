@@ -1,14 +1,18 @@
 import type { ImageMetadata } from 'astro';
 
+export type Rarity = 'uncommon' | 'rare' | 'epic';
+
 export interface ItemDefinition {
   name: string;
   url?: string | null;
+  rarity?: Rarity;
   tooltip?: TooltipEntry[];
 }
 
 export interface Item {
   name: string;
   href: string | undefined;
+  rarity: Rarity | undefined;
   image: ImageMetadata;
   iconImage: ImageMetadata | undefined;
   navboxImage: ImageMetadata | undefined;
@@ -33,12 +37,14 @@ export interface ItemGroup {
 export interface FluidDefinition {
   name: string;
   url?: string | null;
+  rarity?: Rarity;
   tooltip?: TooltipEntry[];
 }
 
 export interface Fluid {
   name: string;
   href: string | undefined;
+  rarity: Rarity | undefined;
   image: ImageMetadata;
   iconImage: ImageMetadata | undefined;
   navboxImage: ImageMetadata | undefined;

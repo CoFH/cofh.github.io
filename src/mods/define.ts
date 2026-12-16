@@ -103,6 +103,7 @@ export function defineItems<const T extends Record<string, ItemDefinition>>(
     items[key] = {
       name: definition.name,
       href: getHref(path, key, definition.name, definition.url),
+      rarity: definition.rarity,
       image: findImage(path, key),
       iconImage: findImage(path, key, 'icon'),
       navboxImage: findImage(path, key, 'navbox'),
@@ -142,6 +143,7 @@ export function defineFluids<const T extends Record<string, FluidDefinition>>(
     fluids[key] = {
       name: definition.name,
       href: getHref(path, key, definition.name, definition.url),
+      rarity: definition.rarity,
       image: findImage(path, key),
       iconImage: findImage(path, key, 'icon'),
       navboxImage: findImage(path, key, 'navbox'),

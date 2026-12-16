@@ -12,7 +12,7 @@ interface Props {
 
 const { fluid, amount, height, fill, potion } = Astro.props;
 
-const lines = getRecipeTooltipLines(fluid.name, [...fluid.tooltip, amount], potion);
+const lines = getRecipeTooltipLines(fluid.name, fluid.rarity, [...fluid.tooltip, amount], potion);
 ---
 
 <a

@@ -72,14 +72,29 @@
   text-shadow: #2a2a2a 2px 2px 0;
 }
 
+.tooltip-ingame .tooltip-line.tooltip-line-aqua {
+  color: #55ffff;
+  text-shadow: #153f3f 2px 2px 0;
+}
+
 .tooltip-ingame .tooltip-line.tooltip-line-blue {
   color: #5555ff;
   text-shadow: #15153f 2px 2px 0;
 }
 
+.tooltip-ingame .tooltip-line.tooltip-line-light-purple {
+  color: #ff55ff;
+  text-shadow: #3f153f 2px 2px 0;
+}
+
 .tooltip-ingame .tooltip-line.tooltip-line-red {
   color: #ff5555;
   text-shadow: #3f1515 2px 2px 0;
+}
+
+.tooltip-ingame .tooltip-line.tooltip-line-yellow {
+  color: #ffff55;
+  text-shadow: #3f3f15 2px 2px 0;
 }
 
 .tooltip-ingame .tooltip-arrow {
