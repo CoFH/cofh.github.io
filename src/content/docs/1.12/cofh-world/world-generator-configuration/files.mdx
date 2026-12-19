@@ -2,7 +2,7 @@
 title: Files
 ---
 
-This page describes the files that are used to [configure the world
+This page describes the files used to [configure the world
 generation](index.mdx) of [CoFH World](../index.mdx).
 
 
@@ -25,8 +25,8 @@ make certain features generate before others.
 configuration for generating most of the features that Minecraft generates in
 worlds by default, such as ores. Setting `ReplaceStandardGeneration` to `true`
 in CoFH World's mod configuration file disables much of Minecraft's own feature
-generation and makes it so that `00_minecraft.json` is read instead. This allows
-users to adjust or disable the generation of these features.
+generation and makes it so that `00_minecraft.json` is read instead. This lets
+users adjust or disable the generation of these features.
 
 
 File format
@@ -53,36 +53,36 @@ values.
             <tr>
                 <td>`populate`</td>
                 <td>Object</td>
-                <td>-</td>
+                <td class="dim">required</td>
                 <td>An object whose values each describe a feature to generate in the world (or: to
                   'populate' the world with). The page [Feature format](feature-format.mdx)
                   describes how to specify a feature.</td>
             </tr>
             <tr>
-                <td>`dependencies` (optional)</td>
+                <td>`dependencies`</td>
                 <td>[Forge mod entry](#forge-mod-entry) / array of Forge mod entries</td>
-                <td>(None)</td>
-                <td>The mod or mods that must be loaded in order for the file to be read. If any of
-                  the specified mods are not loaded, the entire file is skipped.</td>
+                <td class="dim">none</td>
+                <td>The mod or mods that must be loaded for the file to be read. If any of the
+                  specified mods are not loaded, the entire file is skipped.</td>
             </tr>
             <tr>
-                <td>`enabled` (optional)</td>
+                <td>`enabled`</td>
                 <td>Boolean</td>
                 <td>`true`</td>
                 <td>Whether the file should be read at all. If set to `false`, the entire file is
                   skipped.</td>
             </tr>
             <tr>
-                <td>`priority` (optional)</td>
+                <td>`priority`</td>
                 <td>Number</td>
                 <td>`0`</td>
                 <td>The loading priority of the file. Files with a higher priority are read
                   first.</td>
             </tr>
             <tr>
-                <td>`namespace` (optional)</td>
+                <td>`namespace`</td>
                 <td>String</td>
-                <td>(None)</td>
+                <td class="dim">none</td>
                 <td>When specified, this string is prepended to the names of the features described
                   in `populate`. This can be used to prevent name conflicts with features described
                   in other files.</td>
@@ -109,23 +109,22 @@ of versions. It is an object with the following values.
             <tr>
                 <td>`id`</td>
                 <td>String</td>
-                <td>-</td>
+                <td class="dim">required</td>
                 <td>The internal mod ID that the mod registers itself with.</td>
             </tr>
             <tr>
-                <td>`version` (optional)</td>
+                <td>`version`</td>
                 <td>String</td>
-                <td>(Any version)</td>
+                <td class="dim">any</td>
                 <td>The version of the mod. May be a specific version, or a [Maven-compatible
                   version
                   range](http://maven.apache.org/enforcer/enforcer-rules/versionRanges.html).</td>
             </tr>
             <tr>
-                <td>`exclude` (optional)</td>
+                <td>`exclude`</td>
                 <td>Boolean</td>
                 <td>`false`</td>
-                <td>If `true`, the file will only be read if the specified mod is *not*
-                  installed.</td>
+                <td>If `true`, the file is only read if the specified mod is *not* installed.</td>
             </tr>
         </tbody>
     </table>
@@ -141,5 +140,5 @@ Tips
 * If world generation is not working as intended, try checking the log. Any
   errors that are found in the files are logged while the configuration is
   loaded.
-* Using [`/cofhworld reload`](../commands.mdx#reload) allows for reloading the
+* Using [`/cofhworld reload`](../commands.mdx#reload) allows reloading the
   configuration without restarting the game.

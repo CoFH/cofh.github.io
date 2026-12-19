@@ -28,14 +28,14 @@ Features are described as objects with the following values.
                 <td>`generator`</td>
                 <td>[Feature type configuration](#feature-type-configuration) / array of feature
                   type configurations</td>
-                <td>-</td>
-                <td>The type of feature to generate. When specified as an array, a feature type
+                <td class="dim">required</td>
+                <td>The feature type to generate. When specified as an array, a feature type
                   configuration is chosen randomly each time the feature is generated.</td>
             </tr>
             <tr>
                 <td>`distribution`</td>
                 <td>String</td>
-                <td>-</td>
+                <td class="dim">required</td>
                 <td>The [distribution type](distribution-types/index.mdx) used to distribute the
                   feature in the world. The used distribution type may require additional values to
                   be added to the feature entry.</td>
@@ -43,45 +43,45 @@ Features are described as objects with the following values.
             <tr>
                 <td>`cluster-count`</td>
                 <td>Number / [number provider](common-formats/number-provider.mdx)</td>
-                <td>-</td>
+                <td class="dim">required</td>
                 <td>How many attempts to generate the feature are done in a chunk. Evaluated once
                   per chunk.</td>
             </tr>
             <tr>
-                <td>`chunk-chance` (optional)</td>
+                <td>`chunk-chance`</td>
                 <td>Number</td>
                 <td>`1`</td>
                 <td>The chance of a chunk containing the feature at all. Read as follows: one in
                   [chance] chunks contain the feature.</td>
             </tr>
             <tr>
-                <td>`in-village` (optional)</td>
+                <td>`in-village`</td>
                 <td>Boolean</td>
                 <td>`true`</td>
                 <td>Whether the feature may be generated in the same area as a village.</td>
             </tr>
             <tr>
-                <td>`biome` (optional)</td>
+                <td>`biome`</td>
                 <td><a href="#biome-restriction">Biome restriction</a></td>
-                <td>(Any biome)</td>
+                <td class="dim">any</td>
                 <td>The biomes in which the feature may be generated.</td>
             </tr>
             <tr>
-                <td>`dimension` (optional)</td>
+                <td>`dimension`</td>
                 <td><a href="#dimension-restriction">Dimension restriction</a></td>
-                <td>(Any dimension)</td>
+                <td class="dim">any</td>
                 <td>The dimensions in which the feature may be generated.</td>
             </tr>
             <tr>
-                <td>`retrogen` (optional)</td>
+                <td>`retrogen`</td>
                 <td>Boolean</td>
                 <td>`false`</td>
                 <td>Whether to generate the feature in previously generated chunks where the feature
-                  wasn't already generated (with the same name). This will only work if
+                  wasn't already generated (with the same name). This only works if
                   `RetroactiveGeneration` is set to `true` in CoFH World's configuration file.</td>
             </tr>
             <tr>
-                <td>`enabled` (optional)</td>
+                <td>`enabled`</td>
                 <td>Boolean</td>
                 <td>`true`</td>
                 <td>Whether to generate the feature at all.</td>
@@ -91,7 +91,7 @@ Features are described as objects with the following values.
 </div>
 
 ### Feature type configuration
-A feature type configuration specifies and configures the type of feature to
+A feature type configuration specifies and configures the feature type to
 generate. It is an object with the following values. The used [feature
 type](feature-types/index.mdx) may require additional values to be added.
 
@@ -107,20 +107,20 @@ type](feature-types/index.mdx) may require additional values to be added.
         </thead>
         <tbody>
             <tr>
-                <td>`type` (optional)</td>
+                <td>`type`</td>
                 <td>String</td>
-                <td>(Set by [distribution type](distribution-types/index.mdx))</td>
+                <td class="dim">set by [distribution type](distribution-types/index.mdx)</td>
                 <td>The [feature type](feature-types/index.mdx) to generate.</td>
             </tr>
             <tr>
-                <td>`material` (optional)</td>
+                <td>`material`</td>
                 <td>[Block ID](common-formats/block-id.mdx) / array of block IDs</td>
-                <td>(Set by [distribution type](distribution-types/index.mdx))</td>
-                <td>The type(s) of block that may be replaced to generate the feature, such as stone
+                <td class="dim">set by [distribution type](distribution-types/index.mdx)</td>
+                <td>The block type(s) that may be replaced to generate the feature, such as stone
                   for ore blocks.</td>
             </tr>
             <tr>
-                <td>`weight` (optional)</td>
+                <td>`weight`</td>
                 <td>Number</td>
                 <td>`100`</td>
                 <td>How likely the feature type configuration is to be selected when it is part of
@@ -177,14 +177,14 @@ the following values.
             <tr>
                 <td>`type`</td>
                 <td>String</td>
-                <td>-</td>
+                <td class="dim">required</td>
                 <td>The method used to match biomes. May be `"id"`, `"temperature"` or
                   `"dictionary"`.</td>
             </tr>
             <tr>
                 <td>`entry`</td>
                 <td>String / array of strings</td>
-                <td>-</td>
+                <td class="dim">required</td>
                 <td>The value used to match biomes. Uses different values depending on the value of
                   <code>type</code>: <ul> <li> <code>id</code>: Internally registered IDs of biomes.
                   </li> <li> <code>temperature</code>: Temperature categories that biomes can be in.
@@ -195,18 +195,18 @@ the following values.
                   <a href="https://pastebin.com/0NH383ps">here</a>. </li> </ul></td>
             </tr>
             <tr>
-                <td>`whitelist` (optional)</td>
+                <td>`whitelist`</td>
                 <td>Boolean</td>
                 <td>`true`</td>
                 <td>If `false`, the biome entry is treated as an exception to the blacklist or
                   whitelist it is in.</td>
             </tr>
             <tr>
-                <td>`rarity` (optional)</td>
+                <td>`rarity`</td>
                 <td>Number (integer)</td>
                 <td>`-1`</td>
                 <td>If greater than `1`, a random chance is added to determining whether a biome
-                  matches the entry. One in [rarity] attempts to match a matching biome will go
+                  matches the entry. One in [rarity] attempts to match a matching biome goes
                   through. This can be used to make a feature generate more rarely in certain
                   biomes.</td>
             </tr>

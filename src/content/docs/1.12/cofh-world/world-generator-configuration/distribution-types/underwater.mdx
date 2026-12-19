@@ -9,16 +9,15 @@ below the highest water block or column of water blocks at those coordinates, if
 any. This works with any block that has the 'water' material.
 
 If there is no water at randomly chosen X and Z coordinates, it still counts
-towards the value `cluster-count` of the [feature
+towards the `cluster-count` of the [feature
 entry](../feature-format.mdx#features).
 
-When using this distribution type, the feature type
-[`plate`](../feature-types/plate.mdx) is used by default, and the value
-`material` of [feature type
-configurations](../feature-format.mdx#feature-type-configuration) is set to
+By default, this distribution type uses the feature type
+[`plate`](../feature-types/plate.mdx), with the `material` of [feature type
+configurations](../feature-format.mdx#feature-type-configuration) set to
 [dirt](https://minecraft.wiki/w/Dirt) and [grass
 blocks](https://minecraft.wiki/w/Grass_Block) (and all variations of these
-blocks) by default.
+blocks).
 
 
 Options
@@ -39,15 +38,13 @@ When using this distribution type, the following value may be added to the
         </thead>
         <tbody>
             <tr>
-                <td>`material` (optional)</td>
+                <td>`material`</td>
                 <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
-                <td>(Same as default `material` value of [feature type
-                  configurations](../feature-format.mdx#feature-type-configuration), described
-                  above)</td>
-                <td>The type(s) of block that may be replaced with features. A feature will only be
+                <td class="dim">as above</td>
+                <td>The block type(s) that may be replaced with features. A feature is only
                   generated at randomly chosen X and Z coordinates if the type of the highest block
                   below water at those coordinates is specified here. Otherwise, the feature is
-                  skipped, but still counts towards the value `cluster-count` of the [feature
+                  skipped, but still counts towards the `cluster-count` of the [feature
                   entry](../feature-format.mdx#features).</td>
             </tr>
         </tbody>

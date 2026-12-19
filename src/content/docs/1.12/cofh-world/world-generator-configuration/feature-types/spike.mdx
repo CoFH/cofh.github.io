@@ -30,67 +30,67 @@ type configuration](../feature-format.mdx#feature-type-configuration).
             <tr>
                 <td>`block`</td>
                 <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
-                <td>-</td>
-                <td>The type(s) of block that spikes consist of. When specified as an array, a block
+                <td class="dim">required</td>
+                <td>The block type(s) that spikes consist of. When specified as an array, a block
                   type is selected randomly for each generated block.</td>
             </tr>
             <tr>
-                <td>`min-height` (optional)</td>
+                <td>`min-height`</td>
                 <td>Number</td>
                 <td>`7`</td>
                 <td>The minimum height of a spike, in blocks.</td>
             </tr>
             <tr>
-                <td>`height-variance` (optional)</td>
+                <td>`height-variance`</td>
                 <td>Number</td>
                 <td>`4`</td>
-                <td>The maximum amount of blocks that may be randomly added to the minimum height of
+                <td>The maximum number of blocks that may be randomly added to the minimum height of
                   a spike.</td>
             </tr>
             <tr>
-                <td>`size-variance` (optional)</td>
+                <td>`size-variance`</td>
                 <td>Number</td>
                 <td>`2`</td>
-                <td>The maximum amount of blocks that may be randomly added to the radius of a spike
-                  at the bottom. The minimum radius is equal to
-                  `[height] / ([min-height] / 2)`.</td>
+                <td>The maximum number of blocks that may be randomly added to the radius of a spike
+                  at the bottom. The minimum radius is equal to `[height] / ([min-height] /
+                  2)`.</td>
             </tr>
             <tr>
-                <td>`position-variance` (optional)</td>
+                <td>`position-variance`</td>
                 <td>Number</td>
                 <td>`3`</td>
                 <td>A random offset in blocks along the Y axis used when placing spikes.</td>
             </tr>
             <tr>
-                <td>`large-spikes` (optional)</td>
+                <td>`large-spikes`</td>
                 <td>Boolean</td>
                 <td>`true`</td>
                 <td>Whether some spikes may be generated as 'large' spikes, which are significantly
                   taller.</td>
             </tr>
             <tr>
-                <td>`large-spike-chance` (optional)</td>
+                <td>`large-spike-chance`</td>
                 <td>Number</td>
                 <td>`60`</td>
                 <td>The chance of a spike to be generated as a large spike. Read as follows: one in
                   [chance] spikes are large spikes.</td>
             </tr>
             <tr>
-                <td>`min-large-spike-height-gain` (optional)</td>
+                <td>`min-large-spike-height-gain`</td>
                 <td>Number</td>
                 <td>`10`</td>
-                <td>The minimum amount of additional layers that large spikes have compared to
+                <td>The minimum number of additional layers that large spikes have compared to
                   regular spikes.</td>
             </tr>
             <tr>
-                <td>`large-spike-height-variance` (optional)</td>
+                <td>`large-spike-height-variance`</td>
                 <td>Number</td>
                 <td>`30`</td>
-                <td>The maximum amount of blocks that may be randomly added to the minimum height
+                <td>The maximum number of blocks that may be randomly added to the minimum height
                   gain of a large spike.</td>
             </tr>
             <tr>
-                <td>`large-spike-filler-size` (optional)</td>
+                <td>`large-spike-filler-size`</td>
                 <td>Number</td>
                 <td>`1`</td>
                 <td>The radius of the additional layers of a large spike, in blocks.</td>

@@ -19,7 +19,6 @@ type configuration](../feature-format.mdx#feature-type-configuration).
             <tr>
                 <th>Name</th>
                 <th>Type</th>
-                <th>Default</th>
                 <th>Description</th>
             </tr>
         </thead>
@@ -27,20 +26,18 @@ type configuration](../feature-format.mdx#feature-type-configuration).
             <tr>
                 <td>`block`</td>
                 <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
-                <td>-</td>
-                <td>The type(s) of block that the deposits consist of. When specified as an array, a
+                <td>The block type(s) that the deposits consist of. When specified as an array, a
                   block type is selected randomly for each generated block.</td>
             </tr>
             <tr>
                 <td>`cluster-size`</td>
                 <td>Number</td>
-                <td>-</td>
                 <td>How large the deposits are. This value is not measured in blocks, so some
                   experimenting is needed to obtain the desired result. {/*Seems to have an upper
                   limit of `30`, as higher values do not increase the size any further.*/} When
                   lower than `4`, deposits only have a chance to be generated. At `3`, 1 in 3
-                  deposits will actually be generated. At `2`, this is 1 in 6 deposits, and at `1`
-                  it is 1 in 12.</td>
+                  deposits is generated. At `2`, this is 1 in 6 deposits, and at `1` it is 1 in
+                  12.</td>
             </tr>
         </tbody>
     </table>

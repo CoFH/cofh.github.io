@@ -29,26 +29,25 @@ type configuration](../feature-format.mdx#feature-type-configuration).
             <tr>
                 <td>`block`</td>
                 <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
-                <td>-</td>
-                <td>The type(s) of block that the spouts consist of. When specified as an array, a
+                <td class="dim">required</td>
+                <td>The block type(s) that the spouts consist of. When specified as an array, a
                   block type is selected randomly for each generated block.</td>
             </tr>
             <tr>
                 <td>`radius`</td>
                 <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
-                <td>-</td>
-                <td>The radius of a spout, in blocks. A radius of `0` will cause spouts of one block
-                  wide to be generated. May contain values up to 8. Evaluated once per layer in each
-                  spout.</td>
+                <td class="dim">required</td>
+                <td>The radius of a spout, in blocks. A radius of `0` generates spouts one block
+                  wide. May contain values up to 8. Evaluated once per layer in each spout.</td>
             </tr>
             <tr>
                 <td>`height`</td>
                 <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
-                <td>-</td>
+                <td class="dim">required</td>
                 <td>The height of a spout, in blocks. Evaluated once per spout.</td>
             </tr>
             <tr>
-                <td>`shape` (optional)</td>
+                <td>`shape`</td>
                 <td>String</td>
                 <td>`"CIRCLE"`</td>
                 <td>The shape of spouts as seen from above. Possible values are `"CIRCLE"` and

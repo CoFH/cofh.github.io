@@ -8,8 +8,8 @@ be used in places where a regular number can be specified. They can return the
 same or a different number each time the world generator asks them for one.
 
 There are six types of number providers: constants, two types of random number
-generators, world values, operations and bounded values. Most types allow for
-nesting as other number providers may be used to configure them.
+generators, world values, operations and bounded values. Most types allow
+nesting, as other number providers can be used to configure them.
 
 
 Constant
@@ -24,7 +24,6 @@ to simply specifying a number. It is an object with the following value.
             <tr>
                 <th>Name</th>
                 <th>Type</th>
-                <th>Default</th>
                 <th>Description</th>
             </tr>
         </thead>
@@ -32,7 +31,6 @@ to simply specifying a number. It is an object with the following value.
             <tr>
                 <td>`value`</td>
                 <td>Number</td>
-                <td>-</td>
                 <td>The number to provide.</td>
             </tr>
         </tbody>
@@ -53,7 +51,6 @@ with the following values.
             <tr>
                 <th>Name</th>
                 <th>Type</th>
-                <th>Default</th>
                 <th>Description</th>
             </tr>
         </thead>
@@ -61,13 +58,11 @@ with the following values.
             <tr>
                 <td>`min`</td>
                 <td>Number / number provider</td>
-                <td>-</td>
                 <td>The lower limit of the randomly generated numbers.</td>
             </tr>
             <tr>
                 <td>`max`</td>
                 <td>Number / number provider</td>
-                <td>-</td>
                 <td>The upper limit of the randomly generated numbers.</td>
             </tr>
         </tbody>
@@ -92,7 +87,6 @@ This number provider is an object with the following value.
             <tr>
                 <th>Name</th>
                 <th>Type</th>
-                <th>Default</th>
                 <th>Description</th>
             </tr>
         </thead>
@@ -100,7 +94,6 @@ This number provider is an object with the following value.
             <tr>
                 <td>`variance`</td>
                 <td>Number / number provider</td>
-                <td>-</td>
                 <td>Used as both the upper and lower limit of the randomly generated numbers. For
                   example, when set to `3`, numbers between `-3` and `3` (not including those two)
                   may be generated.</td>
@@ -122,7 +115,6 @@ being generated in. It is an object with the following value.
             <tr>
                 <th>Name</th>
                 <th>Type</th>
-                <th>Default</th>
                 <th>Description</th>
             </tr>
         </thead>
@@ -130,7 +122,6 @@ being generated in. It is an object with the following value.
             <tr>
                 <td>`world-data`</td>
                 <td>String</td>
-                <td>-</td>
                 <td>The name of the world value to provide.</td>
             </tr>
         </tbody>
@@ -202,7 +193,6 @@ is an object with the following values.
             <tr>
                 <th>Name</th>
                 <th>Type</th>
-                <th>Default</th>
                 <th>Description</th>
             </tr>
         </thead>
@@ -210,20 +200,17 @@ is an object with the following values.
             <tr>
                 <td>`value-a`</td>
                 <td>Number / number provider</td>
-                <td>-</td>
                 <td>The first value in the operation.</td>
             </tr>
             <tr>
                 <td>`value-b`</td>
                 <td>Number / number provider</td>
-                <td>-</td>
                 <td>The second value in the operation.</td>
             </tr>
             <tr>
                 <td>`operation`</td>
                 <td>String</td>
-                <td>-</td>
-                <td>The type of operation to perform.</td>
+                <td>The operation to perform.</td>
             </tr>
         </tbody>
     </table>
@@ -266,7 +253,6 @@ object with the following values.
             <tr>
                 <th>Name</th>
                 <th>Type</th>
-                <th>Default</th>
                 <th>Description</th>
             </tr>
         </thead>
@@ -274,19 +260,16 @@ object with the following values.
             <tr>
                 <td>`value`</td>
                 <td>Number / number provider</td>
-                <td>-</td>
                 <td>The value to apply a minimum and maximum value to.</td>
             </tr>
             <tr>
                 <td>`min`</td>
                 <td>Number / number provider</td>
-                <td>-</td>
                 <td>The minimum value.</td>
             </tr>
             <tr>
                 <td>`max`</td>
                 <td>Number / number provider</td>
-                <td>-</td>
                 <td>The maximum value.</td>
             </tr>
         </tbody>

@@ -26,26 +26,26 @@ A block ID is an object with the following values.
             <tr>
                 <td>`name`</td>
                 <td>String</td>
-                <td>-</td>
+                <td class="dim">required</td>
                 <td>The internal name (ID) of the block, such as `minecraft:stone`. The ID of a
-                  block in the world can be seen ingame by looking at it while the [debug
+                  block in the world can be seen in-game by looking at it while the [debug
                   screen](https://minecraft.wiki/w/Debug_screen) is active. If the block is from the
                   base game, the `minecraft:` prefix is not required.</td>
             </tr>
             <tr>
-                <td>`properties` (optional)</td>
+                <td>`properties`</td>
                 <td>Object</td>
-                <td>(See description)</td>
+                <td class="dim">see description</td>
                 <td>The [block states](https://minecraft.wiki/w/Block_states) of the block,
                   specified as an object in which the keys are the names of the block states. The
-                  block states of a block in the world can be seen ingame by looking at it while the
-                  [debug screen](https://minecraft.wiki/w/Debug_screen) is active.<br /> <br /> If
-                  `properties` is not specified and the block ID is used to generate blocks, the
+                  block states of a block in the world can be seen in-game by looking at it while
+                  the [debug screen](https://minecraft.wiki/w/Debug_screen) is active.<br /> <br />
+                  If `properties` is not specified and the block ID is used to generate blocks, the
                   default block states for the block type are used. If the block ID is used to match
                   existing blocks, block states are ignored while matching blocks.</td>
             </tr>
             <tr>
-                <td>`data-tag` (optional)</td>
+                <td>`data-tag`</td>
                 <td>Object</td>
                 <td>`null`</td>
                 <td>The [NBT data](https://minecraft.wiki/w/NBT_format) of the block, specified as
@@ -53,7 +53,7 @@ A block ID is an object with the following values.
                   entities](https://minecraft.wiki/w/Block_entity_format).</td>
             </tr>
             <tr>
-                <td>`weight` (optional)</td>
+                <td>`weight`</td>
                 <td>Number</td>
                 <td>`100`</td>
                 <td>How likely the block ID is to be selected when it is part of an array of block

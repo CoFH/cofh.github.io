@@ -489,6 +489,11 @@ main:focus {
   white-space: nowrap;
 }
 
+.prose td.dim {
+  color: var(--muted);
+  font-style: italic;
+}
+
 .prose td[rowspan] {
   border-right: 1px solid var(--line);
   background: var(--surface);

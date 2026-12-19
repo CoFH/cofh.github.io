@@ -4,21 +4,20 @@ title: underfluid
 
 **`underfluid`** is one of the [distribution types](index.mdx) provided by [CoFH
 World](../../index.mdx). It distributes features at the bottom of bodies of
-certain types of fluid. It does so by randomly picking X and Z coordinates and
-placing features below the highest fluid block or column of fluid blocks at
-those coordinates, if any.
+certain fluids. It does so by randomly picking X and Z coordinates and placing
+features below the highest fluid block or column of fluid blocks at those
+coordinates, if any.
 
 If there are no fluid blocks at randomly chosen X and Z coordinates, it still
-counts towards the value `cluster-count` of the [feature
+counts towards the `cluster-count` of the [feature
 entry](../feature-format.mdx#features).
 
-When using this distribution type, the feature type
-[`cluster`](../feature-types/cluster.mdx) is used by default, and the value
-`material` of [feature type
-configurations](../feature-format.mdx#feature-type-configuration) is set to
+By default, this distribution type uses the feature type
+[`cluster`](../feature-types/cluster.mdx), with the `material` of [feature type
+configurations](../feature-format.mdx#feature-type-configuration) set to
 [dirt](https://minecraft.wiki/w/Dirt) and [grass
 blocks](https://minecraft.wiki/w/Grass_Block) (and all variations of these
-blocks) by default.
+blocks).
 
 
 Options
@@ -41,21 +40,19 @@ When using this distribution type, the following values must be added to the
             <tr>
                 <td>`fluid`</td>
                 <td>String / array of strings</td>
-                <td>-</td>
-                <td>The type(s) of fluid below which features may be placed. Fluid types are
-                  referred to by their internally registered name, such as `"water"`, `"lava"` and
+                <td class="dim">required</td>
+                <td>The fluid type(s) below which features may be placed. Fluid types are referred
+                  to by their internally registered name, such as `"water"`, `"lava"` and
                   `"pyrotheum"`.</td>
             </tr>
             <tr>
-                <td>`material` (optional)</td>
+                <td>`material`</td>
                 <td>[Block ID](../common-formats/block-id.mdx) / array of block IDs</td>
-                <td>(Same as default `material` value of [feature type
-                  configurations](../feature-format.mdx#feature-type-configuration), described
-                  above)</td>
-                <td>The type(s) of block that may be replaced with features. A feature will only be
+                <td class="dim">as above</td>
+                <td>The block type(s) that may be replaced with features. A feature is only
                   generated at randomly chosen X and Z coordinates if the type of the highest block
                   below a fluid at those coordinates is specified here. Otherwise, the feature is
-                  skipped, but still counts towards the value `cluster-count` of the [feature
+                  skipped, but still counts towards the `cluster-count` of the [feature
                   entry](../feature-format.mdx#features).</td>
             </tr>
         </tbody>

@@ -7,11 +7,10 @@ World](../../index.mdx). It distributes features evenly between a minimum and
 maximum altitude. Most [ores](https://minecraft.wiki/w/Ore) are distributed like
 this.
 
-When using this distribution type, the feature type
-[`cluster`](../feature-types/cluster.mdx) is used by default, and the value
-`material` of [feature type
-configurations](../feature-format.mdx#feature-type-configuration) is set to
-[stone](https://minecraft.wiki/w/Stone) (and all of its variations) by default.
+By default, this distribution type uses the feature type
+[`cluster`](../feature-types/cluster.mdx), with the `material` of [feature type
+configurations](../feature-format.mdx#feature-type-configuration) set to
+[stone](https://minecraft.wiki/w/Stone) (and all of its variations).
 
 
 Options
@@ -26,7 +25,6 @@ When using this distribution type, the following values must be added to the
             <tr>
                 <th>Name</th>
                 <th>Type</th>
-                <th>Default</th>
                 <th>Description</th>
             </tr>
         </thead>
@@ -34,14 +32,12 @@ When using this distribution type, the following values must be added to the
             <tr>
                 <td>`min-height`</td>
                 <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
-                <td>-</td>
                 <td>The minimum altitude to place features at. Evaluated once per chunk.</td>
             </tr>
             <tr>
                 <td>`max-height`</td>
                 <td>Number / [number provider](../common-formats/number-provider.mdx)</td>
-                <td>-</td>
-                <td>The maximum altitude to place features at. Evaulated once per chunk.</td>
+                <td>The maximum altitude to place features at. Evaluated once per chunk.</td>
             </tr>
         </tbody>
     </table>
