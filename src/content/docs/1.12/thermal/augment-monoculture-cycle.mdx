@@ -11,9 +11,9 @@ export const subject = [te.augmentMonocultureCycle];
 
 <PageImage images={[{ item: te.augmentMonocultureCycle }]} />
 
-A **monoculture cycle** [augment](augments.mdx) changes a [phytogenic
-insolator](phytogenic-insolator.mdx) to not consume non-fertilizer inputs,
-simplifying the automation of producing a certain plant.
+A **monoculture cycle** is an [augment](augments.mdx) that lets a [phytogenic
+insolator](phytogenic-insolator.mdx) keep producing the same plant without
+consuming non-fertilizer inputs (like seeds).
 
 
 Obtaining
@@ -34,16 +34,18 @@ that cannot be installed together with other specialization augments.
 ### Effects
 An installed monoculture cycle augment changes a [phytogenic
 insolator](phytogenic-insolator.mdx) so that it does not consume non-fertilizer
-inputs (like seeds). This allows the machine to keep producing the same plant
-using only fertilizer and [water](https://minecraft.wiki/w/Water). The augment
-also provides a 10% chance for the machine to not consume a fertilizer item
-after an operation.
+inputs (like seeds). This lets the machine keep producing the same plant using
+only fertilizer and [water](https://minecraft.wiki/w/Water). The augment also
+provides a 10% chance for the machine to not consume a fertilizer item after an
+operation.
 
 However, the augment also increases the amount of energy required per operation
 by 50%, and decreases the chance of a secondary product that matches the input
 (like seeds) by 100% (subtracted directly from the chance percentage). Other
 secondary products are not affected.
 
-If a monoculture cycle augment is installed together with other augments that
-increase the amount of energy required per operation, their energy increase
-percentages are added together before being applied to the amount of energy.
+A monoculture cycle augment's energy increase adds to those of other augments
+that increase the energy required per operation, rather than multiplying with
+them. For example, a phytogenic insolator with a monoculture cycle augment and
+two [auxiliary reception coils](augment-auxiliary-reception-coil.mdx) requires
+70% more energy per operation (50% + 20%).

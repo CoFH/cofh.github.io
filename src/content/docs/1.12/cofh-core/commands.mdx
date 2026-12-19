@@ -38,7 +38,7 @@ All of CoFH Core's commands must be prefixed with `/cofh` and a space.
       </tr>
       <tr>
         <td>[friend](#friend)</td>
-        <td>Allows management of a player's [friend list](friend-list.mdx).</td>
+        <td>Lets a player manage their [friend list](friend-list.mdx).</td>
         <td>-1</td>
       </tr>
       <tr>
@@ -73,7 +73,7 @@ All of CoFH Core's commands must be prefixed with `/cofh` and a space.
       </tr>
       <tr>
         <td>[countblocks](#countblocks)</td>
-        <td>Displays the amounts of blocks of certain types in an area.</td>
+        <td>Displays how many blocks of certain types are in an area.</td>
         <td>3</td>
       </tr>
       <tr>
@@ -138,9 +138,8 @@ commands.
 ---
 
 ### friend
-Allows management of the command user's [friend list](friend-list.mdx). Can be
-done by either opening the friend list GUI or by adding/removing friends
-directly.
+Lets the command user manage their [friend list](friend-list.mdx), either by
+opening the friend list GUI or by adding/removing friends directly.
 
 ```
 /cofh friend {gui | list | add <player> | remove <player>}
@@ -173,7 +172,7 @@ The following types of information are supported:
 * `name` / `generic`: the name of the item. Can be hovered on in chat to display
   the item's tooltip.
 * `id`: the internal name (ID) of the item.
-* `size` / `amount` / `count`: the amount of items in the stack, if applicable.
+* `size` / `amount` / `count`: the number of items in the stack, if applicable.
 * `metadata` / `damage` / `alt`: the metadata or damage value of the item.
 * `modifiers`: the modifiers of the item (e.g. Attack Damage).
 * `enchants` / `enchant` / `ench`: the enchantments on the item.
@@ -201,10 +200,10 @@ dimension
 : The ID of the dimension to display the TPS rate for.
 
 If no arguments are supplied, the overall tick time and the tick time per
-dimension will be shown. Using `o`, only the overall tick time will be
-displayed. Using `a`, the amount of loaded worlds, chunks, entities and tile
-entities will be shown. Using a dimension ID, the amount of loaded chunks,
-entities and tile entities will be shown for that dimension.
+dimension are shown. Using `o`, only the overall tick time is displayed. Using
+`a`, the number of loaded worlds, chunks, entities and tile entities is shown.
+Using a dimension ID, the number of loaded chunks, entities and tile entities is
+shown for that dimension.
 
 ---
 
@@ -219,7 +218,7 @@ hand.
 
 player
 : The username of the player whose held item is to be enchanted. If unspecified,
-the command user will be the target.
+the command user is the target.
 
 enchantmentID
 : The ID of the enchantment to apply. A list of vanilla enchantment IDs can be
@@ -240,7 +239,7 @@ players.
 
 type
 : The name or part of the name of the entity type to remove from the server. If
-unspecified, all hostile mobs will be removed. Can be set to `*` to remove *all*
+unspecified, all hostile mobs are removed. Can be set to `*` to remove *all*
 loaded entities.
 
 When the given `type` is `item`, only [item
@@ -257,20 +256,20 @@ An advanced teleportation command that allows teleporting to other dimensions.
 ```
 
 player
-: The username of the player to teleport. If unspecified, the command user will
-be teleported.
+: The username of the player to teleport. If unspecified, the command user is
+teleported.
 
 playerTo
 : The username of the player to teleport to.
 
 dimension
 : The ID of the dimension to teleport to. If unspecified when using coordinates,
-the player will be teleported within the dimension they are in.
+the player is teleported within the dimension they are in.
 
 x, y, z
 : The coordinates to teleport to.
 
-If a player is teleported to a dimension without using coordinates, they will be
+If a player is teleported to a dimension without using coordinates, they are
 teleported to the dimension's spawn point.
 
 ---
@@ -319,8 +318,8 @@ It is also possible to match blocks using more generic terms:
 ---
 
 ### countblocks
-Displays the amounts of blocks of certain types in an area. Syntax is very
-similar to `clearblocks`.
+Displays how many blocks of certain types are in an area. Syntax is very similar
+to `clearblocks`.
 
 ```
 /cofh countblocks {<player> <xRadius> <yRadius> <zRadius> | <xStart> <yStart> <zStart> <xEnd> <yEnd> <zEnd>} [block[#meta]] [block[#meta]] ...

@@ -50,8 +50,8 @@ away from the player. A numismatic dynamo can face any direction, and can be
 rotated using a [wrench](../wrenches.mdx).
 
 ### Energy generation
-When [fuel](#fuels) is placed in a numismatic dynamo's fuel slot, it will start
-consuming it to generate [Redstone
+When [fuel](#fuels) is placed in a numismatic dynamo's fuel slot, the dynamo
+starts consuming it to generate [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). Every unit of fuel yields
 a certain amount of energy when consumed.
 
@@ -66,9 +66,9 @@ A basic numismatic dynamo has a maximum power output of 40 RF/t. This can be
 increased by upgrading the dynamo to a higher [tier](#tiers), and by installing
 certain [augments](#augmentation).
 
-When the buffer of an active numismatic dynamo is full, it will keep working at
-its minimum power output, consuming fuel. The energy it generates in this case
-is lost. This can be resolved by installing an [excitation field
+When the buffer of an active numismatic dynamo is full, it keeps working at its
+minimum power output, consuming fuel. The energy it generates in this case is
+lost. This can be resolved by installing an [excitation field
 limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
@@ -85,9 +85,8 @@ A numismatic dynamo ignores
 can be configured to work only when powered or unpowered using the Redstone
 Control tab in the dynamo's GUI.
 
-When a numismatic dynamo is deactivated by a redstone signal and is still
-generating energy from a consumed unit of fuel, it will finish generating energy
-from that unit of fuel first.
+When turned off by redstone, a numismatic dynamo keeps generating energy from
+the unit of fuel it has consumed until it runs out.
 
 ### Security
 A numismatic dynamo can have a [signalum security
@@ -132,7 +131,7 @@ Augmentation
 ------------
 
 A numismatic dynamo can have [augments](augments.mdx) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+certain properties or to change how it works. The number of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic numismatic dynamo
 cannot be augmented.
 

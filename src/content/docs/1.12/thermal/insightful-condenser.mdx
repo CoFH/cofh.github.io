@@ -83,18 +83,15 @@ consumed.
 
 ### Input and output
 Items and fluids can enter and exit an insightful condenser through its sides.
-Every side of an insightful condenser may correspond to its catalyst slot, its
-output tank, or both at the same time.
+Each side may correspond to its catalyst slot, its output tank, or both. The
+Configuration tab in the device's GUI sets which sides correspond to which
+slots/tanks.
 
-An insightful condenser can automatically transfer fluids out of any sides that
-directly correspond to its output tank. This is called auto-output. It can also
-transfer items from adjacent inventories into any sides that directly correspond
-to its catalyst slot. This is called auto-input. Auto-output and auto-input
-occur every 16 ticks (0.8 seconds).
-
-Which sides correspond to which slots/tanks and whether auto-output and
-auto-input are enabled can be configured using the Configuration tab in the
-device's GUI.
+An insightful condenser can push fluids out through any sides that directly
+correspond to its output tank (auto-output), and pull items from adjacent
+inventories in through any sides that directly correspond to its catalyst slot
+(auto-input). Auto-output and auto-input run every 16 ticks (0.8 seconds). Both
+can be toggled in the Configuration tab.
 
 ### Redstone control
 An insightful condenser ignores

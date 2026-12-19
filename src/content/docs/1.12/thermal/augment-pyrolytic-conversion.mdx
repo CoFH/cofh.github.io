@@ -12,8 +12,8 @@ export const subject = [te.augmentPyrolyticConversion, redstoneFurnacePyrolysis]
 
 <PageImage images={[{ item: te.augmentPyrolyticConversion }]} />
 
-A **pyrolytic conversion** [augment](augments.mdx) allows for a [redstone
-furnace](redstone-furnace.mdx) to process various plant-based materials into
+**Pyrolytic conversion** is an [augment](augments.mdx) that makes a [redstone
+furnace](redstone-furnace.mdx) process various plant-based materials into
 [charcoal](https://minecraft.wiki/w/Charcoal), and
 [coal](https://minecraft.wiki/w/Coal) into [coal coke](coal-coke.mdx), with
 [creosote oil](creosote-oil.mdx) as a byproduct.
@@ -40,19 +40,20 @@ furnace](redstone-furnace.mdx)'s recipe set with [its own](#recipes). This
 recipe set consists of processing various plant-based materials into
 [charcoal](https://minecraft.wiki/w/Charcoal), and
 [coal](https://minecraft.wiki/w/Coal) into [coal coke](coal-coke.mdx). The
-redstone furnace also gains the ability to produce [creosote
-oil](creosote-oil.mdx) as a byproduct.
+redstone furnace also produces [creosote oil](creosote-oil.mdx) as a byproduct.
 
 However, an installed pyrolytic conversion augment decreases a redstone
 furnace's maximum power usage by a factor of 10, thereby greatly reducing its
 processing speed. The furnace always runs at this reduced maximum power usage,
 however full its internal buffer is. The augment also increases the amount of
-energy required per operation by 50%. Note that the recipes listed below already
-account for this.
+energy required per operation by 50%. The recipes listed below already account
+for this.
 
-If pyrolytic conversion is installed together with other augments that increase
-the amount of energy required per operation, their energy increase percentages
-are added together before being applied to the amount of energy.
+The energy increase of pyrolytic conversion adds to those of other augments that
+increase the energy required per operation, rather than multiplying with them.
+For example, a redstone furnace with pyrolytic conversion and two [auxiliary
+reception coils](augment-auxiliary-reception-coil.mdx) requires 70% more energy
+per operation (50% + 20%).
 
 
 Recipes

@@ -11,7 +11,7 @@ export const subject = [te.augmentReagentRecovery];
 
 <PageImage images={[{ item: te.augmentReagentRecovery }]} />
 
-A **reagent recovery** [augment](augments.mdx) provides a chance for an
+**Reagent recovery** is an [augment](augments.mdx) that provides a chance for an
 [alchemical imbuer](alchemical-imbuer.mdx) to not consume reagents
 ([brewing](https://minecraft.wiki/w/Brewing) ingredients).
 
@@ -40,7 +40,7 @@ However, they also increase the amount of energy required per operation.
 <div class="table-scroll">
   <table>
     <thead>
-      <tr><th>Installed amount</th><th>Reagent reuse chance</th><th>Energy increase</th></tr>
+      <tr><th>Number installed</th><th>Reagent reuse chance</th><th>Energy increase</th></tr>
     </thead>
     <tbody>
       <tr><td>1</td><td>15%</td><td>+ 15%</td></tr>
@@ -56,6 +56,8 @@ However, they also increase the amount of energy required per operation.
   </table>
 </div>
 
-If reagent recovery augments are installed together with other augments that
-increase the amount of energy required per operation, their energy increase
-percentages are added together before being applied to the amount of energy.
+The energy increases of reagent recovery augments add to those of other augments
+that increase the energy required per operation, rather than multiplying with
+them. For example, an alchemical imbuer with two reagent recovery augments and
+two [auxiliary reception coils](augment-auxiliary-reception-coil.mdx) requires
+50% more energy per operation (30% + 20%).

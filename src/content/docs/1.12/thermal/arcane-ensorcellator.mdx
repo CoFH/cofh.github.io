@@ -21,7 +21,7 @@ export const subject = [te.arcaneEnsorcellator];
 
 An **arcane ensorcellator** (internally: **enchanter**) is a
 [machine](machines.mdx) that enchants [books](https://minecraft.wiki/w/Book) and
-other arcana. It is capable of producing specific [enchanted
+other arcana. It can produce specific [enchanted
 books](https://minecraft.wiki/w/Enchanted_Book).
 
 
@@ -51,17 +51,20 @@ four cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Processing
 An arcane ensorcellator has two input slots and an input tank. When combinations
-of items and fluids are inserted in the slots and the tank, the machine will
-start consuming [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf)
-to process them. Every item/fluid combination requires a certain amount of
-energy to process. When enough energy has been consumed for an item/fluid
-combination, the input is consumed and the output is placed in the output slot.
+of items are placed in these slots and the tank is filled with [essence of
+knowledge](essence-of-knowledge.mdx), the machine starts consuming [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to process the items. Every
+item combination requires a certain amount of energy to process. When enough
+energy has been consumed for an item combination, the input is consumed and the
+output is placed in the output slot.
 
-The speed at which an arcane ensorcellator processes items and fluids depends on
-how much energy it uses per tick. It stores the energy it receives in an
-internal buffer, and the fuller the buffer, the more it uses, up to its maximum
-power usage. When its power supply cannot keep up, it slows down, using energy
-only as fast as it receives it.
+One of an arcane ensorcellator's input slots can be locked to only accept arcana
+([books](https://minecraft.wiki/w/Book)). It is locked by default.
+
+An arcane ensorcellator's speed depends on how much energy it uses per tick. It
+stores the energy it receives in an internal buffer, and the fuller the buffer,
+the more it uses, up to its maximum power usage. When its power supply cannot
+keep up, it slows down, using energy only as fast as it receives it.
 
 A basic arcane ensorcellator has a maximum power usage of 20 RF/t. This can be
 increased by upgrading the machine to a higher [tier](#tiers), and by installing
@@ -69,26 +72,19 @@ certain [augments](#augmentation).
 
 ### Input and output
 Items and fluids can enter and exit an arcane ensorcellator through its sides.
-Every side of an arcane ensorcellator may correspond to one of its input slots,
-its input tank, its output slot, or certain slots/tanks at the same time.
+Each side may correspond to one of its input slots, its input tank, its output
+slot, or a combination of them. The Configuration tab in the machine's GUI sets
+which sides correspond to which slots/tanks.
 
-An arcane ensorcellator can automatically transfer items out of any sides that
-directly correspond to one of its output slots. This is called auto-output. It
-can also transfer items from adjacent inventories into any sides that directly
-correspond to one of its input slots. This is called auto-input. Auto-output and
-auto-input occur whenever the machine finishes processing an item, or every 32
-ticks (1.6 seconds) if the machine is inactive.
+An arcane ensorcellator can push items out through any sides that directly
+correspond to its output slot (auto-output), and pull items from adjacent
+inventories in through any sides that directly correspond to one of its input
+slots (auto-input). Auto-output and auto-input run whenever the machine finishes
+processing an item, or every 32 ticks (1.6 seconds) if the machine is inactive.
+Both can be toggled in the Configuration tab.
 
-A basic arcane ensorcellator can automatically transfer up to 16 items at a
-time. This amount can be increased by upgrading the machine to a higher
-[tier](#tiers).
-
-Which sides correspond to which slots/tanks and whether auto-output and
-auto-input are enabled can be configured using the Configuration tab in the
-machine's GUI.
-
-One of an arcane ensorcellator's input slots can be locked to only accept arcana
-([books](https://minecraft.wiki/w/Book)). It is locked by default.
+A basic arcane ensorcellator can auto-transfer up to 16 items at a time. This
+amount can be increased by upgrading the machine to a higher [tier](#tiers).
 
 [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) can enter an
 arcane ensorcellator through any side. It can also draw energy from items such
@@ -168,7 +164,7 @@ Augmentation
 ------------
 
 An arcane ensorcellator can have [augments](augments.mdx) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+certain properties or to change how it works. The number of augments that can be
 installed depends on the machine's [tier](#tiers). A basic arcane ensorcellator
 cannot be augmented.
 

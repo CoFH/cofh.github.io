@@ -12,8 +12,8 @@ export const subject = [te.augmentFluxAnodizers];
 
 <PageImage images={[{ item: te.augmentFluxAnodizers }]} />
 
-A **flux anodizers** [augment](augments.mdx) allows for a [redstone
-furnace](redstone-furnace.mdx) to process ores more efficiently.
+**Flux anodizers** is an [augment](augments.mdx) that lets a [redstone
+furnace](redstone-furnace.mdx) process ores more efficiently.
 
 
 Obtaining
@@ -40,9 +40,11 @@ However, a redstone furnace with flux anodizers installed cannot process
 anything other than ores, and the amount of energy required per operation is
 increased by 50%.
 
-If flux anodizers are installed together with other augments that increase the
-amount of energy required per operation, their energy increase percentages are
-added together before being applied to the amount of energy.
+The energy increase of flux anodizers adds to those of other augments that
+increase the energy required per operation, rather than multiplying with them.
+For example, a redstone furnace with flux anodizers and two [auxiliary reception
+coils](augment-auxiliary-reception-coil.mdx) requires 70% more energy per
+operation (50% + 20%).
 
 
 See also

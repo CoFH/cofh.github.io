@@ -51,37 +51,34 @@ An igneous extruder can be configured to mix a certain pair of fluids into a
 certain item following one of its available [recipes](#recipes).
 
 When an igneous extruder's input tanks are filled with at least 1,000 mB of the
-fluids corresponding to the configured recipe, the machine will start consuming
+fluids corresponding to the configured recipe, the machine starts consuming
 [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to produce the
 recipe's output item. Every produced item requires certain amounts of energy and
 the two fluids. When enough energy has been consumed for an item, the input is
 consumed and the output is placed in the output slot.
 
-The speed at which an igneous extruder produces items depends on how much energy
-it uses per tick. It stores the energy it receives in an internal buffer, and
-the fuller the buffer, the more it uses, up to its maximum power usage. When its
-power supply cannot keep up, it slows down, using energy only as fast as it
-receives it.
+An igneous extruder's speed depends on how much energy it uses per tick. It
+stores the energy it receives in an internal buffer, and the fuller the buffer,
+the more it uses, up to its maximum power usage. When its power supply cannot
+keep up, it slows down, using energy only as fast as it receives it.
 
 A basic igneous extruder has a maximum power usage of 20 RF/t. This can be
 increased by upgrading the machine to a higher [tier](#tiers), and by installing
 certain [augments](#augmentation).
 
 ### Input and output
-Fluids and items can enter and exit an igneous extruder through its sides. Every
-side of an igneous extruder may correspond to its input tanks, its output slot,
-or both at the same time.
+Fluids and items can enter and exit an igneous extruder through its sides. Each
+side may correspond to its input tanks, its output slot, or both. The
+Configuration tab in the machine's GUI sets which sides correspond to which
+tanks/slots.
 
-An igneous extruder can automatically transfer items out of any sides that
-directly correspond to its output slot. This is called auto-output, and occurs
-whenever the machine finishes processing an item, or every 32 ticks (1.6
-seconds) if the machine is inactive.
+An igneous extruder can push items out through any sides that directly
+correspond to its output slot (auto-output). Auto-output runs whenever the
+machine finishes processing an item, or every 32 ticks (1.6 seconds) if the
+machine is inactive. It can be toggled in the Configuration tab.
 
-A basic igneous extruder can automatically output up to 16 items at a time. This
-amount can be increased by upgrading the machine to a higher [tier](#tiers).
-
-Which sides correspond to which tanks/slots and whether auto-output is enabled
-can be configured using the Configuration tab in the machine's GUI.
+A basic igneous extruder can auto-output up to 16 items at a time. This amount
+can be increased by upgrading the machine to a higher [tier](#tiers).
 
 [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) can enter an
 igneous extruder through any side. It can also draw energy from items such as a
@@ -161,7 +158,7 @@ Augmentation
 ------------
 
 An igneous extruder can have [augments](augments.mdx) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+certain properties or to change how it works. The number of augments that can be
 installed depends on the machine's [tier](#tiers). A basic igneous extruder
 cannot be augmented.
 

@@ -47,7 +47,7 @@ multiplier = 100 / secondaryChance
 <div class="table-scroll">
   <table>
     <thead>
-      <tr><th>Installed amount</th><th>Chance multiplier</th><th>Energy increase</th></tr>
+      <tr><th>Number installed</th><th>Chance multiplier</th><th>Energy increase</th></tr>
     </thead>
     <tbody>
       <tr><td>1</td><td>× 1.18</td><td>+ 10%</td></tr>
@@ -67,6 +67,8 @@ For example, if a machine is processing something that has a 35% chance of
 producing a secondary product, and two auxiliary sieves are installed, the
 chance percentage is multiplied by 1.43, raising it to 50%.
 
-If auxiliary sieves are installed together with other augments that increase the
-amount of energy required per operation, their energy increase percentages are
-added together before being applied to the amount of energy.
+The energy increases of auxiliary sieves add to those of other augments that
+increase the energy required per operation, rather than multiplying with them.
+For example, a pulverizer with two auxiliary sieves and a [tectonic
+initiator](augment-tectonic-initiator.mdx) requires 70% more energy per
+operation (20% + 50%).

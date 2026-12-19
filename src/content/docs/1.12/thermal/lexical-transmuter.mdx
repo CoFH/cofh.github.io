@@ -38,28 +38,25 @@ When placed, a lexical transmuter faces the player. It can face any of the four
 cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Operation
-A lexical transmuter allows users to configure a list of preferred items to
-convert equivalent items into.
+A lexical transmuter lets users configure a list of preferred items to convert
+equivalent items into.
 
 When an active lexical transmuter receives items for which preferred equivalent
 items are configured, it converts the items into the preferred equivalents. The
 device attempts to convert items every 16 ticks (0.8 seconds).
 
 ### Input and output
-Items can enter and exit a lexical transmuter through its sides. Every side of
-the device may correspond to its input slot, its output slot, or both at the
-same time.
+Items can enter and exit a lexical transmuter through its sides. Each side may
+correspond to its input slot, its output slot, or both. The Configuration tab in
+the device's GUI sets which sides correspond to which slots.
 
-A lexical transmuter can automatically transfer items out of any sides that
-directly correspond to its output slot. This is called auto-output. It can also
-transfer items from adjacent inventories into any sides that directly correspond
-to its input slot. This is called auto-input. Auto-output and auto-input occur
-every 16 ticks (0.8 seconds). Auto-output occurs after items are converted, and
-auto-input occurs right before items are converted. The device can automatically
-transfer up to 64 items at a time.
-
-Which sides correspond to which slots and whether auto-output and auto-input are
-enabled can be configured using the Configuration tab in the device's GUI.
+A lexical transmuter can push items out through any sides that directly
+correspond to its output slot (auto-output), and pull items from adjacent
+inventories in through any sides that directly correspond to its input slot
+(auto-input). Auto-output and auto-input run every 16 ticks (0.8 seconds):
+auto-input right before items are converted, and auto-output right after. Both
+can be toggled in the Configuration tab. The device can auto-transfer up to 64
+items at a time.
 
 ### Redstone control
 A lexical transmuter ignores

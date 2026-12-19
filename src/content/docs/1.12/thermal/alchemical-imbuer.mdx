@@ -51,42 +51,38 @@ cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 When an alchemical imbuer's input tank is filled with
 [water](https://minecraft.wiki/w/Water) or a [potion](potion-fluid.mdx) and a
 reagent ([brewing](https://minecraft.wiki/w/Brewing) ingredient) is placed in
-its input slot, the machine will start consuming [Redstone
+its input slot, the machine starts consuming [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) to brew the corresponding
 potion. Each batch of fluid requires a certain amount of energy to brew. When
 enough energy has been consumed for a batch, the input is consumed and the
 resulting potion is placed in the output tank.
 
-The speed at which an alchemical imbuer brews potions depends on how much energy
-it uses per tick. It stores the energy it receives in an internal buffer, and
-the fuller the buffer, the more it uses, up to its maximum power usage. When its
-power supply cannot keep up, it slows down, using energy only as fast as it
-receives it.
+An alchemical imbuer's speed depends on how much energy it uses per tick. It
+stores the energy it receives in an internal buffer, and the fuller the buffer,
+the more it uses, up to its maximum power usage. When its power supply cannot
+keep up, it slows down, using energy only as fast as it receives it.
 
 A basic alchemical imbuer has a maximum power usage of 20 RF/t. This can be
 increased by upgrading the machine to a higher [tier](#tiers), and by installing
 certain [augments](#augmentation).
 
 ### Input and output
-Fluids and items can enter and exit an alchemical imbuer through its sides.
-Every side of an alchemical imbuer may correspond to its input tank, its input
-slot, its output tank, or certain tanks/slots at the same time.
+Fluids and items can enter and exit an alchemical imbuer through its sides. Each
+side may correspond to its input tank, its input slot, its output tank, or a
+combination of them. The Configuration tab in the machine's GUI sets which sides
+correspond to which tanks/slots.
 
-An alchemical imbuer can automaticaly transfer fluids out of any sides that
-directly correspond to its output tank. This is called auto-output. The machine
-can also transfer items from adjacent inventories into any sides that directly
-correspond to its input slot. This is called auto-input. Auto-output and
-auto-input occur whenever the machine finishes brewing a potion. Auto-output
-also occurs every 4 ticks (0.2 seconds). Auto-input also occurs every 32 ticks
-(1.6 seconds) if the machine is inactive.
+An alchemical imbuer can push fluids out through any sides that directly
+correspond to its output tank (auto-output), and pull items from adjacent
+inventories in through any sides that directly correspond to its input slot
+(auto-input). Auto-output and auto-input run whenever the machine finishes
+brewing a potion, or every 32 ticks (1.6 seconds) if the machine is inactive.
+Auto-output also runs every 4 ticks (0.2 seconds). Both can be toggled in the
+Configuration tab.
 
-A basic alchemical imbuer can automatically transfer up to 1,000 mB of fluid and
-up to 16 items at a time. These amounts can be increased by upgrading the
-machine to a higher [tier](#tiers).
-
-Which sides correspond to which tanks/slots and whether auto-output and
-auto-input are enabled can be configured using the Configuration tab in the
-machine's GUI.
+A basic alchemical imbuer can auto-transfer up to 1,000 mB of fluid and up to 16
+items at a time. These amounts can be increased by upgrading the machine to a
+higher [tier](#tiers).
 
 [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) can enter an
 alchemical imbuer through any side. It can also draw energy from items such as a
@@ -172,7 +168,7 @@ Augmentation
 ------------
 
 An alchemical imbuer can have [augments](augments.mdx) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+certain properties or to change how it works. The number of augments that can be
 installed depends on the machine's [tier](#tiers). A basic alchemical imbuer
 cannot be augmented.
 

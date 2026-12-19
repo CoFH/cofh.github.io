@@ -38,30 +38,27 @@ When placed, a creature encaptulator faces the player. It can face any of the
 four cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Operation
-When empty [morbs](morb.mdx) are supplied to a creature encaptulator, it will
-begin using them to capture [mobs](https://minecraft.wiki/w/Mob) in a 11x11x11
-area. The device attempts to capture mobs every 32 ticks (1.6 seconds), or
-directly after it is activated by a [redstone signal](#redstone-control). It
-captures up to 4 mobs at a time.
+When empty [morbs](morb.mdx) are supplied to a creature encaptulator, it begins
+using them to capture [mobs](https://minecraft.wiki/w/Mob) in a 11x11x11 area.
+The device attempts to capture mobs every 32 ticks (1.6 seconds), or directly
+after it is activated by a [redstone signal](#redstone-control). It captures up
+to 4 mobs at a time.
 
 A creature encaptulator can be configured to only capture hostile or passive
 mobs. It never captures tamed mobs, mobs that are being ridden or mobs that are
 riding other mobs.
 
 ### Input and output
-Items can enter and exit a creature encaptulator through its sides. Every side
-of the device may correspond to its input slot, its output slots, or both at the
-same time.
+Items can enter and exit a creature encaptulator through its sides. Each side
+may correspond to its input slot, its output slots, or both. The Configuration
+tab in the device's GUI sets which sides correspond to which slots.
 
-A creature encaptulator can automatically transfer items out of any sides that
-directly correspond to its output slots. This is called auto-output. It can also
-transfer items from adjacent inventories into any sides that directly correspond
-to its input slot. This is called auto-input. Auto-output and auto-input occur
-every 32 ticks (1.6 seconds), right before mobs are captured. The device can
-automatically transfer up to 16 items at a time.
-
-Which sides correspond to which slots and whether auto-output and auto-input are
-enabled can be configured using the Configuration tab in the device's GUI.
+A creature encaptulator can push items out through any sides that directly
+correspond to its output slots (auto-output), and pull items from adjacent
+inventories in through any sides that directly correspond to its input slot
+(auto-input). Auto-output and auto-input run every 32 ticks (1.6 seconds), right
+before mobs are captured. Both can be toggled in the Configuration tab. The
+device can auto-transfer up to 16 items at a time.
 
 ### Redstone control
 A creature encaptulator ignores

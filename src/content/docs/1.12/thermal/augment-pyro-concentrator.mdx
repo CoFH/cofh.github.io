@@ -12,8 +12,8 @@ export const subject = [te.augmentPyroConcentrator];
 
 <PageImage images={[{ item: te.augmentPyroConcentrator }]} />
 
-A **pyro-concentrator** is an [augment](augments.mdx) that allows for an
-[induction smelter](induction-smelter.mdx) to process
+A **pyro-concentrator** is an [augment](augments.mdx) that lets an [induction
+smelter](induction-smelter.mdx) process
 [ores](induction-smelter.mdx#ore-processing) more efficiently using [blazing
 pyrotheum](blazing-pyrotheum.mdx).
 
@@ -69,9 +69,11 @@ multiplier = 100 / modifiedChance
   </table>
 </div>
 
-If a pyro-concentrator is installed together with other augments that increase
-the amount of energy required per operation, their energy increase percentages
-are added together before being applied to the amount of energy.
+A pyro-concentrator's energy increase adds to those of other augments that
+increase the energy required per operation, rather than multiplying with them.
+For example, an induction smelter with a pyro-concentrator and two [auxiliary
+reception coils](augment-auxiliary-reception-coil.mdx) requires 70% more energy
+per operation (50% + 20%).
 
 
 See also

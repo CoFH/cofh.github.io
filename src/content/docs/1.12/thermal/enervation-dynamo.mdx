@@ -47,7 +47,7 @@ rotated using a [wrench](../wrenches.mdx).
 
 ### Energy generation
 When [fuel](/src/content/faq.mdx#what-is-redstone-flux-rf) is placed in an
-enervation dynamo's fuel slot, the dynamo will start extracting energy from it.
+enervation dynamo's fuel slot, the dynamo starts extracting energy from it.
 Every unit of fuel yields a certain amount of energy when consumed. Items that
 hold energy are not consumed, only drained.
 
@@ -61,9 +61,9 @@ A basic enervation dynamo has a maximum power output of 40 RF/t. This can be
 increased by upgrading the dynamo to a higher [tier](#tiers), and by installing
 certain [augments](#augmentation).
 
-When the buffer of an active enervation dynamo is full, it will keep working at
-its minimum power output, using up its fuel. The energy it extracts in this case
-is lost. This can be resolved by installing an [excitation field
+When the buffer of an active enervation dynamo is full, it keeps working at its
+minimum power output, using up its fuel. The energy it extracts in this case is
+lost. This can be resolved by installing an [excitation field
 limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
@@ -80,9 +80,8 @@ An enervation dynamo ignores
 can be configured to work only when powered or unpowered using the Redstone
 Control tab in the dynamo's GUI.
 
-When an enervation dynamo is deactivated by a redstone signal and is still
-generating energy from a consumed unit of fuel, it will finish generating energy
-from that unit of fuel first.
+When turned off by redstone, an enervation dynamo keeps generating energy from
+the unit of fuel it has consumed until it runs out.
 
 ### Security
 An enervation dynamo can have a [signalum security
@@ -127,7 +126,7 @@ Augmentation
 ------------
 
 An enervation dynamo can have [augments](augments.mdx) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+certain properties or to change how it works. The number of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic enervation dynamo
 cannot be augmented.
 

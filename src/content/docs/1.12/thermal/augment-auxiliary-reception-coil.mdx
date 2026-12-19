@@ -39,7 +39,7 @@ increase the amount of energy required per operation.
 <div class="table-scroll">
   <table>
     <thead>
-      <tr><th>Installed amount</th><th>Max. power usage multiplier</th><th>Energy increase</th></tr>
+      <tr><th>Number installed</th><th>Max. power usage multiplier</th><th>Energy increase</th></tr>
     </thead>
     <tbody>
       <tr><td>1</td><td>× 2</td><td>+ 10%</td></tr>
@@ -55,6 +55,8 @@ increase the amount of energy required per operation.
   </table>
 </div>
 
-If auxiliary reception coils are installed together with other augments that
-increase the amount of energy required per operation, their energy increase
-percentages are added together before being applied to the amount of energy.
+The energy increases of auxiliary reception coils add to those of other augments
+that increase the energy required per operation, rather than multiplying with
+them. For example, a redstone furnace with two auxiliary reception coils and
+[flux anodizers](augment-flux-anodizers.mdx) requires 70% more energy per
+operation (20% + 50%).

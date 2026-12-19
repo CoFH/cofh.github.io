@@ -59,7 +59,7 @@ export default defineModList([
             slug: 'thermal-dynamics',
             title: 'Thermal Dynamics',
             shortTitle: 'Dynamics',
-            summary: 'Ducts for moving energy, fluids and items.',
+            summary: 'Ducts for moving energy and fluids.',
             requires: ['thermal-foundation'],
             docs: 'wip',
             links: {
@@ -87,7 +87,7 @@ export default defineModList([
             slug: 'thermal-innovation',
             title: 'Thermal Innovation',
             shortTitle: 'Innovation',
-            summary: 'Powered tools and gadgets.',
+            summary: 'Powered tools, gadgets, explosives and armor.',
             requires: ['thermal-foundation'],
             docs: 'wip',
             links: {
@@ -145,7 +145,7 @@ export default defineModList([
           {
             slug: 'archers-paradox',
             title: "Archer's Paradox",
-            summary: 'Adds a bunch of new arrows.',
+            summary: 'New arrow types with special effects.',
             requires: ['cofh-core'],
             docs: 'wip',
             links: {
@@ -158,7 +158,7 @@ export default defineModList([
           {
             slug: 'ensorcellation',
             title: 'Ensorcellation',
-            summary: 'Adds a bunch of new enchantments.',
+            summary: 'New enchantments and improved vanilla ones.',
             requires: ['cofh-core'],
             docs: 'wip',
             links: {
@@ -171,7 +171,7 @@ export default defineModList([
           {
             slug: 'tools-complement',
             title: "Tool's Complement",
-            summary: 'Tools and armor for most standard metals.',
+            summary: 'Tools and armor for common metals, plus new tool types.',
             requires: ['cofh-core'],
             docs: 'wip',
             links: {
@@ -305,7 +305,7 @@ export default defineModList([
             slug: 'thermal-dynamics',
             title: 'Thermal Dynamics',
             shortTitle: 'Dynamics',
-            summary: 'Ducts for moving energy, fluids and items.',
+            summary: 'Ducts for moving energy and fluids.',
             requires: ['thermal-foundation'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-dynamics',
@@ -331,7 +331,7 @@ export default defineModList([
             slug: 'thermal-innovation',
             title: 'Thermal Innovation',
             shortTitle: 'Innovation',
-            summary: 'Powered tools and gadgets.',
+            summary: 'Powered tools, gadgets, explosives and armor.',
             requires: ['thermal-foundation'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-innovation',
@@ -385,7 +385,7 @@ export default defineModList([
           {
             slug: 'archers-paradox',
             title: "Archer's Paradox",
-            summary: 'Adds a bunch of new arrows.',
+            summary: 'New arrow types with special effects.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/archers-paradox',
@@ -397,7 +397,7 @@ export default defineModList([
           {
             slug: 'ensorcellation',
             title: 'Ensorcellation',
-            summary: 'Adds a bunch of new enchantments.',
+            summary: 'New enchantments and improved vanilla ones.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/ensorcellation',
@@ -409,7 +409,7 @@ export default defineModList([
           {
             slug: 'tools-complement',
             title: "Tool's Complement",
-            summary: 'Tools and armor for most standard metals.',
+            summary: 'Tools and armor for common metals, plus new tool types.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/tools-complement',
@@ -541,7 +541,7 @@ export default defineModList([
             slug: 'thermal-dynamics',
             title: 'Thermal Dynamics',
             shortTitle: 'Dynamics',
-            summary: 'Ducts for moving energy, fluids and items.',
+            summary: 'Ducts for moving energy and fluids.',
             requires: ['thermal-foundation'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-dynamics',
@@ -567,7 +567,7 @@ export default defineModList([
             slug: 'thermal-innovation',
             title: 'Thermal Innovation',
             shortTitle: 'Innovation',
-            summary: 'Powered tools and gadgets.',
+            summary: 'Powered tools, gadgets, explosives and armor.',
             requires: ['thermal-foundation'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-innovation',
@@ -622,7 +622,7 @@ export default defineModList([
           {
             slug: 'archers-paradox',
             title: "Archer's Paradox",
-            summary: 'Adds a bunch of new arrows.',
+            summary: 'New arrow types with special effects.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/archers-paradox',
@@ -634,7 +634,7 @@ export default defineModList([
           {
             slug: 'ensorcellation',
             title: 'Ensorcellation',
-            summary: 'Adds a bunch of new enchantments.',
+            summary: 'New enchantments and improved vanilla ones.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/ensorcellation',
@@ -646,7 +646,7 @@ export default defineModList([
           {
             slug: 'tools-complement',
             title: "Tool's Complement",
-            summary: 'Tools and armor for most standard metals.',
+            summary: 'Tools and armor for common metals, plus new tool types.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/tools-complement',
@@ -795,7 +795,7 @@ export default defineModList([
             slug: 'thermal-innovation',
             title: 'Thermal Innovation',
             shortTitle: 'Innovation',
-            summary: 'Powered tools and gadgets.',
+            summary: 'Powered tools, gadgets, explosives and armor.',
             requires: ['thermal-foundation'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-innovation',
@@ -836,7 +836,7 @@ export default defineModList([
           {
             slug: 'archers-paradox',
             title: "Archer's Paradox",
-            summary: 'Adds a bunch of new arrows.',
+            summary: 'New arrow types with special effects.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/archers-paradox',
@@ -847,7 +847,7 @@ export default defineModList([
           {
             slug: 'ensorcellation',
             title: 'Ensorcellation',
-            summary: 'Adds a bunch of new enchantments.',
+            summary: 'New enchantments and improved vanilla ones.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/ensorcellation',
@@ -858,7 +858,7 @@ export default defineModList([
           {
             slug: 'tools-complement',
             title: "Tool's Complement",
-            summary: 'Tools and armor for most standard metals.',
+            summary: 'Tools and armor for common metals, plus new tool types.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/tools-complement',
@@ -942,7 +942,7 @@ export default defineModList([
             slug: 'thermal-expansion',
             title: 'Thermal Expansion',
             shortTitle: 'Expansion',
-            summary: 'The original Thermal mod: machines, dynamos and storage.',
+            summary: 'The original Thermal mod: machines and dynamos.',
             requires: ['thermal-foundation'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-expansion',
@@ -964,7 +964,7 @@ export default defineModList([
             slug: 'thermal-innovation',
             title: 'Thermal Innovation',
             shortTitle: 'Innovation',
-            summary: 'Powered tools and gadgets.',
+            summary: 'Powered tools, gadgets, explosives and armor.',
             requires: ['thermal-foundation'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-innovation',
@@ -990,7 +990,7 @@ export default defineModList([
           {
             slug: 'archers-paradox',
             title: "Archer's Paradox",
-            summary: 'Adds a bunch of new arrows.',
+            summary: 'New arrow types with special effects.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/archers-paradox',
@@ -999,7 +999,7 @@ export default defineModList([
           {
             slug: 'ensorcellation',
             title: 'Ensorcellation',
-            summary: 'Adds a bunch of new enchantments.',
+            summary: 'New enchantments and improved vanilla ones.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/ensorcellation',
@@ -1041,7 +1041,7 @@ export default defineModList([
           {
             slug: 'ensorcellation',
             title: 'Ensorcellation',
-            summary: 'Adds a bunch of new enchantments.',
+            summary: 'New enchantments and improved vanilla ones.',
             requires: ['cofh-core'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/ensorcellation',
@@ -1134,7 +1134,7 @@ export default defineModList([
             slug: 'thermal-dynamics',
             title: 'Thermal Dynamics',
             shortTitle: 'Dynamics',
-            summary: 'Ducts for moving energy, fluids and items.',
+            summary: 'Ducts for moving energy, fluids, items and players.',
             requires: ['thermal-foundation', 'codechicken-lib'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-dynamics',
@@ -1146,7 +1146,7 @@ export default defineModList([
             slug: 'thermal-cultivation',
             title: 'Thermal Cultivation',
             shortTitle: 'Cultivation',
-            summary: 'Crops, farming and food.',
+            summary: 'Watering cans for farming.',
             requires: ['thermal-foundation'],
             links: {
               curseforge: 'https://www.curseforge.com/minecraft/mc-mods/thermal-cultivation',

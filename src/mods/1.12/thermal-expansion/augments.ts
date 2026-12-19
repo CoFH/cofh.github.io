@@ -155,7 +155,7 @@ export default {
     name: 'Pattern Validation',
     item: te.augmentPatternValidation,
     description:
-      'Auto-input can be enabled, with two input slots designated for each crafting slot.',
+      'Two input slots are designated for each crafting slot, and auto-input can be enabled.',
   },
   machineCrafterTank: {
     name: 'Fluidic Fabrication',

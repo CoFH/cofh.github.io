@@ -11,7 +11,7 @@ export const subject = [te.augmentNutrientRecovery];
 
 <PageImage images={[{ item: te.augmentNutrientRecovery }]} />
 
-A **nutrient recovery** [augment](augments.mdx) provides a chance for a
+**Nutrient recovery** is an [augment](augments.mdx) that provides a chance for a
 [phytogenic insolator](phytogenic-insolator.mdx) to not consume fertilizer
 ([Phyto-Gro](phyto-gro.mdx)).
 
@@ -40,7 +40,7 @@ operation.
 <div class="table-scroll">
   <table>
     <thead>
-      <tr><th>Installed amount</th><th>Fertilizer reuse chance</th><th>Energy increase</th></tr>
+      <tr><th>Number installed</th><th>Fertilizer reuse chance</th><th>Energy increase</th></tr>
     </thead>
     <tbody>
       <tr><td>1</td><td>20%</td><td>+ 15%</td></tr>
@@ -56,6 +56,9 @@ operation.
   </table>
 </div>
 
-If nutrient recovery augments are installed together with other augments that
-increase the amount of energy required per operation, their energy increase
-percentages are added together before being applied to the amount of energy.
+The energy increases of nutrient recovery augments add to those of other
+augments that increase the energy required per operation, rather than
+multiplying with them. For example, a phytogenic insolator with two nutrient
+recovery augments and two [auxiliary reception
+coils](augment-auxiliary-reception-coil.mdx) requires 50% more energy per
+operation (30% + 20%).

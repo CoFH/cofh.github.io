@@ -14,8 +14,8 @@ export const subject = [te.augmentLapidaryCalibration];
 
 <PageImage images={[{ item: te.augmentLapidaryCalibration }]} />
 
-A **lapidary calibration** [augment](augments.mdx) allows for a [numismatic
-dynamo](numismatic-dynamo.mdx) to use various [gemstones](#fuels) as fuel, and
+**Lapidary calibration** is an [augment](augments.mdx) that lets a [numismatic
+dynamo](numismatic-dynamo.mdx) use various [gemstones](#fuels) as fuel, and
 increases the amount of [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) it generates.
 
@@ -36,17 +36,18 @@ A lapidary calibration augment can be installed in the Augmentation tab in a
 cannot be installed together with other specialization augments.
 
 ### Effects
-An installed lapidary calibration augment allows for a [numismatic
-dynamo](numismatic-dynamo.mdx) to use various [gemstones](#fuels) as fuel. It
-also quintuples the dynamo's maximum power output, and increases the amount of
+An installed lapidary calibration augment lets a [numismatic
+dynamo](numismatic-dynamo.mdx) use various [gemstones](#fuels) as fuel. It also
+quintuples the dynamo's maximum power output, and increases the amount of
 [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) it generates from
-each unit of fuel by 25%. However, the dynamo can only generate energy using
+each unit of fuel by 25%. However, the dynamo can only generate energy from
 gemstones.
 
-If a lapidary calibration augment is installed together with other augments that
-affect the amount of energy generated from each unit of fuel, their energy
-increase/decrease percentages are added together before being applied to the
-amount of energy.
+The energy increase of lapidary calibration adds to those of other augments that
+change the energy generated per unit of fuel, rather than multiplying with them.
+For example, a numismatic dynamo with lapidary calibration and two [fuel
+catalyzers](augment-fuel-catalyzer.mdx) generates 55% more energy per unit of
+fuel (25% + 30%).
 
 
 Fuels

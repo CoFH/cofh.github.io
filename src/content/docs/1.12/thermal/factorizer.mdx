@@ -47,20 +47,17 @@ A factorizer attempts to combine a batch of 9 items or split an item every 16
 ticks (0.8 seconds).
 
 ### Input and output
-Items can enter and exit a factorizer through its sides. Every side of the
-device may correspond to its input slot, its output slot, or both at the same
-time.
+Items can enter and exit a factorizer through its sides. Each side may
+correspond to its input slot, its output slot, or both. The Configuration tab in
+the device's GUI sets which sides correspond to which slots.
 
-A factorizer can automatically transfer items out of any sides that directly
-correspond to its output slot. This is called auto-output. It can also transfer
-items from adjacent inventories into any sides that directly correspond to its
-input slot. This is called auto-input. Auto-output and auto-input occur every 16
-ticks (0.8 seconds). Auto-output occurs after items are combined or split, and
-auto-input occurs right before items are combined or split. The device can
-automatically transfer up to 64 items at a time.
-
-Which sides correspond to which slots and whether auto-output and auto-input are
-enabled can be configured using the Configuration tab in the device's GUI.
+A factorizer can push items out through any sides that directly correspond to
+its output slot (auto-output), and pull items from adjacent inventories in
+through any sides that directly correspond to its input slot (auto-input).
+Auto-output and auto-input run every 16 ticks (0.8 seconds): auto-input right
+before items are combined or split, and auto-output right after. Both can be
+toggled in the Configuration tab. The device can auto-transfer up to 64 items at
+a time.
 
 ### Redstone control
 A factorizer ignores [redstone](https://minecraft.wiki/w/Redstone_mechanics)

@@ -48,7 +48,7 @@ a [wrench](../wrenches.mdx).
 ### Energy generation
 A steam dynamo has a fuel slot and a [water](https://minecraft.wiki/w/Water)
 tank. When [fuel](#fuels) is placed in its fuel slot and the tank is filled with
-water, the dynamo will start consuming both to generate [Redstone
+water, the dynamo starts consuming both to generate [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). Every unit of fuel yields
 a certain amount of energy when consumed. Water is consumed in batches of 100 mB
 to generate 25,000 RF at a time.
@@ -64,7 +64,7 @@ A basic steam dynamo has a maximum power output of 40 RF/t. This can be
 increased by upgrading the dynamo to a higher [tier](#tiers), and by installing
 certain [augments](#augmentation).
 
-When the buffer of an active steam dynamo is full, it will keep working at its
+When the buffer of an active steam dynamo is full, it keeps working at its
 minimum power output, consuming fuel and water. The energy it generates in this
 case is lost. This can be resolved by installing an [excitation field
 limiter](augment-excitation-field-limiter.mdx).
@@ -82,9 +82,8 @@ A steam dynamo ignores [redstone](https://minecraft.wiki/w/Redstone_mechanics)
 signals by default. It can be configured to work only when powered or unpowered
 using the Redstone Control tab in the dynamo's GUI.
 
-When a steam dynamo is deactivated by a redstone signal and is still generating
-energy from a consumed unit of fuel and batch of water, it will keep generating
-energy until either of them runs out.
+When turned off by redstone, a steam dynamo keeps generating energy from the
+fuel and water it has consumed until either runs out.
 
 ### Security
 A steam dynamo can have a [signalum security lock](signalum-security-lock.mdx)
@@ -131,7 +130,7 @@ Augmentation
 ------------
 
 A steam dynamo can have [augments](augments.mdx) installed to improve certain
-properties or to change how it works. The amount of augments that can be
+properties or to change how it works. The number of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic steam dynamo cannot be
 augmented.
 

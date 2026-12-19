@@ -46,7 +46,7 @@ away from the player. A magmatic dynamo can face any direction, and can be
 rotated using a [wrench](../wrenches.mdx).
 
 ### Energy generation
-When a magmatic dynamo is filled with fluid [fuel](#fuels), it will start
+When a magmatic dynamo is filled with fluid [fuel](#fuels), the dynamo starts
 consuming it to generate [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). Fuel is consumed in
 batches of 100 mB. Every batch of fuel yields a certain amount of energy when
@@ -63,9 +63,9 @@ A basic magmatic dynamo has a maximum power output of 40 RF/t. This can be
 increased by upgrading the dynamo to a higher [tier](#tiers), and by installing
 certain [augments](#augmentation).
 
-When the buffer of an active magmatic dynamo is full, it will keep working at
-its minimum power output, consuming fuel. The energy it generates in this case
-is lost. This can be resolved by installing an [excitation field
+When the buffer of an active magmatic dynamo is full, it keeps working at its
+minimum power output, consuming fuel. The energy it generates in this case is
+lost. This can be resolved by installing an [excitation field
 limiter](augment-excitation-field-limiter.mdx).
 
 ### Input and output
@@ -82,9 +82,8 @@ A magmatic dynamo ignores
 can be configured to work only when powered or unpowered using the Redstone
 Control tab in the dynamo's GUI.
 
-When a magmatic dynamo is deactivated by a redstone signal and is still
-generating energy from a consumed batch of fuel, it will finish generating
-energy from that batch first.
+When turned off by redstone, a magmatic dynamo keeps generating energy from the
+batch of fuel it has consumed until it runs out.
 
 ### Security
 A magmatic dynamo can have a [signalum security
@@ -129,7 +128,7 @@ Augmentation
 ------------
 
 A magmatic dynamo can have [augments](augments.mdx) installed to improve certain
-properties or to change how it works. The amount of augments that can be
+properties or to change how it works. The number of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic magmatic dynamo cannot
 be augmented.
 

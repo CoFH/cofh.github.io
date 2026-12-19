@@ -46,18 +46,17 @@ When placed, a fractionating still faces the player. It can face any of the four
 cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Processing
-When a fractionating still's input tank is filled with a fluid, the machine will
-start consuming [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf)
+When a fractionating still's input tank is filled with a fluid, the machine
+starts consuming [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf)
 to process it. Each batch of fluid requires a certain amount of energy to
 process. When enough energy has been consumed for a batch, the fluid is consumed
-and the output is placed in the output tank. A secondary item output may be
-produced, which is placed in the secondary output slot.
+and the output is placed in the output tank. Some recipes also produce a
+secondary item output, which goes to the secondary output slot.
 
-The speed at which a fractionating still processes fluids depends on how much
-energy it uses per tick. It stores the energy it receives in an internal buffer,
-and the fuller the buffer, the more it uses, up to its maximum power usage. When
-its power supply cannot keep up, it slows down, using energy only as fast as it
-receives it.
+A fractionating still's speed depends on how much energy it uses per tick. It
+stores the energy it receives in an internal buffer, and the fuller the buffer,
+the more it uses, up to its maximum power usage. When its power supply cannot
+keep up, it slows down, using energy only as fast as it receives it.
 
 A basic fractionating still has a maximum power usage of 20 RF/t. This can be
 increased by upgrading the machine to a higher [tier](#tiers), and by installing
@@ -65,20 +64,20 @@ certain [augments](#augmentation).
 
 ### Input and output
 Fluids and items can enter and exit a fractionating still through its sides.
-Every side of a fractionating still may correspond to its input tank, its output
-tank, its secondary output slot, or certain tanks/slots at the same time.
+Each side may correspond to its input tank, its output tank, its secondary
+output slot, or a combination of them. The Configuration tab in the machine's
+GUI sets which sides correspond to which tanks/slots.
 
-A fractionating still can automatically transfer fluids or items out of any
-sides that directly correspond to its output tank or secondary output slot. This
-is called auto-output. Auto-output occurs whenever the machine finishes
-processing a batch of fluid, as well as every 4 ticks (0.2 seconds).
+A fractionating still can push fluids and items out through any sides that
+directly correspond to its output tank or secondary output slot (auto-output).
+Auto-output runs whenever the machine finishes processing a batch of fluid, or
+every 32 ticks (1.6 seconds) if the machine is inactive. For fluids, auto-output
+also runs every 4 ticks (0.2 seconds). It can be toggled in the Configuration
+tab.
 
-A basic fractionating still can automatically output up to 1,000 mB of fluid and
-up to 16 items at a time. These amounts can be increased by upgrading the
-machine to a higher [tier](#tiers).
-
-Which sides correspond to which tanks/slots and whether auto-output is enabled
-can be configured using the Configuration tab in the machine's GUI.
+A basic fractionating still can auto-output up to 1,000 mB of fluid and up to 16
+items at a time. These amounts can be increased by upgrading the machine to a
+higher [tier](#tiers).
 
 [Redstone Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) can enter a
 fractionating still through any side. It can also draw energy from items such as
@@ -161,7 +160,7 @@ Augmentation
 ------------
 
 A fractionating still can have [augments](augments.mdx) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+certain properties or to change how it works. The number of augments that can be
 installed depends on the machine's [tier](#tiers). A basic fractionating still
 cannot be augmented.
 

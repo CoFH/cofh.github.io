@@ -37,7 +37,7 @@ cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Operation
 When a [potion](https://minecraft.wiki/w/Potion) in [fluid
-form](potion-fluid.mdx) is supplied to a decoctive diffuser, it will begin
+form](potion-fluid.mdx) is supplied to a decoctive diffuser, the device begins
 applying the potion's [effect](https://minecraft.wiki/w/Effect) to nearby
 entities in an area (9x9x9 for regular potions, 13x13x13 for [splash
 potions](https://minecraft.wiki/w/Splash_Potion) and 17x17x17 for [lingering
@@ -48,8 +48,7 @@ directly after it is activated by a [redstone signal](#redstone-control). It
 consumes 50 mB of potion per cycle.
 
 The effects of a decoctive diffuser can be boosted by placing reagent items in
-its reagent slot. Reagent will boost the device's effects for 15 cycles per
-item.
+its reagent slot. Reagent boosts the device's effects for 15 cycles per item.
 
 <div class="table-scroll">
   <table>
@@ -76,16 +75,13 @@ Effects applied by decoctive diffusers are limited to durations up to 6 minutes
 and levels up to IV, regardless of the supplied potion or reagent.
 
 ### Input
-Fluids and items can enter a decoctive diffuser through its sides. Every side of
-a decoctive diffuser may correspond to its input tank, its reagent slot, or both
-at the same time.
+Fluids and items can enter a decoctive diffuser through its sides. Each side may
+correspond to its input tank, its reagent slot, or both. The Configuration tab
+in the device's GUI sets which sides correspond to which tanks/slots.
 
-A decoctive diffuser can automatically transfer items from adjacent inventories
-into any sides that directly correspond to its reagent slot. This is called
-auto-input, and occurs every 60 ticks (3 seconds).
-
-Which sides correspond to which tanks/slots and whether auto-input is enabled
-can be configured using the Configuration tab in the device's GUI.
+A decoctive diffuser can pull items from adjacent inventories in through any
+sides that directly correspond to its reagent slot (auto-input). Auto-input runs
+every 60 ticks (3 seconds). It can be toggled in the Configuration tab.
 
 ### Redstone control
 A decoctive diffuser ignores

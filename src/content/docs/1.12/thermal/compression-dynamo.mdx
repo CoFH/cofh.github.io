@@ -46,12 +46,11 @@ rotated using a [wrench](../wrenches.mdx).
 
 ### Energy generation
 When a compression dynamo is filled with fluid [fuel](#fuels) and
-[coolant](coolants.mdx), it will start consuming both to generate [Redstone
+[coolant](coolants.mdx), it starts consuming both to generate [Redstone
 Flux](/src/content/faq.mdx#what-is-redstone-flux-rf). Fuel and coolant are
 consumed in batches of 100 mB. Every batch of fuel yields a certain amount of
-energy when consumed. Every batch of coolant can be used to generate a certain
-amount of energy; this amount is equal to the [thermal
-capacity](coolants.mdx#usage) of the used coolant.
+energy when consumed. Every batch of coolant is enough to generate energy equal
+to its [thermal capacity](coolants.mdx#usage).
 
 A compression dynamo generates more energy from the same amount of fuel when
 stronger coolants are used. The amount of energy generated from each batch of
@@ -74,8 +73,8 @@ A basic compression dynamo has a maximum power output of 40 RF/t. This can be
 increased by upgrading the dynamo to a higher [tier](#tiers), and by installing
 certain [augments](#augmentation).
 
-When the buffer of an active compression dynamo is full, it will keep working at
-its minimum power output, consuming fuel and coolant. The energy it generates in
+When the buffer of an active compression dynamo is full, it keeps working at its
+minimum power output, consuming fuel and coolant. The energy it generates in
 this case is lost. This can be resolved by installing an [excitation field
 limiter](augment-excitation-field-limiter.mdx).
 
@@ -93,9 +92,8 @@ A compression dynamo ignores
 can be configured to work only when powered or unpowered using the Redstone
 Control tab in the dynamo's GUI.
 
-When a compression dynamo is deactivated by a redstone signal and is still
-generating energy from a consumed batch of fuel and batch of coolant, it will
-keep generating energy until either of them runs out.
+When turned off by redstone, a compression dynamo keeps generating energy from
+the fuel and coolant it has consumed until either runs out.
 
 ### Security
 A compression dynamo can have a [signalum security
@@ -142,7 +140,7 @@ Augmentation
 ------------
 
 A compression dynamo can have [augments](augments.mdx) installed to improve
-certain properties or to change how it works. The amount of augments that can be
+certain properties or to change how it works. The number of augments that can be
 installed depends on the dynamo's [tier](#tiers). A basic compression dynamo
 cannot be augmented.
 

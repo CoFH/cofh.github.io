@@ -39,21 +39,18 @@ cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 ### Operation
 Fluids can enter and exit a fluid allocator through its sides. It can store
 fluids in 3 buffer tanks. These tanks can be locked to only accept the fluids
-that are currently stored inside.
+that are currently stored inside. The Configuration tab in the device's GUI sets
+which sides can output and/or accept fluids.
 
-A fluid allocator can automatically transfer fluids out of any configured output
-sides, evenly dividing them if multiple output sides are configured. This is
-called auto-output. It can also transfer fluids from adjacent blocks into any
-configured input sides. This is called auto-input. Auto-output and auto-input
-occur every 8 ticks (0.4 seconds) if the fluid allocator is active.
+A fluid allocator can push fluids out through any configured output sides
+(auto-output), evenly dividing them if multiple output sides are configured. It
+can also pull fluids from adjacent blocks in through any configured input sides
+(auto-input). Auto-output and auto-input run every 8 ticks (0.4 seconds) if the
+fluid allocator is active. Both can be toggled in the Configuration tab.
 
 The amount of fluid that a fluid allocator transfers per cycle can be configured
-separately for auto-output and auto-input. It can, at most, transfer 8,000 mB of
+separately for auto-output and auto-input. It transfers at most 8,000 mB of
 fluid at a time.
-
-Which sides can output and/or accept fluids and whether auto-output and
-auto-input are enabled can be configured using the Configuration tab in the
-device's GUI.
 
 ### Redstone control
 A fluid allocator ignores

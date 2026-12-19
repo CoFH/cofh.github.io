@@ -43,17 +43,14 @@ A vacuumulator collects dropped items in an 11x11x11 area. It attempts to
 collect items every 16 ticks (0.8 seconds), or directly after it is activated by
 a [redstone signal](#redstone-control).
 
-### Input and output
-Items can exit a vacuumulator through its sides. Every side of the device may be
-configured to be able to output items.
+### Output
+Items can exit a vacuumulator through its sides. The Configuration tab in the
+device's GUI sets which sides can output items.
 
-A vacuumulator can automatically transfer items out of any configured output
-sides. This is called auto-output, and occurs every 16 ticks (0.8 seconds),
-right before more items are collected. The device can automatically transfer up
-to 64 items at a time.
-
-Which sides can output items and whether auto-output is enabled can be
-configured using the Configuration tab in the device's GUI.
+A vacuumulator can push items out through any configured output sides
+(auto-output). Auto-output runs every 16 ticks (0.8 seconds), right before more
+items are collected. It can be toggled in the Configuration tab. The device can
+auto-transfer up to 64 items at a time.
 
 ### Filtering
 A vacuumulator can be configured to only collect items that match a given list

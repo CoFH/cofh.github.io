@@ -11,9 +11,10 @@ export const subject = [te.augmentMetallurgicalRecovery];
 
 <PageImage images={[{ item: te.augmentMetallurgicalRecovery }]} />
 
-A **metallurgical recovery** [augment](augments.mdx) provides a chance for an
-[induction smelter](induction-smelter.mdx) to not consume metallurgical fluxes
-like [sand](https://minecraft.wiki/w/Sand) and [rich slag](rich-slag.mdx).
+**Metallurgical recovery** is an [augment](augments.mdx) that provides a chance
+for an [induction smelter](induction-smelter.mdx) to not consume metallurgical
+fluxes like [sand](https://minecraft.wiki/w/Sand) and [rich
+slag](rich-slag.mdx).
 
 
 Obtaining
@@ -45,7 +46,7 @@ sand](https://minecraft.wiki/w/Soul_Sand), [rich slag](rich-slag.mdx) and
 <div class="table-scroll">
   <table>
     <thead>
-      <tr><th>Installed amount</th><th>Flux reuse chance</th><th>Energy increase</th></tr>
+      <tr><th>Number installed</th><th>Flux reuse chance</th><th>Energy increase</th></tr>
     </thead>
     <tbody>
       <tr><td>1</td><td>15%</td><td>+ 15%</td></tr>
@@ -61,6 +62,8 @@ sand](https://minecraft.wiki/w/Soul_Sand), [rich slag](rich-slag.mdx) and
   </table>
 </div>
 
-If metallurgical recovery augments are installed together with other augments
-that increase the amount of energy required per operation, their energy increase
-percentages are added together before being applied to the amount of energy.
+The energy increases of metallurgical recovery augments add to those of other
+augments that increase the energy required per operation, rather than
+multiplying with them. For example, an induction smelter with two metallurgical
+recovery augments and a [pyro-concentrator](augment-pyro-concentrator.mdx)
+requires 80% more energy per operation (30% + 50%).

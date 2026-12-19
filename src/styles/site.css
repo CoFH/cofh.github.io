@@ -410,6 +410,10 @@ main:focus {
   margin: 0;
 }
 
+.prose blockquote em {
+  font-style: normal;
+}
+
 .prose dl {
   margin: 0 0 1em;
 }

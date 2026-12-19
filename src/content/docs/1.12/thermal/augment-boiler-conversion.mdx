@@ -63,7 +63,7 @@ energy loss if the produced steam is not used or stored.
 
 An installed boiler conversion increases the maximum power output of a dynamo,
 and changes the amount of energy it would generate from each unit of fuel. This
-differs depending on the type of dynamo.
+differs depending on the dynamo type.
 
 <div class="table-scroll">
   <table>
@@ -102,13 +102,13 @@ differs depending on the type of dynamo.
   </table>
 </div>
 
-If a boiler conversion is installed together with other augments that affect the
-amount of energy generated from each unit of fuel, their energy
-increase/decrease percentages are added together before being applied to the
-amount of energy.
+A boiler conversion's energy modifier adds to those of other augments that
+change the energy generated per unit of fuel, rather than multiplying with them.
+For example, a magmatic dynamo with a boiler conversion and two [fuel
+catalyzers](augment-fuel-catalyzer.mdx) produces 10% less steam per unit of fuel
+(-40% + 30%).
 
 Generating energy using boiler conversions and [turbine
 conversions](augment-turbine-conversion.mdx) is usually more fuel efficient than
-using dynamos to generate energy directly. The exception is a compression dynamo
-using a powerful [coolant](coolants.mdx), which generates as much energy or more
-directly.
+generating it directly. The exception is a compression dynamo using a powerful
+[coolant](coolants.mdx), which generates as much energy or more directly.

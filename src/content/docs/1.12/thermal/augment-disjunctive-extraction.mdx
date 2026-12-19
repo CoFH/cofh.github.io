@@ -11,8 +11,8 @@ export const subject = [te.augmentDisjunctiveExtraction];
 
 <PageImage images={[{ item: te.augmentDisjunctiveExtraction }]} />
 
-A **disjunctive extraction** [augment](augments.mdx) allows for an [enervation
-dynamo](enervation-dynamo.mdx) to use
+**Disjunctive extraction** is an [augment](augments.mdx) that lets an
+[enervation dynamo](enervation-dynamo.mdx) use
 [enchanted](https://minecraft.wiki/w/Enchantment) items as fuel.
 
 
@@ -32,17 +32,23 @@ A disjunctive extraction augment can be installed in the Augmentation tab in an
 cannot be installed together with other specialization augments.
 
 ### Effects
-An installed disjunctive extraction augment allows for an [enervation
-dynamo](enervation-dynamo.mdx) to use
+An installed disjunctive extraction augment lets an [enervation
+dynamo](enervation-dynamo.mdx) use
 [enchanted](https://minecraft.wiki/w/Enchantment) items as fuel. The items are
 consumed completely. The augment also quintuples the dynamo's maximum power
-output. However, the dynamo can only generate energy using enchanted items.
+output, and increases the amount of [Redstone
+Flux](/src/content/faq.mdx#what-is-redstone-flux-rf) it generates from each item
+by 25%. However, the dynamo can only generate energy from enchanted items.
 
-The energy value of an enchanted item depends on the amount of different
-enchantments on the item, and on the [minimum modified enchantment
-level](https://minecraft.wiki/w/Enchantment/Levels) of those enchantments
-at their corresponding levels.
+An enchanted item generates 6,250 RF (5,000 RF plus the augment's 25%) for each
+level in the sum of its enchantments' [minimum modified enchantment
+levels](https://minecraft.wiki/w/Enchantment/Levels). The number of different
+enchantments adds 1, 3, 6, 10 and so on to that sum. For example, a pickaxe with
+Efficiency V (41) and Unbreaking III (21) generates 406,250 RF ((41 + 21 + 3) ×
+6,250 RF).
 
-```
-energyRF = 6,250 * ([sum of minimum modified enchantment levels] + (numEnchantments * (numEnchantments + 1) / 2))
-```
+The energy increase of disjunctive extraction adds to those of other augments
+that change the energy generated per unit of fuel, rather than multiplying with
+them. For example, an enervation dynamo with disjunctive extraction and two
+[fuel catalyzers](augment-fuel-catalyzer.mdx) generates 55% more energy per item
+(25% + 30%).

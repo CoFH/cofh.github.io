@@ -52,7 +52,7 @@ and reconnected by using a [wrench](../wrenches.mdx) on it.
 
 ### Item transfer
 When a block inserts items into an itemduct, the items are transported to the
-nearest connected block that can receive them. An itemduct will not accept items
+nearest connected block that can receive them. An itemduct does not accept items
 if they have nowhere to go.
 
 Items in an itemduct gradually move towards their destination, at a speed of
@@ -64,15 +64,15 @@ Dense and vacuum itemducts change the length of the path they are placed in,
 which may affect item routing. A dense itemduct dramatically increases path
 length, which decreases the priority of destinations behind it by default. A
 vacuum itemduct dramatically decreases path length, which increases the priority
-of destinations behind it by default. Note that the way items are routed may be
-changed by [servos](servos.mdx) and [retrievers](retrievers.mdx).
+of destinations behind it by default. The way items are routed may be changed by
+[servos](servos.mdx) and [retrievers](retrievers.mdx).
 
 ### Attachments
 Certain items can be attached to itemduct connections to change how itemducts
-work. [Servos](servos.mdx) allow itemduct connections to pull items out of
-blocks, [filters](filters.mdx) allow them to restrict which items may pass
-through, and [retrievers](retrievers.mdx) allow them to pull items towards
-themselves from other blocks connected to the network.
+work. [Servos](servos.mdx) let itemduct connections pull items out of blocks,
+[filters](filters.mdx) let them restrict which items may pass through, and
+[retrievers](retrievers.mdx) let them pull items towards themselves from other
+blocks connected to the network.
 
 ### Fluid Transposer ingredient
 <RecipeTable recipes={[tdTransposerFill.impulseItemduct]} />

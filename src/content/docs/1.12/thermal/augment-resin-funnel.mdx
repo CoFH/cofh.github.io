@@ -11,10 +11,9 @@ export const subject = [te.augmentResinFunnel];
 
 <PageImage images={[{ item: te.augmentResinFunnel }]} />
 
-A **resin funnel** is an [augment](augments.mdx) that allows for a
-[sawmill](sawmill.mdx) to extract fluids from
-[wood](https://minecraft.wiki/w/Log), like an [arboreal
-extractor](arboreal-extractor.mdx) does with
+A **resin funnel** is an [augment](augments.mdx) that makes a
+[sawmill](sawmill.mdx) extract fluids from [wood](https://minecraft.wiki/w/Log),
+like an [arboreal extractor](arboreal-extractor.mdx) does with
 [trees](https://minecraft.wiki/w/Tree).
 
 
@@ -45,6 +44,8 @@ divided by 5.
 An installed resin funnel increases the amount of energy required per operation
 by 50%.
 
-If a resin funnel is installed together with other augments that increase the
-amount of energy required per operation, their energy increase percentages are
-added together before being applied to the amount of energy.
+A resin funnel's energy increase adds to those of other augments that increase
+the energy required per operation, rather than multiplying with them. For
+example, a sawmill with a resin funnel and two [auxiliary reception
+coils](augment-auxiliary-reception-coil.mdx) requires 70% more energy per
+operation (50% + 20%).

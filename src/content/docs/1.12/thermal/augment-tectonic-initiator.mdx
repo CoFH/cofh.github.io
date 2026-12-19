@@ -12,9 +12,9 @@ export const subject = [te.augmentTectonicInitiator];
 
 <PageImage images={[{ item: te.augmentTectonicInitiator }]} />
 
-A **tectonic initiator** is an [augment](augments.mdx) that allows for a
-[pulverizer](pulverizer.mdx) to process [ores](pulverizer.mdx#ore-processing)
-more efficiently using [tectonic petrotheum](tectonic-petrotheum.mdx).
+A **tectonic initiator** is an [augment](augments.mdx) that lets a
+[pulverizer](pulverizer.mdx) process [ores](pulverizer.mdx#ore-processing) more
+efficiently using [tectonic petrotheum](tectonic-petrotheum.mdx).
 
 
 Obtaining
@@ -67,9 +67,11 @@ multiplier = 100 / modifiedChance
   </table>
 </div>
 
-If a tectonic initiator is installed together with other augments that increase
-the amount of energy required per operation, their energy increase percentages
-are added together before being applied to the amount of energy.
+A tectonic initiator's energy increase adds to those of other augments that
+increase the energy required per operation, rather than multiplying with them.
+For example, a pulverizer with a tectonic initiator and two [auxiliary reception
+coils](augment-auxiliary-reception-coil.mdx) requires 70% more energy per
+operation (50% + 20%).
 
 
 See also

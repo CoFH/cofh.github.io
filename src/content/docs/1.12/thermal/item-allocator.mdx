@@ -38,21 +38,18 @@ cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Operation
 Items can enter and exit an item allocator through its sides. It can store items
-in 9 buffer slots.
+in 9 buffer slots. The Configuration tab in the device's GUI sets which sides
+can output and/or accept items.
 
-An item allocator can automatically transfer items out of any configured output
-sides, evenly dividing them if multiple output sides are configured. This is
-called auto-output. It can also transfer items from adjacent inventories into
-any configured input sides. This is called auto-input. Auto-output and
-auto-input occur every 16 ticks (0.8 seconds) if the item allocator is active.
+An item allocator can push items out through any configured output sides
+(auto-output), evenly dividing them if multiple output sides are configured. It
+can also pull items from adjacent inventories in through any configured input
+sides (auto-input). Auto-output and auto-input run every 16 ticks (0.8 seconds)
+if the item allocator is active. Both can be toggled in the Configuration tab.
 
-The amount of items that an item allocator transfers per cycle can be configured
-separately for auto-output and auto-input. It can, at most, transfer one full
-stack at a time.
-
-Which sides can output and/or accept items and whether auto-output and
-auto-input are enabled can be configured using the Configuration tab in the
-device's GUI.
+The number of items that an item allocator transfers per cycle can be configured
+separately for auto-output and auto-input. It transfers at most one full stack
+at a time.
 
 ### Filtering
 An item allocator can be configured to only accept and transfer items that match

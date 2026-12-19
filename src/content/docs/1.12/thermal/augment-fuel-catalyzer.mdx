@@ -37,7 +37,7 @@ generates from each unit of fuel.
 <div class="table-scroll">
   <table>
     <thead>
-      <tr><th>Installed amount</th><th>Energy increase</th></tr>
+      <tr><th>Number installed</th><th>Energy increase</th></tr>
     </thead>
     <tbody>
       <tr><td>1</td><td>+ 15%</td></tr>
@@ -53,7 +53,8 @@ generates from each unit of fuel.
   </table>
 </div>
 
-If fuel catalyzers are installed together with other augments that affect the
-amount of energy generated from each unit of fuel, their energy
-increase/decrease percentages are added together before being applied to the
-amount of energy.
+The energy increases of fuel catalyzers add to those of other augments that
+change the energy generated per unit of fuel, rather than multiplying with them.
+For example, a compression dynamo with two fuel catalyzers and [ignition
+plugs](augment-ignition-plugs.mdx) generates 80% more energy per unit of fuel
+(30% + 50%).
