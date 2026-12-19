@@ -1,5 +1,4 @@
 import type { DocNav } from '../../types.ts';
-import tfFluids from '../thermal-foundation/fluids.ts';
 import te from './items.ts';
 
 export default {
@@ -132,11 +131,6 @@ export default {
         {
           title: 'Other',
           items: [
-            {
-              title: 'Coolants',
-              item: tfFluids.gelidCryotheum,
-              url: 'coolants/',
-            },
             {
               title: 'Florb',
               item: te.florb,

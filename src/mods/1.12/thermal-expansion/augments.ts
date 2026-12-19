@@ -226,14 +226,13 @@ export default {
     item: te.augmentIsentropicReservoir,
     specialization: true,
     description:
-      'Maximum power output is greatly increased and more energy is generated per unit of fuel, but <a href="/docs/1.12/thermal/coolants/">coolant</a> is required alongside fuel.',
+      'Maximum power output is greatly increased and more energy is generated per unit of fuel, but coolant is required alongside fuel.',
   },
   dynamoCompressionCoolant: {
     name: 'Closed-Loop Cooling',
     item: te.augmentClosedLoopCooling,
     specialization: true,
-    description:
-      '<a href="/docs/1.12/thermal/coolants/">Coolant</a> is no longer consumed, as long as the dynamo contains at least some.',
+    description: 'Coolant is no longer consumed, as long as the dynamo contains at least some.',
   },
   dynamoCompressionFuel: {
     name: 'Ignition Plugs',

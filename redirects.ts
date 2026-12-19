@@ -2703,6 +2703,14 @@ export const REDIRECTS = defineRedirects({
     '/docs/thermal-expansion/compression-dynamo',
     '/docs/thermal-expansion/dynamos/compression-dynamo',
   ],
+  '/docs/1.12/thermal/compression-dynamo/#coolants': [
+    '/docs/1.12/thermal-expansion-5/coolants',
+    '/docs/1.12/thermal-expansion/coolants',
+    '/docs/1.12/thermal/coolants',
+    '/docs/coolants',
+    '/docs/thermal-expansion-5/coolants',
+    '/docs/thermal-expansion/coolants',
+  ],
   '/docs/1.12/thermal/reactant-dynamo/': [
     '/docs/1.12/thermal-expansion-5/reactant-dynamo',
     '/docs/1.12/thermal-expansion/reactant-dynamo',
@@ -3067,13 +3075,6 @@ export const REDIRECTS = defineRedirects({
     '/docs/augment-lapidary-calibration',
     '/docs/thermal-expansion-5/augment-lapidary-calibration',
     '/docs/thermal-expansion/augment-lapidary-calibration',
-  ],
-  '/docs/1.12/thermal/coolants/': [
-    '/docs/1.12/thermal-expansion-5/coolants',
-    '/docs/1.12/thermal-expansion/coolants',
-    '/docs/coolants',
-    '/docs/thermal-expansion-5/coolants',
-    '/docs/thermal-expansion/coolants',
   ],
   '/docs/1.12/thermal/florb/': [
     '/docs/1.12/thermal-expansion-5/florb',

@@ -2,10 +2,13 @@
 title: Thermal Mediator
 ---
 
+import ItemLink from '@/components/docs/ItemLink.astro';
 import PageImage from '@/components/docs/PageImage.astro';
 import RecipeTable from '@/components/docs/recipe/RecipeTable.astro';
+import mcFluids from '@/mods/1.12/minecraft/fluids.ts';
 import te from '@/mods/1.12/thermal-expansion/items.ts';
 import teCrafting from '@/mods/1.12/thermal-expansion/recipes/crafting.ts';
+import tfFluids from '@/mods/1.12/thermal-foundation/fluids.ts';
 
 export const subject = [te.thermalMediator];
 
@@ -13,7 +16,7 @@ export const subject = [te.thermalMediator];
 
 
 A **thermal mediator** (internally: **heat sink**) is a [device](devices.mdx)
-that uses [coolants](coolants.mdx) to speed up adjacent [machines](machines.mdx)
+that uses [coolant](#coolants) to speed up adjacent [machines](machines.mdx)
 and [dynamos](dynamos.mdx).
 
 
@@ -36,14 +39,14 @@ When placed, a thermal mediator faces the player. It can face any of the four
 cardinal directions, and can be rotated using a [wrench](../wrenches.mdx).
 
 ### Operation
-When a fluid [coolant](coolants.mdx) is supplied to a thermal mediator, the
-device begins consuming it to speed up any adjacent [machines](machines.mdx) and
-[dynamos](dynamos.mdx). The rate at which coolant is consumed depends on the
-[thermal capacity](coolants.mdx#usage) of the used coolant.
+When a fluid [coolant](#coolants) is supplied to a thermal mediator, the device
+begins consuming it to speed up any adjacent [machines](machines.mdx) and
+[dynamos](dynamos.mdx). Every tick, these blocks have a chance to perform an
+extra tick's worth of work: a machine progresses and uses energy, and a dynamo
+generates energy and uses fuel. This chance depends on the used coolant.
 
-Every tick, blocks adjacent to an active thermal mediator have a chance to
-perform additional work during that tick. This chance is equal to the [coolant
-factor](coolants.mdx#usage) of the used coolant.
+Coolant is consumed in batches of 100 mB. Every batch of coolant lasts until the
+adjacent blocks' extra work has used or generated a certain amount of energy.
 
 ### Input
 Fluids can enter a thermal mediator through its sides. The Configuration tab in
@@ -65,3 +68,67 @@ be copied to other thermal mediators.
 
 ### Light source
 When a thermal mediator is active, it emits a light level of 3.
+
+
+Coolants
+--------
+
+The following fluids can be used as coolant by a thermal mediator.
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Coolant</th>
+        <th>Energy per 1,000 mB</th>
+        <th>Chance per tick</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><ItemLink item={mcFluids.water} /></td>
+        <td>50,000 RF</td>
+        <td>20%</td>
+      </tr>
+      <tr>
+        <td><ItemLink item={tfFluids.gelidCryotheum} /></td>
+        <td>600,000 RF</td>
+        <td>60%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+The following fluids from other mods can also be used.
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>Mod</th>
+        <th>Coolant</th>
+        <th>Energy per 1,000 mB</th>
+        <th>Chance per tick</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="1">[Forestry](https://www.curseforge.com/minecraft/mc-mods/forestry)</td>
+        <td>Crushed Ice</td>
+        <td>300,000 RF</td>
+        <td>40%</td>
+      </tr>
+      <tr>
+        <td rowspan="2">[IndustrialCraft²](https://www.industrial-craft.net/)</td>
+        <td>Distilled Water</td>
+        <td>60,000 RF</td>
+        <td>30%</td>
+      </tr>
+      <tr>
+        <td>Coolant</td>
+        <td>400,000 RF</td>
+        <td>50%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
