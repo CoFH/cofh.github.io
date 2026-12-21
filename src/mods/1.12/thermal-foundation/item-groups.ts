@@ -85,6 +85,7 @@ export default defineItemGroups('1.12/thermal-foundation', {
       tf.hardenedNickelGlass,
       tf.hardenedPlatinumGlass,
       tf.hardenedIridiumGlass,
+      tf.hardenedManaInfusedGlass,
       tf.hardenedSteelGlass,
       tf.hardenedElectrumGlass,
       tf.hardenedInvarGlass,

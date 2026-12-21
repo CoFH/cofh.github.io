@@ -631,10 +631,7 @@ export default defineRecipes(pulverizer, {
     },
     redSandstone: {
       inputs: [{ itemGroup: mcItemGroups.redSandstone }],
-      outputs: [
-        { item: mc.redSand, amount: 2 },
-        { item: tf.niter, chance: 40 },
-      ],
+      outputs: [{ item: mc.redSand }, { item: tf.niter, chance: 40 }],
       energy: 3_000,
     },
     redSandstoneSlab: {

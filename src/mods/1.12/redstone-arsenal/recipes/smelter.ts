@@ -5,7 +5,7 @@ import ra from '../items.ts';
 
 export default defineRecipes(smelter, {
   dustSmeltingFluxedElectrum: {
-    inputs: [{ item: ra.fluxedElectrumBlend }, { item: mc.sand }],
+    inputs: [{ item: mc.sand }, { item: ra.fluxedElectrumBlend }],
     outputs: [{ item: ra.fluxedElectrumIngot }],
     energy: 4_000,
   },

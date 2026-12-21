@@ -58,102 +58,102 @@ export default defineRecipes(smelter, {
   },
   dustSmelting: {
     aluminum: {
-      inputs: [{ item: tf.pulverizedAluminum }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedAluminum }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     bronze: {
-      inputs: [{ item: tf.bronzeBlend }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeBlend }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     constantan: {
-      inputs: [{ item: tf.constantanBlend }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanBlend }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     copper: {
-      inputs: [{ item: tf.pulverizedCopper }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedCopper }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     electrum: {
-      inputs: [{ item: tf.electrumBlend }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumBlend }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     enderium: {
-      inputs: [{ item: tf.enderiumBlend }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.enderiumBlend }],
       outputs: [{ item: tf.enderiumIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     gold: {
-      inputs: [{ item: tf.pulverizedGold }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedGold }],
       outputs: [{ item: mc.goldIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     invar: {
-      inputs: [{ item: tf.invarBlend }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarBlend }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     iridium: {
-      inputs: [{ item: tf.pulverizedIridium }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedIridium }],
       outputs: [{ item: tf.iridiumIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     iron: {
-      inputs: [{ item: tf.pulverizedIron }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedIron }],
       outputs: [{ item: mc.ironIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     lead: {
-      inputs: [{ item: tf.pulverizedLead }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedLead }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     lumium: {
-      inputs: [{ item: tf.lumiumBlend }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.lumiumBlend }],
       outputs: [{ item: tf.lumiumIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     manaInfused: {
-      inputs: [{ item: tf.pulverizedManaInfusedMetal }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedManaInfusedMetal }],
       outputs: [{ item: tf.manaInfusedIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     metal: {
-      inputs: [{ itemGroup: tfItemGroups.metalDust }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalDust }],
       outputs: [{ itemGroup: tfItemGroups.metalIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     nickel: {
-      inputs: [{ item: tf.pulverizedNickel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedNickel }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     platinum: {
-      inputs: [{ item: tf.pulverizedPlatinum }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedPlatinum }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     signalum: {
-      inputs: [{ item: tf.signalumBlend }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.signalumBlend }],
       outputs: [{ item: tf.signalumIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     silver: {
-      inputs: [{ item: tf.pulverizedSilver }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedSilver }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     steel: {
-      inputs: [{ item: tf.steelBlend }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelBlend }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
     tin: {
-      inputs: [{ item: tf.pulverizedTin }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.pulverizedTin }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 25 }],
       energy: 1_000,
     },
@@ -182,8 +182,8 @@ export default defineRecipes(smelter, {
   },
   hardenedAluminumGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.pulverizedAluminum },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedAluminumGlass, amount: 2 },
@@ -193,8 +193,8 @@ export default defineRecipes(smelter, {
   },
   hardenedBronzeGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.bronzeBlend },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedBronzeGlass, amount: 2 },
@@ -204,8 +204,8 @@ export default defineRecipes(smelter, {
   },
   hardenedConstantanGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.constantanBlend },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedConstantanGlass, amount: 2 },
@@ -215,8 +215,8 @@ export default defineRecipes(smelter, {
   },
   hardenedCopperGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.pulverizedCopper },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedCopperGlass, amount: 2 },
@@ -226,8 +226,8 @@ export default defineRecipes(smelter, {
   },
   hardenedElectrumGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.electrumBlend },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedElectrumGlass, amount: 2 },
@@ -237,8 +237,8 @@ export default defineRecipes(smelter, {
   },
   hardenedEnderiumGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.enderiumBlend },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedEnderiumGlass, amount: 2 },
@@ -256,7 +256,6 @@ export default defineRecipes(smelter, {
   },
   hardenedGlassMetal: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       {
         item: [
           tf.pulverizedCopper,
@@ -267,7 +266,6 @@ export default defineRecipes(smelter, {
           tf.pulverizedNickel,
           tf.pulverizedPlatinum,
           tf.pulverizedIridium,
-          tf.pulverizedManaInfusedMetal,
           tf.steelBlend,
           tf.electrumBlend,
           tf.invarBlend,
@@ -278,6 +276,7 @@ export default defineRecipes(smelter, {
           tf.enderiumBlend,
         ],
       },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       {
@@ -290,7 +289,6 @@ export default defineRecipes(smelter, {
           tf.hardenedNickelGlass,
           tf.hardenedPlatinumGlass,
           tf.hardenedIridiumGlass,
-          tf.hardenedManaInfusedGlass,
           tf.hardenedSteelGlass,
           tf.hardenedElectrumGlass,
           tf.hardenedInvarGlass,
@@ -309,12 +307,12 @@ export default defineRecipes(smelter, {
       { html: '<a href="/docs/1.12/thermal/hardened-glass/">Metal Hardened Glass</a>' },
       { item: tf.richSlag },
     ],
-    ingredients: [{ itemGroup: tfItemGroups.hardenedGlass }, { html: 'Metal Dust' }],
+    ingredients: [{ html: 'Metal Dust' }, { itemGroup: tfItemGroups.hardenedGlass }],
   },
   hardenedInvarGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.invarBlend },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedInvarGlass, amount: 2 },
@@ -324,8 +322,8 @@ export default defineRecipes(smelter, {
   },
   hardenedIridiumGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.pulverizedIridium },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedIridiumGlass, amount: 2 },
@@ -335,8 +333,8 @@ export default defineRecipes(smelter, {
   },
   hardenedLeadGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.pulverizedLead },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedGlass, amount: 2 },
@@ -346,8 +344,8 @@ export default defineRecipes(smelter, {
   },
   hardenedLumiumGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.lumiumBlend },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedLumiumGlass, amount: 2 },
@@ -355,21 +353,10 @@ export default defineRecipes(smelter, {
     ],
     energy: 6_000,
   },
-  hardenedManaInfusedGlass: {
-    inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
-      { item: tf.pulverizedManaInfusedMetal },
-    ],
-    outputs: [
-      { item: tf.hardenedManaInfusedGlass, amount: 2 },
-      { item: tf.richSlag, chance: 15 },
-    ],
-    energy: 6_000,
-  },
   hardenedNickelGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.pulverizedNickel },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedNickelGlass, amount: 2 },
@@ -379,8 +366,8 @@ export default defineRecipes(smelter, {
   },
   hardenedPlatinumGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.pulverizedPlatinum },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedPlatinumGlass, amount: 2 },
@@ -390,8 +377,8 @@ export default defineRecipes(smelter, {
   },
   hardenedSignalumGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.signalumBlend },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedSignalumGlass, amount: 2 },
@@ -401,8 +388,8 @@ export default defineRecipes(smelter, {
   },
   hardenedSilverGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.pulverizedSilver },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedSilverGlass, amount: 2 },
@@ -412,8 +399,8 @@ export default defineRecipes(smelter, {
   },
   hardenedSteelGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.steelBlend },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedSteelGlass, amount: 2 },
@@ -423,8 +410,8 @@ export default defineRecipes(smelter, {
   },
   hardenedTinGlass: {
     inputs: [
-      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
       { item: tf.pulverizedTin },
+      { itemGroup: tfItemGroups.hardenedGlass, amount: 2, randomCycle: true },
     ],
     outputs: [
       { item: tf.hardenedTinGlass, amount: 2 },
@@ -455,7 +442,7 @@ export default defineRecipes(smelter, {
     },
   },
   netherBricks: {
-    inputs: [{ item: mc.netherrack, amount: 2 }, { item: mc.soulSand }],
+    inputs: [{ item: mc.soulSand }, { item: mc.netherrack, amount: 2 }],
     outputs: [
       { item: mc.netherBricks, amount: 2 },
       { item: tf.sulfur, chance: 25 },
@@ -464,7 +451,7 @@ export default defineRecipes(smelter, {
   },
   oreProcessing: {
     aluminum: {
-      inputs: [{ item: tf.aluminumOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumOre }],
       outputs: [
         { item: tf.aluminumIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -473,7 +460,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     copper: {
-      inputs: [{ item: tf.copperOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperOre }],
       outputs: [
         { item: tf.copperIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -482,7 +469,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     gold: {
-      inputs: [{ item: mc.goldOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.goldOre }],
       outputs: [
         { item: mc.goldIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 20 },
@@ -491,7 +478,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     iridium: {
-      inputs: [{ item: tf.iridiumOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.iridiumOre }],
       outputs: [
         { item: tf.iridiumIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -500,7 +487,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     iron: {
-      inputs: [{ item: mc.ironOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.ironOre }],
       outputs: [
         { item: mc.ironIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -509,7 +496,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     lapisLazuli: {
-      inputs: [{ item: mc.lapisLazuliOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.lapisLazuliOre }],
       outputs: [
         { item: mc.lapisLazuli, amount: 8 },
         { item: tf.richSlag, chance: 50 },
@@ -518,7 +505,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     lead: {
-      inputs: [{ item: tf.leadOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadOre }],
       outputs: [
         { item: tf.leadIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -527,7 +514,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     manaInfused: {
-      inputs: [{ item: tf.manaInfusedOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.manaInfusedOre }],
       outputs: [
         { item: tf.manaInfusedIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -536,7 +523,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     netherQuartz: {
-      inputs: [{ item: mc.netherQuartzOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.netherQuartzOre }],
       outputs: [
         { item: mc.netherQuartz, amount: 4 },
         { item: tf.richSlag, chance: 50 },
@@ -545,7 +532,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     nickel: {
-      inputs: [{ item: tf.nickelOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelOre }],
       outputs: [
         { item: tf.nickelIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 15 },
@@ -554,7 +541,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     platinum: {
-      inputs: [{ item: tf.platinumOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumOre }],
       outputs: [
         { item: tf.platinumIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -563,7 +550,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     redstone: {
-      inputs: [{ item: mc.redstoneOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.redstoneOre }],
       outputs: [
         { item: mc.redstone, amount: 8 },
         { item: tf.richSlag, chance: 50 },
@@ -572,7 +559,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     silver: {
-      inputs: [{ item: tf.silverOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverOre }],
       outputs: [
         { item: tf.silverIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -581,7 +568,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     tin: {
-      inputs: [{ item: tf.tinOre }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinOre }],
       outputs: [
         { item: tf.tinIngot, amount: 2 },
         { item: tf.richSlag, amount: 1, chance: 5 },
@@ -592,7 +579,7 @@ export default defineRecipes(smelter, {
   },
   oreProcessingCinnabar: {
     aluminum: {
-      inputs: [{ item: tf.aluminumOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.aluminumOre }],
       outputs: [
         { item: tf.aluminumIngot, amount: 3 },
         { item: mc.ironIngot, amount: 1, chance: 100 },
@@ -601,7 +588,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     copper: {
-      inputs: [{ item: tf.copperOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.copperOre }],
       outputs: [
         { item: tf.copperIngot, amount: 3 },
         { item: mc.goldIngot, amount: 1, chance: 100 },
@@ -610,7 +597,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     gold: {
-      inputs: [{ item: mc.goldOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: mc.goldOre }],
       outputs: [
         { item: mc.goldIngot, amount: 3 },
         { item: tf.richSlag, amount: 1, chance: 75 },
@@ -619,7 +606,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     iridium: {
-      inputs: [{ item: tf.iridiumOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.iridiumOre }],
       outputs: [
         { item: tf.iridiumIngot, amount: 3 },
         { item: tf.platinumIngot, amount: 1, chance: 100 },
@@ -628,7 +615,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     iron: {
-      inputs: [{ item: mc.ironOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: mc.ironOre }],
       outputs: [
         { item: mc.ironIngot, amount: 3 },
         { item: tf.nickelIngot, amount: 1, chance: 100 },
@@ -637,7 +624,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     lead: {
-      inputs: [{ item: tf.leadOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.leadOre }],
       outputs: [
         { item: tf.leadIngot, amount: 3 },
         { item: tf.silverIngot, amount: 1, chance: 100 },
@@ -646,7 +633,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     manaInfused: {
-      inputs: [{ item: tf.manaInfusedOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.manaInfusedOre }],
       outputs: [
         { item: tf.manaInfusedIngot, amount: 3 },
         { item: mc.goldIngot, amount: 1, chance: 100 },
@@ -655,7 +642,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     nickel: {
-      inputs: [{ item: tf.nickelOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.nickelOre }],
       outputs: [
         { item: tf.nickelIngot, amount: 3 },
         { item: tf.platinumIngot, amount: 1, chance: 100 },
@@ -664,7 +651,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     platinum: {
-      inputs: [{ item: tf.platinumOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.platinumOre }],
       outputs: [
         { item: tf.platinumIngot, amount: 3 },
         { item: tf.iridiumIngot, amount: 1, chance: 100 },
@@ -673,7 +660,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     silver: {
-      inputs: [{ item: tf.silverOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.silverOre }],
       outputs: [
         { item: tf.silverIngot, amount: 3 },
         { item: tf.leadIngot, amount: 1, chance: 100 },
@@ -682,7 +669,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     tin: {
-      inputs: [{ item: tf.tinOre }, { item: tf.cinnabar }],
+      inputs: [{ item: tf.cinnabar }, { item: tf.tinOre }],
       outputs: [
         { item: tf.tinIngot, amount: 3 },
         { item: mc.ironIngot, amount: 1, chance: 100 },
@@ -693,7 +680,7 @@ export default defineRecipes(smelter, {
   },
   oreProcessingRichSlag: {
     aluminum: {
-      inputs: [{ item: tf.aluminumOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.aluminumOre }],
       outputs: [
         { item: tf.aluminumIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -702,7 +689,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     copper: {
-      inputs: [{ item: tf.copperOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.copperOre }],
       outputs: [
         { item: tf.copperIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -711,7 +698,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     gold: {
-      inputs: [{ item: mc.goldOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: mc.goldOre }],
       outputs: [
         { item: mc.goldIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -720,7 +707,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     iridium: {
-      inputs: [{ item: tf.iridiumOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.iridiumOre }],
       outputs: [
         { item: tf.iridiumIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -729,7 +716,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     iron: {
-      inputs: [{ item: mc.ironOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: mc.ironOre }],
       outputs: [
         { item: mc.ironIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -738,7 +725,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     lead: {
-      inputs: [{ item: tf.leadOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.leadOre }],
       outputs: [
         { item: tf.leadIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -747,7 +734,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     manaInfused: {
-      inputs: [{ item: tf.manaInfusedOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.manaInfusedOre }],
       outputs: [
         { item: tf.manaInfusedIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -756,7 +743,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     nickel: {
-      inputs: [{ item: tf.nickelOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.nickelOre }],
       outputs: [
         { item: tf.nickelIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -765,7 +752,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     platinum: {
-      inputs: [{ item: tf.platinumOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.platinumOre }],
       outputs: [
         { item: tf.platinumIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -774,7 +761,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     silver: {
-      inputs: [{ item: tf.silverOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.silverOre }],
       outputs: [
         { item: tf.silverIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -783,7 +770,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     tin: {
-      inputs: [{ item: tf.tinOre }, { item: tf.richSlag }],
+      inputs: [{ item: tf.richSlag }, { item: tf.tinOre }],
       outputs: [
         { item: tf.tinIngot, amount: 3 },
         { item: tf.slag, amount: 1, chance: 75 },
@@ -794,12 +781,12 @@ export default defineRecipes(smelter, {
   },
   recycling: {
     aluminumAxe: {
-      inputs: [{ item: tf.aluminumAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumAxe }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumBoots: {
-      inputs: [{ item: tf.aluminumBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumBoots }],
       outputs: [
         { item: tf.aluminumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -807,7 +794,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     aluminumChestplate: {
-      inputs: [{ item: tf.aluminumChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumChestplate }],
       outputs: [
         { item: tf.aluminumIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -815,17 +802,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     aluminumExcavator: {
-      inputs: [{ item: tf.aluminumExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumExcavator }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumFishingRod: {
-      inputs: [{ item: tf.aluminumFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumFishingRod }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumGear: {
-      inputs: [{ item: tf.aluminumGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumGear }],
       outputs: [
         { item: tf.aluminumIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -833,7 +820,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     aluminumHammer: {
-      inputs: [{ item: tf.aluminumHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumHammer }],
       outputs: [
         { item: tf.aluminumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -841,7 +828,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     aluminumHelmet: {
-      inputs: [{ item: tf.aluminumHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumHelmet }],
       outputs: [
         { item: tf.aluminumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -849,12 +836,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     aluminumHoe: {
-      inputs: [{ item: tf.aluminumHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumHoe }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumHorseArmor: {
-      inputs: [{ item: tf.aluminumHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumHorseArmor }],
       outputs: [
         { item: tf.aluminumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -862,7 +849,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     aluminumLeggings: {
-      inputs: [{ item: tf.aluminumLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumLeggings }],
       outputs: [
         { item: tf.aluminumIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -870,27 +857,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     aluminumPickaxe: {
-      inputs: [{ item: tf.aluminumPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumPickaxe }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumPlate: {
-      inputs: [{ item: tf.aluminumPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumPlate }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     aluminumReinforcedBow: {
-      inputs: [{ item: tf.aluminumReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumReinforcedBow }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumShears: {
-      inputs: [{ item: tf.aluminumShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumShears }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumShield: {
-      inputs: [{ item: tf.aluminumShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumShield }],
       outputs: [
         { item: tf.aluminumIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -898,22 +885,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     aluminumShovel: {
-      inputs: [{ item: tf.aluminumShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumShovel }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumSickle: {
-      inputs: [{ item: tf.aluminumSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumSickle }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     aluminumSword: {
-      inputs: [{ item: tf.aluminumSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.aluminumSword }],
       outputs: [{ item: tf.aluminumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     anvil: {
-      inputs: [{ item: mc.anvil }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.anvil }],
       outputs: [
         { item: mc.ironIngot, amount: 31 },
         { item: tf.slag, chance: 50 },
@@ -921,12 +908,12 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     bronzeAxe: {
-      inputs: [{ item: tf.bronzeAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeAxe }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzeBoots: {
-      inputs: [{ item: tf.bronzeBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeBoots }],
       outputs: [
         { item: tf.bronzeIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -934,7 +921,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     bronzeChestplate: {
-      inputs: [{ item: tf.bronzeChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeChestplate }],
       outputs: [
         { item: tf.bronzeIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -942,17 +929,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     bronzeExcavator: {
-      inputs: [{ item: tf.bronzeExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeExcavator }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzeFishingRod: {
-      inputs: [{ item: tf.bronzeFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeFishingRod }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzeGear: {
-      inputs: [{ item: tf.bronzeGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeGear }],
       outputs: [
         { item: tf.bronzeIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -960,7 +947,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     bronzeHammer: {
-      inputs: [{ item: tf.bronzeHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeHammer }],
       outputs: [
         { item: tf.bronzeIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -968,7 +955,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     bronzeHelmet: {
-      inputs: [{ item: tf.bronzeHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeHelmet }],
       outputs: [
         { item: tf.bronzeIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -976,12 +963,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     bronzeHoe: {
-      inputs: [{ item: tf.bronzeHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeHoe }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzeHorseArmor: {
-      inputs: [{ item: tf.bronzeHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeHorseArmor }],
       outputs: [
         { item: tf.bronzeIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -989,7 +976,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     bronzeLeggings: {
-      inputs: [{ item: tf.bronzeLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeLeggings }],
       outputs: [
         { item: tf.bronzeIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -997,27 +984,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     bronzePickaxe: {
-      inputs: [{ item: tf.bronzePickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzePickaxe }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzePlate: {
-      inputs: [{ item: tf.bronzePlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzePlate }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     bronzeReinforcedBow: {
-      inputs: [{ item: tf.bronzeReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeReinforcedBow }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzeShears: {
-      inputs: [{ item: tf.bronzeShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeShears }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzeShield: {
-      inputs: [{ item: tf.bronzeShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeShield }],
       outputs: [
         { item: tf.bronzeIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1025,22 +1012,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     bronzeShovel: {
-      inputs: [{ item: tf.bronzeShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeShovel }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzeSickle: {
-      inputs: [{ item: tf.bronzeSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeSickle }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bronzeSword: {
-      inputs: [{ item: tf.bronzeSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.bronzeSword }],
       outputs: [{ item: tf.bronzeIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     bucket: {
-      inputs: [{ item: mc.bucket }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.bucket }],
       outputs: [
         { item: mc.ironIngot, amount: 3 },
         { item: tf.slag, chance: 15 },
@@ -1048,7 +1035,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     cauldron: {
-      inputs: [{ item: mc.cauldron }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.cauldron }],
       outputs: [
         { item: mc.ironIngot, amount: 7 },
         { item: tf.slag, chance: 35 },
@@ -1056,7 +1043,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     clock: {
-      inputs: [{ item: mc.clock }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.clock }],
       outputs: [
         { item: mc.goldIngot, amount: 4 },
         { item: tf.richSlag, chance: 20 },
@@ -1064,7 +1051,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     compass: {
-      inputs: [{ item: mc.compass }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.compass }],
       outputs: [
         { item: mc.ironIngot, amount: 4 },
         { item: tf.richSlag, chance: 20 },
@@ -1072,12 +1059,12 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     constantanAxe: {
-      inputs: [{ item: tf.constantanAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanAxe }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanBoots: {
-      inputs: [{ item: tf.constantanBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanBoots }],
       outputs: [
         { item: tf.constantanIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1085,7 +1072,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     constantanChestplate: {
-      inputs: [{ item: tf.constantanChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanChestplate }],
       outputs: [
         { item: tf.constantanIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -1093,17 +1080,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     constantanExcavator: {
-      inputs: [{ item: tf.constantanExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanExcavator }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanFishingRod: {
-      inputs: [{ item: tf.constantanFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanFishingRod }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanGear: {
-      inputs: [{ item: tf.constantanGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanGear }],
       outputs: [
         { item: tf.constantanIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1111,7 +1098,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     constantanHammer: {
-      inputs: [{ item: tf.constantanHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanHammer }],
       outputs: [
         { item: tf.constantanIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1119,7 +1106,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     constantanHelmet: {
-      inputs: [{ item: tf.constantanHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanHelmet }],
       outputs: [
         { item: tf.constantanIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1127,12 +1114,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     constantanHoe: {
-      inputs: [{ item: tf.constantanHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanHoe }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanHorseArmor: {
-      inputs: [{ item: tf.constantanHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanHorseArmor }],
       outputs: [
         { item: tf.constantanIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1140,7 +1127,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     constantanLeggings: {
-      inputs: [{ item: tf.constantanLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanLeggings }],
       outputs: [
         { item: tf.constantanIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1148,27 +1135,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     constantanPickaxe: {
-      inputs: [{ item: tf.constantanPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanPickaxe }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanPlate: {
-      inputs: [{ item: tf.constantanPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanPlate }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     constantanReinforcedBow: {
-      inputs: [{ item: tf.constantanReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanReinforcedBow }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanShears: {
-      inputs: [{ item: tf.constantanShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanShears }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanShield: {
-      inputs: [{ item: tf.constantanShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanShield }],
       outputs: [
         { item: tf.constantanIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1176,27 +1163,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     constantanShovel: {
-      inputs: [{ item: tf.constantanShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanShovel }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanSickle: {
-      inputs: [{ item: tf.constantanSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanSickle }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     constantanSword: {
-      inputs: [{ item: tf.constantanSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.constantanSword }],
       outputs: [{ item: tf.constantanIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperAxe: {
-      inputs: [{ item: tf.copperAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperAxe }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperBoots: {
-      inputs: [{ item: tf.copperBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperBoots }],
       outputs: [
         { item: tf.copperIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1204,7 +1191,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     copperChestplate: {
-      inputs: [{ item: tf.copperChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperChestplate }],
       outputs: [
         { item: tf.copperIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -1212,17 +1199,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     copperExcavator: {
-      inputs: [{ item: tf.copperExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperExcavator }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperFishingRod: {
-      inputs: [{ item: tf.copperFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperFishingRod }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperGear: {
-      inputs: [{ item: tf.copperGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperGear }],
       outputs: [
         { item: tf.copperIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1230,7 +1217,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     copperHammer: {
-      inputs: [{ item: tf.copperHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperHammer }],
       outputs: [
         { item: tf.copperIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1238,7 +1225,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     copperHelmet: {
-      inputs: [{ item: tf.copperHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperHelmet }],
       outputs: [
         { item: tf.copperIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1246,12 +1233,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     copperHoe: {
-      inputs: [{ item: tf.copperHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperHoe }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperHorseArmor: {
-      inputs: [{ item: tf.copperHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperHorseArmor }],
       outputs: [
         { item: tf.copperIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1259,7 +1246,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     copperLeggings: {
-      inputs: [{ item: tf.copperLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperLeggings }],
       outputs: [
         { item: tf.copperIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1267,27 +1254,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     copperPickaxe: {
-      inputs: [{ item: tf.copperPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperPickaxe }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperPlate: {
-      inputs: [{ item: tf.copperPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperPlate }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     copperReinforcedBow: {
-      inputs: [{ item: tf.copperReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperReinforcedBow }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperShears: {
-      inputs: [{ item: tf.copperShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperShears }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperShield: {
-      inputs: [{ item: tf.copperShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperShield }],
       outputs: [
         { item: tf.copperIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1295,27 +1282,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     copperShovel: {
-      inputs: [{ item: tf.copperShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperShovel }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperSickle: {
-      inputs: [{ item: tf.copperSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperSickle }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     copperSword: {
-      inputs: [{ item: tf.copperSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.copperSword }],
       outputs: [{ item: tf.copperIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumAxe: {
-      inputs: [{ item: tf.electrumAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumAxe }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumBoots: {
-      inputs: [{ item: tf.electrumBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumBoots }],
       outputs: [
         { item: tf.electrumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1323,7 +1310,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     electrumChestplate: {
-      inputs: [{ item: tf.electrumChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumChestplate }],
       outputs: [
         { item: tf.electrumIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -1331,17 +1318,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     electrumExcavator: {
-      inputs: [{ item: tf.electrumExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumExcavator }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumFishingRod: {
-      inputs: [{ item: tf.electrumFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumFishingRod }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumGear: {
-      inputs: [{ item: tf.electrumGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumGear }],
       outputs: [
         { item: tf.electrumIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1349,7 +1336,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     electrumHammer: {
-      inputs: [{ item: tf.electrumHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumHammer }],
       outputs: [
         { item: tf.electrumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1357,7 +1344,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     electrumHelmet: {
-      inputs: [{ item: tf.electrumHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumHelmet }],
       outputs: [
         { item: tf.electrumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1365,12 +1352,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     electrumHoe: {
-      inputs: [{ item: tf.electrumHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumHoe }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumHorseArmor: {
-      inputs: [{ item: tf.electrumHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumHorseArmor }],
       outputs: [
         { item: tf.electrumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1378,7 +1365,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     electrumLeggings: {
-      inputs: [{ item: tf.electrumLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumLeggings }],
       outputs: [
         { item: tf.electrumIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1386,27 +1373,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     electrumPickaxe: {
-      inputs: [{ item: tf.electrumPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumPickaxe }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumPlate: {
-      inputs: [{ item: tf.electrumPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumPlate }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     electrumReinforcedBow: {
-      inputs: [{ item: tf.electrumReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumReinforcedBow }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumShears: {
-      inputs: [{ item: tf.electrumShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumShears }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumShield: {
-      inputs: [{ item: tf.electrumShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumShield }],
       outputs: [
         { item: tf.electrumIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1414,22 +1401,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     electrumShovel: {
-      inputs: [{ item: tf.electrumShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumShovel }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumSickle: {
-      inputs: [{ item: tf.electrumSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumSickle }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     electrumSword: {
-      inputs: [{ item: tf.electrumSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.electrumSword }],
       outputs: [{ item: tf.electrumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     enderiumGear: {
-      inputs: [{ item: tf.enderiumGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.enderiumGear }],
       outputs: [
         { item: tf.enderiumIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1437,22 +1424,22 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     enderiumPlate: {
-      inputs: [{ item: tf.enderiumPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.enderiumPlate }],
       outputs: [{ item: tf.enderiumIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     goldExcavator: {
-      inputs: [{ item: tf.goldExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldExcavator }],
       outputs: [{ item: mc.goldIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     goldFishingRod: {
-      inputs: [{ item: tf.goldFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldFishingRod }],
       outputs: [{ item: mc.goldIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     goldGear: {
-      inputs: [{ item: tf.goldGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldGear }],
       outputs: [
         { item: mc.goldIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1460,7 +1447,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     goldHammer: {
-      inputs: [{ item: tf.goldHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldHammer }],
       outputs: [
         { item: mc.goldIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1468,22 +1455,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     goldPlate: {
-      inputs: [{ item: tf.goldPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldPlate }],
       outputs: [{ item: mc.goldIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     goldReinforcedBow: {
-      inputs: [{ item: tf.goldReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldReinforcedBow }],
       outputs: [{ item: mc.goldIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     goldShears: {
-      inputs: [{ item: tf.goldShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldShears }],
       outputs: [{ item: mc.goldIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     goldShield: {
-      inputs: [{ item: tf.goldShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldShield }],
       outputs: [
         { item: mc.goldIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1491,12 +1478,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     goldSickle: {
-      inputs: [{ item: tf.goldSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.goldSickle }],
       outputs: [{ item: mc.goldIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     hopper: {
-      inputs: [{ item: mc.hopper }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.hopper }],
       outputs: [
         { item: mc.ironIngot, amount: 5 },
         { item: tf.slag, chance: 25 },
@@ -1504,12 +1491,12 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     invarAxe: {
-      inputs: [{ item: tf.invarAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarAxe }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarBoots: {
-      inputs: [{ item: tf.invarBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarBoots }],
       outputs: [
         { item: tf.invarIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1517,7 +1504,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     invarChestplate: {
-      inputs: [{ item: tf.invarChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarChestplate }],
       outputs: [
         { item: tf.invarIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -1525,17 +1512,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     invarExcavator: {
-      inputs: [{ item: tf.invarExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarExcavator }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarFishingRod: {
-      inputs: [{ item: tf.invarFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarFishingRod }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarGear: {
-      inputs: [{ item: tf.invarGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarGear }],
       outputs: [
         { item: tf.invarIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1543,7 +1530,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     invarHammer: {
-      inputs: [{ item: tf.invarHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarHammer }],
       outputs: [
         { item: tf.invarIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1551,7 +1538,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     invarHelmet: {
-      inputs: [{ item: tf.invarHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarHelmet }],
       outputs: [
         { item: tf.invarIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1559,12 +1546,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     invarHoe: {
-      inputs: [{ item: tf.invarHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarHoe }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarHorseArmor: {
-      inputs: [{ item: tf.invarHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarHorseArmor }],
       outputs: [
         { item: tf.invarIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1572,7 +1559,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     invarLeggings: {
-      inputs: [{ item: tf.invarLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarLeggings }],
       outputs: [
         { item: tf.invarIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1580,27 +1567,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     invarPickaxe: {
-      inputs: [{ item: tf.invarPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarPickaxe }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarPlate: {
-      inputs: [{ item: tf.invarPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarPlate }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     invarReinforcedBow: {
-      inputs: [{ item: tf.invarReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarReinforcedBow }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarShears: {
-      inputs: [{ item: tf.invarShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarShears }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarShield: {
-      inputs: [{ item: tf.invarShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarShield }],
       outputs: [
         { item: tf.invarIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1608,22 +1595,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     invarShovel: {
-      inputs: [{ item: tf.invarShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarShovel }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarSickle: {
-      inputs: [{ item: tf.invarSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarSickle }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     invarSword: {
-      inputs: [{ item: tf.invarSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.invarSword }],
       outputs: [{ item: tf.invarIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     iridiumGear: {
-      inputs: [{ item: tf.iridiumGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.iridiumGear }],
       outputs: [
         { item: tf.iridiumIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1631,12 +1618,12 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     iridiumPlate: {
-      inputs: [{ item: tf.iridiumPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.iridiumPlate }],
       outputs: [{ item: tf.iridiumIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     ironBars: {
-      inputs: [{ item: mc.ironBars }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.ironBars }],
       outputs: [
         { item: mc.ironNugget, amount: 3 },
         { item: tf.slag, chance: 5 },
@@ -1644,7 +1631,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     ironDoor: {
-      inputs: [{ item: mc.ironDoor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.ironDoor }],
       outputs: [
         { item: mc.ironIngot, amount: 2 },
         { item: tf.slag, chance: 10 },
@@ -1652,17 +1639,17 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     ironExcavator: {
-      inputs: [{ item: tf.ironExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.ironExcavator }],
       outputs: [{ item: mc.ironIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     ironFishingRod: {
-      inputs: [{ item: tf.ironFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.ironFishingRod }],
       outputs: [{ item: mc.ironIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     ironGear: {
-      inputs: [{ item: tf.ironGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.ironGear }],
       outputs: [
         { item: mc.ironIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1670,7 +1657,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     ironHammer: {
-      inputs: [{ item: tf.ironHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.ironHammer }],
       outputs: [
         { item: mc.ironIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1678,17 +1665,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     ironPlate: {
-      inputs: [{ item: tf.ironPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.ironPlate }],
       outputs: [{ item: mc.ironIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     ironReinforcedBow: {
-      inputs: [{ item: tf.ironReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.ironReinforcedBow }],
       outputs: [{ item: mc.ironIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     ironShield: {
-      inputs: [{ item: tf.ironShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.ironShield }],
       outputs: [
         { item: mc.ironIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1696,12 +1683,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     ironSickle: {
-      inputs: [{ item: tf.ironSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.ironSickle }],
       outputs: [{ item: mc.ironIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     ironTrapdoor: {
-      inputs: [{ item: mc.ironTrapdoor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.ironTrapdoor }],
       outputs: [
         { item: mc.ironIngot, amount: 3 },
         { item: tf.slag, chance: 5 },
@@ -1709,12 +1696,12 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     leadAxe: {
-      inputs: [{ item: tf.leadAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadAxe }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadBoots: {
-      inputs: [{ item: tf.leadBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadBoots }],
       outputs: [
         { item: tf.leadIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1722,7 +1709,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     leadChestplate: {
-      inputs: [{ item: tf.leadChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadChestplate }],
       outputs: [
         { item: tf.leadIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -1730,17 +1717,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     leadExcavator: {
-      inputs: [{ item: tf.leadExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadExcavator }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadFishingRod: {
-      inputs: [{ item: tf.leadFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadFishingRod }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadGear: {
-      inputs: [{ item: tf.leadGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadGear }],
       outputs: [
         { item: tf.leadIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1748,7 +1735,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     leadHammer: {
-      inputs: [{ item: tf.leadHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadHammer }],
       outputs: [
         { item: tf.leadIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1756,7 +1743,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     leadHelmet: {
-      inputs: [{ item: tf.leadHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadHelmet }],
       outputs: [
         { item: tf.leadIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1764,12 +1751,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     leadHoe: {
-      inputs: [{ item: tf.leadHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadHoe }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadHorseArmor: {
-      inputs: [{ item: tf.leadHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadHorseArmor }],
       outputs: [
         { item: tf.leadIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1777,7 +1764,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     leadLeggings: {
-      inputs: [{ item: tf.leadLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadLeggings }],
       outputs: [
         { item: tf.leadIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1785,27 +1772,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     leadPickaxe: {
-      inputs: [{ item: tf.leadPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadPickaxe }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadPlate: {
-      inputs: [{ item: tf.leadPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadPlate }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     leadReinforcedBow: {
-      inputs: [{ item: tf.leadReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadReinforcedBow }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadShears: {
-      inputs: [{ item: tf.leadShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadShears }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadShield: {
-      inputs: [{ item: tf.leadShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadShield }],
       outputs: [
         { item: tf.leadIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1813,22 +1800,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     leadShovel: {
-      inputs: [{ item: tf.leadShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadShovel }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadSickle: {
-      inputs: [{ item: tf.leadSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadSickle }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     leadSword: {
-      inputs: [{ item: tf.leadSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.leadSword }],
       outputs: [{ item: tf.leadIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     lumiumGear: {
-      inputs: [{ item: tf.lumiumGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.lumiumGear }],
       outputs: [
         { item: tf.lumiumIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1836,12 +1823,12 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     lumiumPlate: {
-      inputs: [{ item: tf.lumiumPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.lumiumPlate }],
       outputs: [{ item: tf.lumiumIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     manaInfusedGear: {
-      inputs: [{ item: tf.manaInfusedGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.manaInfusedGear }],
       outputs: [
         { item: tf.manaInfusedIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1849,17 +1836,17 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     manaInfusedPlate: {
-      inputs: [{ item: tf.manaInfusedPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.manaInfusedPlate }],
       outputs: [{ item: tf.manaInfusedIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     metalAxe: {
-      inputs: [{ itemGroup: tfItemGroups.metalAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalAxe }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalBoots: {
-      inputs: [{ itemGroup: tfItemGroups.metalBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalBoots }],
       outputs: [
         { itemGroup: tfItemGroups.equipmentMetalIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1867,7 +1854,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     metalChestplate: {
-      inputs: [{ itemGroup: tfItemGroups.metalChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalChestplate }],
       outputs: [
         { itemGroup: tfItemGroups.equipmentMetalIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -1875,17 +1862,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     metalExcavator: {
-      inputs: [{ itemGroup: tfItemGroups.metalExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalExcavator }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalFishingRod: {
-      inputs: [{ itemGroup: tfItemGroups.metalFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalFishingRod }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalGear: {
-      inputs: [{ itemGroup: tfItemGroups.metalGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalGear }],
       outputs: [
         { itemGroup: tfItemGroups.metalIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1893,7 +1880,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     metalHammer: {
-      inputs: [{ itemGroup: tfItemGroups.metalHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalHammer }],
       outputs: [
         { itemGroup: tfItemGroups.equipmentMetalIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1901,7 +1888,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     metalHelmet: {
-      inputs: [{ itemGroup: tfItemGroups.metalHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalHelmet }],
       outputs: [
         { itemGroup: tfItemGroups.equipmentMetalIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1909,12 +1896,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     metalHoe: {
-      inputs: [{ itemGroup: tfItemGroups.metalHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalHoe }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalHorseArmor: {
-      inputs: [{ itemGroup: tfItemGroups.metalHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalHorseArmor }],
       outputs: [
         { itemGroup: tfItemGroups.equipmentMetalIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -1922,7 +1909,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     metalLeggings: {
-      inputs: [{ itemGroup: tfItemGroups.metalLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalLeggings }],
       outputs: [
         { itemGroup: tfItemGroups.equipmentMetalIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1930,27 +1917,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     metalPickaxe: {
-      inputs: [{ itemGroup: tfItemGroups.metalPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalPickaxe }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalPlate: {
-      inputs: [{ itemGroup: tfItemGroups.metalPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalPlate }],
       outputs: [{ itemGroup: tfItemGroups.metalIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     metalReinforcedBow: {
-      inputs: [{ itemGroup: tfItemGroups.metalReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalReinforcedBow }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalShears: {
-      inputs: [{ itemGroup: tfItemGroups.metalShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalShears }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalShield: {
-      inputs: [{ itemGroup: tfItemGroups.metalShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalShield }],
       outputs: [
         { itemGroup: tfItemGroups.equipmentMetalIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -1958,22 +1945,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     metalShovel: {
-      inputs: [{ itemGroup: tfItemGroups.metalShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalShovel }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalSickle: {
-      inputs: [{ itemGroup: tfItemGroups.metalSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalSickle }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     metalSword: {
-      inputs: [{ itemGroup: tfItemGroups.metalSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { itemGroup: tfItemGroups.metalSword }],
       outputs: [{ itemGroup: tfItemGroups.equipmentMetalIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     minecart: {
-      inputs: [{ item: mc.minecart }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.minecart }],
       outputs: [
         { item: mc.ironIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1981,7 +1968,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     minecartWithChest: {
-      inputs: [{ item: mc.minecartWithChest }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.minecartWithChest }],
       outputs: [
         { item: mc.ironIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -1989,7 +1976,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     minecartWithFurnace: {
-      inputs: [{ item: mc.minecartWithFurnace }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.minecartWithFurnace }],
       outputs: [
         { item: mc.ironIngot, amount: 4 },
         { item: tf.slag, chance: 30 },
@@ -1997,7 +1984,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     minecartWithHopper: {
-      inputs: [{ item: mc.minecartWithHopper }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.minecartWithHopper }],
       outputs: [
         { item: mc.ironIngot, amount: 8 },
         { item: tf.slag, chance: 20 },
@@ -2005,12 +1992,12 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     nickelAxe: {
-      inputs: [{ item: tf.nickelAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelAxe }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelBoots: {
-      inputs: [{ item: tf.nickelBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelBoots }],
       outputs: [
         { item: tf.nickelIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2018,7 +2005,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     nickelChestplate: {
-      inputs: [{ item: tf.nickelChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelChestplate }],
       outputs: [
         { item: tf.nickelIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -2026,17 +2013,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     nickelExcavator: {
-      inputs: [{ item: tf.nickelExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelExcavator }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelFishingRod: {
-      inputs: [{ item: tf.nickelFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelFishingRod }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelGear: {
-      inputs: [{ item: tf.nickelGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelGear }],
       outputs: [
         { item: tf.nickelIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -2044,7 +2031,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     nickelHammer: {
-      inputs: [{ item: tf.nickelHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelHammer }],
       outputs: [
         { item: tf.nickelIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2052,7 +2039,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     nickelHelmet: {
-      inputs: [{ item: tf.nickelHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelHelmet }],
       outputs: [
         { item: tf.nickelIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2060,12 +2047,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     nickelHoe: {
-      inputs: [{ item: tf.nickelHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelHoe }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelHorseArmor: {
-      inputs: [{ item: tf.nickelHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelHorseArmor }],
       outputs: [
         { item: tf.nickelIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2073,7 +2060,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     nickelLeggings: {
-      inputs: [{ item: tf.nickelLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelLeggings }],
       outputs: [
         { item: tf.nickelIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2081,27 +2068,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     nickelPickaxe: {
-      inputs: [{ item: tf.nickelPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelPickaxe }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelPlate: {
-      inputs: [{ item: tf.nickelPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelPlate }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     nickelReinforcedBow: {
-      inputs: [{ item: tf.nickelReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelReinforcedBow }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelShears: {
-      inputs: [{ item: tf.nickelShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelShears }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelShield: {
-      inputs: [{ item: tf.nickelShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelShield }],
       outputs: [
         { item: tf.nickelIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2109,27 +2096,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     nickelShovel: {
-      inputs: [{ item: tf.nickelShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelShovel }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelSickle: {
-      inputs: [{ item: tf.nickelSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelSickle }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     nickelSword: {
-      inputs: [{ item: tf.nickelSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.nickelSword }],
       outputs: [{ item: tf.nickelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumAxe: {
-      inputs: [{ item: tf.platinumAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumAxe }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumBoots: {
-      inputs: [{ item: tf.platinumBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumBoots }],
       outputs: [
         { item: tf.platinumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2137,7 +2124,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     platinumChestplate: {
-      inputs: [{ item: tf.platinumChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumChestplate }],
       outputs: [
         { item: tf.platinumIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -2145,17 +2132,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     platinumExcavator: {
-      inputs: [{ item: tf.platinumExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumExcavator }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumFishingRod: {
-      inputs: [{ item: tf.platinumFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumFishingRod }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumGear: {
-      inputs: [{ item: tf.platinumGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumGear }],
       outputs: [
         { item: tf.platinumIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -2163,7 +2150,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     platinumHammer: {
-      inputs: [{ item: tf.platinumHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumHammer }],
       outputs: [
         { item: tf.platinumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2171,7 +2158,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     platinumHelmet: {
-      inputs: [{ item: tf.platinumHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumHelmet }],
       outputs: [
         { item: tf.platinumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2179,12 +2166,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     platinumHoe: {
-      inputs: [{ item: tf.platinumHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumHoe }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumHorseArmor: {
-      inputs: [{ item: tf.platinumHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumHorseArmor }],
       outputs: [
         { item: tf.platinumIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2192,7 +2179,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     platinumLeggings: {
-      inputs: [{ item: tf.platinumLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumLeggings }],
       outputs: [
         { item: tf.platinumIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2200,27 +2187,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     platinumPickaxe: {
-      inputs: [{ item: tf.platinumPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumPickaxe }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumPlate: {
-      inputs: [{ item: tf.platinumPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumPlate }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     platinumReinforcedBow: {
-      inputs: [{ item: tf.platinumReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumReinforcedBow }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumShears: {
-      inputs: [{ item: tf.platinumShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumShears }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumShield: {
-      inputs: [{ item: tf.platinumShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumShield }],
       outputs: [
         { item: tf.platinumIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2228,22 +2215,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     platinumShovel: {
-      inputs: [{ item: tf.platinumShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumShovel }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumSickle: {
-      inputs: [{ item: tf.platinumSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumSickle }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     platinumSword: {
-      inputs: [{ item: tf.platinumSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.platinumSword }],
       outputs: [{ item: tf.platinumIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     poweredRail: {
-      inputs: [{ item: mc.poweredRail }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.poweredRail }],
       outputs: [
         { item: mc.goldNugget, amount: 6 },
         { item: tf.slag, chance: 10 },
@@ -2251,7 +2238,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     rail: {
-      inputs: [{ item: mc.rail }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.rail }],
       outputs: [
         { item: mc.ironNugget, amount: 3 },
         { item: tf.slag, chance: 5 },
@@ -2259,7 +2246,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     signalumGear: {
-      inputs: [{ item: tf.signalumGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.signalumGear }],
       outputs: [
         { item: tf.signalumIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -2267,17 +2254,17 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     signalumPlate: {
-      inputs: [{ item: tf.signalumPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.signalumPlate }],
       outputs: [{ item: tf.signalumIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     silverAxe: {
-      inputs: [{ item: tf.silverAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverAxe }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverBoots: {
-      inputs: [{ item: tf.silverBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverBoots }],
       outputs: [
         { item: tf.silverIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2285,7 +2272,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     silverChestplate: {
-      inputs: [{ item: tf.silverChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverChestplate }],
       outputs: [
         { item: tf.silverIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -2293,17 +2280,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     silverExcavator: {
-      inputs: [{ item: tf.silverExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverExcavator }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverFishingRod: {
-      inputs: [{ item: tf.silverFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverFishingRod }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverGear: {
-      inputs: [{ item: tf.silverGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverGear }],
       outputs: [
         { item: tf.silverIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -2311,7 +2298,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     silverHammer: {
-      inputs: [{ item: tf.silverHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverHammer }],
       outputs: [
         { item: tf.silverIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2319,7 +2306,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     silverHelmet: {
-      inputs: [{ item: tf.silverHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverHelmet }],
       outputs: [
         { item: tf.silverIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2327,12 +2314,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     silverHoe: {
-      inputs: [{ item: tf.silverHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverHoe }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverHorseArmor: {
-      inputs: [{ item: tf.silverHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverHorseArmor }],
       outputs: [
         { item: tf.silverIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2340,7 +2327,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     silverLeggings: {
-      inputs: [{ item: tf.silverLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverLeggings }],
       outputs: [
         { item: tf.silverIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2348,27 +2335,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     silverPickaxe: {
-      inputs: [{ item: tf.silverPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverPickaxe }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverPlate: {
-      inputs: [{ item: tf.silverPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverPlate }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     silverReinforcedBow: {
-      inputs: [{ item: tf.silverReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverReinforcedBow }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverShears: {
-      inputs: [{ item: tf.silverShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverShears }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverShield: {
-      inputs: [{ item: tf.silverShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverShield }],
       outputs: [
         { item: tf.silverIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2376,22 +2363,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     silverShovel: {
-      inputs: [{ item: tf.silverShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverShovel }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverSickle: {
-      inputs: [{ item: tf.silverSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverSickle }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     silverSword: {
-      inputs: [{ item: tf.silverSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.silverSword }],
       outputs: [{ item: tf.silverIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     slightlyDamagedAnvil: {
-      inputs: [{ item: mc.slightlyDamagedAnvil }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.slightlyDamagedAnvil }],
       outputs: [
         { item: mc.ironIngot, amount: 23 },
         { item: tf.slag, chance: 75 },
@@ -2399,12 +2386,12 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     steelAxe: {
-      inputs: [{ item: tf.steelAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelAxe }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelBoots: {
-      inputs: [{ item: tf.steelBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelBoots }],
       outputs: [
         { item: tf.steelIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2412,7 +2399,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     steelChestplate: {
-      inputs: [{ item: tf.steelChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelChestplate }],
       outputs: [
         { item: tf.steelIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -2420,17 +2407,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     steelExcavator: {
-      inputs: [{ item: tf.steelExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelExcavator }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelFishingRod: {
-      inputs: [{ item: tf.steelFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelFishingRod }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelGear: {
-      inputs: [{ item: tf.steelGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelGear }],
       outputs: [
         { item: tf.steelIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -2438,7 +2425,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     steelHammer: {
-      inputs: [{ item: tf.steelHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelHammer }],
       outputs: [
         { item: tf.steelIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2446,7 +2433,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     steelHelmet: {
-      inputs: [{ item: tf.steelHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelHelmet }],
       outputs: [
         { item: tf.steelIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2454,12 +2441,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     steelHoe: {
-      inputs: [{ item: tf.steelHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelHoe }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelHorseArmor: {
-      inputs: [{ item: tf.steelHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelHorseArmor }],
       outputs: [
         { item: tf.steelIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2467,7 +2454,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     steelLeggings: {
-      inputs: [{ item: tf.steelLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelLeggings }],
       outputs: [
         { item: tf.steelIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2475,27 +2462,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     steelPickaxe: {
-      inputs: [{ item: tf.steelPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelPickaxe }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelPlate: {
-      inputs: [{ item: tf.steelPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelPlate }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     steelReinforcedBow: {
-      inputs: [{ item: tf.steelReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelReinforcedBow }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelShears: {
-      inputs: [{ item: tf.steelShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelShears }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelShield: {
-      inputs: [{ item: tf.steelShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelShield }],
       outputs: [
         { item: tf.steelIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2503,27 +2490,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     steelShovel: {
-      inputs: [{ item: tf.steelShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelShovel }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelSickle: {
-      inputs: [{ item: tf.steelSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelSickle }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     steelSword: {
-      inputs: [{ item: tf.steelSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.steelSword }],
       outputs: [{ item: tf.steelIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinAxe: {
-      inputs: [{ item: tf.tinAxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinAxe }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinBoots: {
-      inputs: [{ item: tf.tinBoots }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinBoots }],
       outputs: [
         { item: tf.tinIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2531,7 +2518,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     tinChestplate: {
-      inputs: [{ item: tf.tinChestplate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinChestplate }],
       outputs: [
         { item: tf.tinIngot, amount: 4 },
         { item: tf.slag, chance: 25 },
@@ -2539,17 +2526,17 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     tinExcavator: {
-      inputs: [{ item: tf.tinExcavator }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinExcavator }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinFishingRod: {
-      inputs: [{ item: tf.tinFishingRod }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinFishingRod }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinGear: {
-      inputs: [{ item: tf.tinGear }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinGear }],
       outputs: [
         { item: tf.tinIngot, amount: 4 },
         { item: tf.slag, chance: 20 },
@@ -2557,7 +2544,7 @@ export default defineRecipes(smelter, {
       energy: 3_000,
     },
     tinHammer: {
-      inputs: [{ item: tf.tinHammer }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinHammer }],
       outputs: [
         { item: tf.tinIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2565,7 +2552,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     tinHelmet: {
-      inputs: [{ item: tf.tinHelmet }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinHelmet }],
       outputs: [
         { item: tf.tinIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2573,12 +2560,12 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     tinHoe: {
-      inputs: [{ item: tf.tinHoe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinHoe }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinHorseArmor: {
-      inputs: [{ item: tf.tinHorseArmor }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinHorseArmor }],
       outputs: [
         { item: tf.tinIngot, amount: 2 },
         { item: tf.slag, chance: 15 },
@@ -2586,7 +2573,7 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     tinLeggings: {
-      inputs: [{ item: tf.tinLeggings }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinLeggings }],
       outputs: [
         { item: tf.tinIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2594,27 +2581,27 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     tinPickaxe: {
-      inputs: [{ item: tf.tinPickaxe }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinPickaxe }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinPlate: {
-      inputs: [{ item: tf.tinPlate }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinPlate }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 2_000,
     },
     tinReinforcedBow: {
-      inputs: [{ item: tf.tinReinforcedBow }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinReinforcedBow }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinShears: {
-      inputs: [{ item: tf.tinShears }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinShears }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinShield: {
-      inputs: [{ item: tf.tinShield }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinShield }],
       outputs: [
         { item: tf.tinIngot, amount: 3 },
         { item: tf.slag, chance: 20 },
@@ -2622,22 +2609,22 @@ export default defineRecipes(smelter, {
       energy: 6_000,
     },
     tinShovel: {
-      inputs: [{ item: tf.tinShovel }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinShovel }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinSickle: {
-      inputs: [{ item: tf.tinSickle }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinSickle }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     tinSword: {
-      inputs: [{ item: tf.tinSword }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: tf.tinSword }],
       outputs: [{ item: tf.tinIngot }, { item: tf.slag, chance: 10 }],
       energy: 6_000,
     },
     veryDamagedAnvil: {
-      inputs: [{ item: mc.veryDamagedAnvil }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.veryDamagedAnvil }],
       outputs: [
         { item: mc.ironIngot, amount: 15 },
         { item: tf.slag, chance: 100 },
@@ -2645,7 +2632,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     weightedPressurePlateHeavy: {
-      inputs: [{ item: mc.weightedPressurePlateHeavy }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.weightedPressurePlateHeavy }],
       outputs: [
         { item: mc.ironIngot, amount: 2 },
         { item: tf.slag, chance: 10 },
@@ -2653,7 +2640,7 @@ export default defineRecipes(smelter, {
       energy: 4_000,
     },
     weightedPressurePlateLight: {
-      inputs: [{ item: mc.weightedPressurePlateLight }, { item: mc.sand }],
+      inputs: [{ item: mc.sand }, { item: mc.weightedPressurePlateLight }],
       outputs: [
         { item: mc.goldIngot, amount: 2 },
         { item: tf.slag, chance: 10 },
@@ -2694,7 +2681,7 @@ export default defineRecipes(smelter, {
     },
   },
   stoneBricks: {
-    inputs: [{ item: mc.cobblestone, amount: 2 }, { item: mc.sand }],
+    inputs: [{ item: mc.sand }, { item: mc.cobblestone, amount: 2 }],
     outputs: [{ item: mc.stoneBricks }, { item: tf.slag, chance: 100 }],
     energy: 4_000,
   },

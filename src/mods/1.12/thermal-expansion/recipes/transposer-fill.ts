@@ -302,7 +302,7 @@ export default defineRecipes(transposerFill, {
   wetSponge: {
     inputs: [{ item: mc.sponge }, { fluid: mcFluids.water, amount: 1_000 }],
     outputs: [{ item: mc.wetSponge }],
-    energy: 4_000,
+    energy: 400,
   },
   zephyreanAerotheumBucket: {
     inputs: [{ item: mc.bucket }, { fluid: tfFluids.zephyreanAerotheum, amount: 1_000 }],

@@ -535,7 +535,7 @@ export default defineRecipes(crafting, {
   augmentSaplingInfuser: {
     inputs: [
       null,
-      { item: tf.signalumGear },
+      { item: tf.invarGear },
       null,
       { item: tf.lumiumPlate },
       { item: tf.redstoneServo },
@@ -1194,6 +1194,7 @@ export default defineRecipes(crafting, {
       { item: tf.copperIngot },
     ],
     outputs: [{ item: te.reservoir1 }],
+    note: 'Stored fluid is retained.',
   },
   reservoir2: {
     inputs: [
@@ -1207,6 +1208,7 @@ export default defineRecipes(crafting, {
       { item: tf.invarIngot },
     ],
     outputs: [{ item: te.reservoir2 }],
+    note: 'Stored fluid is retained.',
   },
   reservoir3: {
     inputs: [
@@ -1220,6 +1222,7 @@ export default defineRecipes(crafting, {
       { item: tf.electrumIngot },
     ],
     outputs: [{ item: te.reservoir3 }],
+    note: 'Stored fluid is retained.',
   },
   reservoir4: {
     inputs: [
@@ -1233,6 +1236,7 @@ export default defineRecipes(crafting, {
       { item: tf.signalumIngot },
     ],
     outputs: [{ item: te.reservoir4 }],
+    note: 'Stored fluid is retained.',
   },
   reusableMorb: {
     inputs: [

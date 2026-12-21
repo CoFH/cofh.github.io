@@ -17,6 +17,7 @@ export default defineRecipes(crafting, {
       { item: mc.diamond },
     ],
     outputs: [{ item: vps.diamondSatchel }],
+    note: 'Stored items are retained.',
   },
   emeraldSatchel: {
     inputs: [
@@ -30,6 +31,7 @@ export default defineRecipes(crafting, {
       { item: mc.emerald },
     ],
     outputs: [{ item: vps.emeraldSatchel }],
+    note: 'Stored items are retained.',
   },
   goldSatchel: {
     inputs: [
@@ -43,6 +45,7 @@ export default defineRecipes(crafting, {
       { item: mc.goldIngot },
     ],
     outputs: [{ item: vps.goldSatchel }],
+    note: 'Stored items are retained.',
   },
   ironSatchel: {
     inputs: [
@@ -56,6 +59,7 @@ export default defineRecipes(crafting, {
       { item: mc.ironIngot },
     ],
     outputs: [{ item: vps.ironSatchel }],
+    note: 'Stored items are retained.',
   },
   satchel: {
     inputs: [

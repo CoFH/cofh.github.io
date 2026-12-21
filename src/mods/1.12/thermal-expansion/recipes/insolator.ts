@@ -16,8 +16,8 @@ export default defineRecipes(insolator, {
   phytoGro: {
     beetroot: {
       inputs: [
-        { item: mc.beetrootSeeds },
         { item: tf.phytoGro },
+        { item: mc.beetrootSeeds },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [
@@ -29,8 +29,8 @@ export default defineRecipes(insolator, {
     },
     cactus: {
       inputs: [
-        { item: mc.cactus },
         { item: tf.phytoGro },
+        { item: mc.cactus },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ item: mc.cactus, amount: 2 }],
@@ -39,8 +39,8 @@ export default defineRecipes(insolator, {
     },
     carrot: {
       inputs: [
-        { item: mc.carrot },
         { item: tf.phytoGro },
+        { item: mc.carrot },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ item: mc.carrot, amount: 3 }],
@@ -49,8 +49,8 @@ export default defineRecipes(insolator, {
     },
     chorusFruit: {
       inputs: [
-        { item: mc.chorusFlower },
         { item: tf.phytoGro },
+        { item: mc.chorusFlower },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [
@@ -62,8 +62,8 @@ export default defineRecipes(insolator, {
     },
     cocoaBeans: {
       inputs: [
-        { item: mc.cocoaBeans },
         { item: tf.phytoGro },
+        { item: mc.cocoaBeans },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ item: mc.cocoaBeans, amount: 3 }],
@@ -72,8 +72,8 @@ export default defineRecipes(insolator, {
     },
     flower: {
       inputs: [
-        { itemGroup: mcItemGroups.flower },
         { item: tf.phytoGro },
+        { itemGroup: mcItemGroups.flower },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ itemGroup: mcItemGroups.flower, amount: 3 }],
@@ -82,8 +82,8 @@ export default defineRecipes(insolator, {
     },
     lilyPad: {
       inputs: [
-        { item: mc.lilyPad },
         { item: tf.phytoGro },
+        { item: mc.lilyPad },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ item: mc.lilyPad, amount: 2 }],
@@ -92,8 +92,8 @@ export default defineRecipes(insolator, {
     },
     melon: {
       inputs: [
-        { item: mc.melonSeeds },
         { item: tf.phytoGro },
+        { item: mc.melonSeeds },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ item: mc.melon }, { item: mc.melonSeeds, chance: 100 }],
@@ -102,8 +102,8 @@ export default defineRecipes(insolator, {
     },
     mushroom: {
       inputs: [
-        { itemGroup: mcItemGroups.mushroom },
         { item: tf.phytoGro },
+        { itemGroup: mcItemGroups.mushroom },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ itemGroup: mcItemGroups.mushroom, amount: 2 }],
@@ -112,8 +112,8 @@ export default defineRecipes(insolator, {
     },
     netherWart: {
       inputs: [
-        { item: mc.netherWart },
         { item: tf.phytoGro },
+        { item: mc.netherWart },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ item: mc.netherWart, amount: 2 }],
@@ -122,8 +122,8 @@ export default defineRecipes(insolator, {
     },
     potato: {
       inputs: [
-        { item: mc.potato },
         { item: tf.phytoGro },
+        { item: mc.potato },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [
@@ -135,8 +135,8 @@ export default defineRecipes(insolator, {
     },
     pumpkin: {
       inputs: [
-        { item: mc.pumpkinSeeds },
         { item: tf.phytoGro },
+        { item: mc.pumpkinSeeds },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ item: mc.pumpkin }, { item: mc.pumpkinSeeds, chance: 100 }],
@@ -145,8 +145,8 @@ export default defineRecipes(insolator, {
     },
     sugarCanes: {
       inputs: [
-        { item: mc.sugarCanes },
         { item: tf.phytoGro },
+        { item: mc.sugarCanes },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ item: mc.sugarCanes, amount: 2 }],
@@ -155,8 +155,8 @@ export default defineRecipes(insolator, {
     },
     tallFlower: {
       inputs: [
-        { itemGroup: mcItemGroups.tallFlower },
         { item: tf.phytoGro },
+        { itemGroup: mcItemGroups.tallFlower },
         { fluid: mcFluids.water, amount: 1_200 },
       ],
       outputs: [{ itemGroup: mcItemGroups.tallFlower, amount: 2 }],
@@ -164,13 +164,13 @@ export default defineRecipes(insolator, {
       energy: 4_800,
     },
     vines: {
-      inputs: [{ item: mc.vines }, { item: tf.phytoGro }, { fluid: mcFluids.water, amount: 1_200 }],
+      inputs: [{ item: tf.phytoGro }, { item: mc.vines }, { fluid: mcFluids.water, amount: 1_200 }],
       outputs: [{ item: mc.vines, amount: 2 }],
       amountSuffix: true,
       energy: 4_800,
     },
     wheat: {
-      inputs: [{ item: mc.seeds }, { item: tf.phytoGro }, { fluid: mcFluids.water, amount: 1_200 }],
+      inputs: [{ item: tf.phytoGro }, { item: mc.seeds }, { fluid: mcFluids.water, amount: 1_200 }],
       outputs: [
         { item: mc.wheat, amount: 2 },
         { item: mc.seeds, chance: 110 },
@@ -182,8 +182,8 @@ export default defineRecipes(insolator, {
   richPhytoGro: {
     beetroot: {
       inputs: [
-        { item: mc.beetrootSeeds },
         { item: tf.richPhytoGro },
+        { item: mc.beetrootSeeds },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [
@@ -195,8 +195,8 @@ export default defineRecipes(insolator, {
     },
     cactus: {
       inputs: [
-        { item: mc.cactus },
         { item: tf.richPhytoGro },
+        { item: mc.cactus },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ item: mc.cactus, amount: 4 }],
@@ -205,8 +205,8 @@ export default defineRecipes(insolator, {
     },
     carrot: {
       inputs: [
-        { item: mc.carrot },
         { item: tf.richPhytoGro },
+        { item: mc.carrot },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ item: mc.carrot, amount: 6 }],
@@ -215,8 +215,8 @@ export default defineRecipes(insolator, {
     },
     chorusFruit: {
       inputs: [
-        { item: mc.chorusFlower },
         { item: tf.richPhytoGro },
+        { item: mc.chorusFlower },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [
@@ -228,8 +228,8 @@ export default defineRecipes(insolator, {
     },
     cocoaBeans: {
       inputs: [
-        { item: mc.cocoaBeans },
         { item: tf.richPhytoGro },
+        { item: mc.cocoaBeans },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ item: mc.cocoaBeans, amount: 6 }],
@@ -238,8 +238,8 @@ export default defineRecipes(insolator, {
     },
     flower: {
       inputs: [
-        { itemGroup: mcItemGroups.flower },
         { item: tf.richPhytoGro },
+        { itemGroup: mcItemGroups.flower },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ itemGroup: mcItemGroups.flower, amount: 6 }],
@@ -248,8 +248,8 @@ export default defineRecipes(insolator, {
     },
     lilyPad: {
       inputs: [
-        { item: mc.lilyPad },
         { item: tf.richPhytoGro },
+        { item: mc.lilyPad },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ item: mc.lilyPad, amount: 4 }],
@@ -258,8 +258,8 @@ export default defineRecipes(insolator, {
     },
     melon: {
       inputs: [
-        { item: mc.melonSeeds },
         { item: tf.richPhytoGro },
+        { item: mc.melonSeeds },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [
@@ -271,8 +271,8 @@ export default defineRecipes(insolator, {
     },
     mushroom: {
       inputs: [
-        { itemGroup: mcItemGroups.mushroom },
         { item: tf.richPhytoGro },
+        { itemGroup: mcItemGroups.mushroom },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ itemGroup: mcItemGroups.mushroom, amount: 4 }],
@@ -281,8 +281,8 @@ export default defineRecipes(insolator, {
     },
     netherWart: {
       inputs: [
-        { item: mc.netherWart },
         { item: tf.richPhytoGro },
+        { item: mc.netherWart },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ item: mc.netherWart, amount: 4 }],
@@ -291,8 +291,8 @@ export default defineRecipes(insolator, {
     },
     potato: {
       inputs: [
-        { item: mc.potato },
         { item: tf.richPhytoGro },
+        { item: mc.potato },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [
@@ -304,8 +304,8 @@ export default defineRecipes(insolator, {
     },
     pumpkin: {
       inputs: [
-        { item: mc.pumpkinSeeds },
         { item: tf.richPhytoGro },
+        { item: mc.pumpkinSeeds },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [
@@ -317,8 +317,8 @@ export default defineRecipes(insolator, {
     },
     sugarCanes: {
       inputs: [
-        { item: mc.sugarCanes },
         { item: tf.richPhytoGro },
+        { item: mc.sugarCanes },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ item: mc.sugarCanes, amount: 4 }],
@@ -327,8 +327,8 @@ export default defineRecipes(insolator, {
     },
     tallFlower: {
       inputs: [
-        { itemGroup: mcItemGroups.tallFlower },
         { item: tf.richPhytoGro },
+        { itemGroup: mcItemGroups.tallFlower },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ itemGroup: mcItemGroups.tallFlower, amount: 4 }],
@@ -337,8 +337,8 @@ export default defineRecipes(insolator, {
     },
     vines: {
       inputs: [
-        { item: mc.vines },
         { item: tf.richPhytoGro },
+        { item: mc.vines },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [{ item: mc.vines, amount: 4 }],
@@ -347,8 +347,8 @@ export default defineRecipes(insolator, {
     },
     wheat: {
       inputs: [
-        { item: mc.seeds },
         { item: tf.richPhytoGro },
+        { item: mc.seeds },
         { fluid: mcFluids.water, amount: 1_800 },
       ],
       outputs: [
@@ -362,8 +362,8 @@ export default defineRecipes(insolator, {
   fluxedPhytoGro: {
     beetroot: {
       inputs: [
-        { item: mc.beetrootSeeds },
         { item: tf.fluxedPhytoGro },
+        { item: mc.beetrootSeeds },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [
@@ -375,8 +375,8 @@ export default defineRecipes(insolator, {
     },
     cactus: {
       inputs: [
-        { item: mc.cactus },
         { item: tf.fluxedPhytoGro },
+        { item: mc.cactus },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ item: mc.cactus, amount: 6 }],
@@ -385,8 +385,8 @@ export default defineRecipes(insolator, {
     },
     carrot: {
       inputs: [
-        { item: mc.carrot },
         { item: tf.fluxedPhytoGro },
+        { item: mc.carrot },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ item: mc.carrot, amount: 9 }],
@@ -395,8 +395,8 @@ export default defineRecipes(insolator, {
     },
     chorusFruit: {
       inputs: [
-        { item: mc.chorusFlower },
         { item: tf.fluxedPhytoGro },
+        { item: mc.chorusFlower },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [
@@ -408,8 +408,8 @@ export default defineRecipes(insolator, {
     },
     cocoaBeans: {
       inputs: [
-        { item: mc.cocoaBeans },
         { item: tf.fluxedPhytoGro },
+        { item: mc.cocoaBeans },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ item: mc.cocoaBeans, amount: 9 }],
@@ -418,8 +418,8 @@ export default defineRecipes(insolator, {
     },
     flower: {
       inputs: [
-        { itemGroup: mcItemGroups.flower },
         { item: tf.fluxedPhytoGro },
+        { itemGroup: mcItemGroups.flower },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ itemGroup: mcItemGroups.flower, amount: 9 }],
@@ -428,8 +428,8 @@ export default defineRecipes(insolator, {
     },
     lilyPad: {
       inputs: [
-        { item: mc.lilyPad },
         { item: tf.fluxedPhytoGro },
+        { item: mc.lilyPad },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ item: mc.lilyPad, amount: 6 }],
@@ -438,8 +438,8 @@ export default defineRecipes(insolator, {
     },
     melon: {
       inputs: [
-        { item: mc.melonSeeds },
         { item: tf.fluxedPhytoGro },
+        { item: mc.melonSeeds },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [
@@ -451,8 +451,8 @@ export default defineRecipes(insolator, {
     },
     mushroom: {
       inputs: [
-        { itemGroup: mcItemGroups.mushroom },
         { item: tf.fluxedPhytoGro },
+        { itemGroup: mcItemGroups.mushroom },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ itemGroup: mcItemGroups.mushroom, amount: 6 }],
@@ -461,8 +461,8 @@ export default defineRecipes(insolator, {
     },
     netherWart: {
       inputs: [
-        { item: mc.netherWart },
         { item: tf.fluxedPhytoGro },
+        { item: mc.netherWart },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ item: mc.netherWart, amount: 6 }],
@@ -471,8 +471,8 @@ export default defineRecipes(insolator, {
     },
     potato: {
       inputs: [
-        { item: mc.potato },
         { item: tf.fluxedPhytoGro },
+        { item: mc.potato },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [
@@ -484,8 +484,8 @@ export default defineRecipes(insolator, {
     },
     pumpkin: {
       inputs: [
-        { item: mc.pumpkinSeeds },
         { item: tf.fluxedPhytoGro },
+        { item: mc.pumpkinSeeds },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [
@@ -497,8 +497,8 @@ export default defineRecipes(insolator, {
     },
     sugarCanes: {
       inputs: [
-        { item: mc.sugarCanes },
         { item: tf.fluxedPhytoGro },
+        { item: mc.sugarCanes },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ item: mc.sugarCanes, amount: 6 }],
@@ -507,8 +507,8 @@ export default defineRecipes(insolator, {
     },
     tallFlower: {
       inputs: [
-        { itemGroup: mcItemGroups.tallFlower },
         { item: tf.fluxedPhytoGro },
+        { itemGroup: mcItemGroups.tallFlower },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ itemGroup: mcItemGroups.tallFlower, amount: 6 }],
@@ -517,8 +517,8 @@ export default defineRecipes(insolator, {
     },
     vines: {
       inputs: [
-        { item: mc.vines },
         { item: tf.fluxedPhytoGro },
+        { item: mc.vines },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [{ item: mc.vines, amount: 6 }],
@@ -527,8 +527,8 @@ export default defineRecipes(insolator, {
     },
     wheat: {
       inputs: [
-        { item: mc.seeds },
         { item: tf.fluxedPhytoGro },
+        { item: mc.seeds },
         { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [

@@ -32,7 +32,6 @@ export default defineRecipes(crafting, {
       { item: mc.boneMeal },
     ],
     outputs: [{ item: tc.wateringCan1 }],
-    note: 'Stored water is retained.',
   },
   wateringCan2: {
     inputs: [
@@ -47,7 +46,6 @@ export default defineRecipes(crafting, {
       { item: tf.phytoGro },
     ],
     outputs: [{ item: tc.wateringCan2 }],
-    note: 'Stored water is retained.',
   },
   wateringCan3: {
     inputs: [
@@ -62,7 +60,6 @@ export default defineRecipes(crafting, {
       { item: tf.richPhytoGro },
     ],
     outputs: [{ item: tc.wateringCan3 }],
-    note: 'Stored water is retained.',
   },
   wateringCan4: {
     inputs: [
@@ -77,6 +74,5 @@ export default defineRecipes(crafting, {
       { item: tf.fluxedPhytoGro },
     ],
     outputs: [{ item: tc.wateringCan4 }],
-    note: 'Stored water is retained.',
   },
 });

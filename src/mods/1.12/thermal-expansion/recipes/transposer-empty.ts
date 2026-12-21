@@ -205,7 +205,7 @@ export default defineRecipes(transposerEmpty, {
     sponge: {
       inputs: [{ item: mc.wetSponge }],
       outputs: [{ fluid: mcFluids.water, amount: 1_000 }, { item: mc.sponge }],
-      energy: 4_000,
+      energy: 400,
     },
   },
   waterBottle: {

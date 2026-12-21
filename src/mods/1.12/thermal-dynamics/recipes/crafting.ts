@@ -463,7 +463,7 @@ export default defineRecipes(crafting, {
       { item: mc.redstone },
       { item: tf.leadIngot },
     ],
-    outputs: [{ item: td.redstoneRelay }],
+    outputs: [{ item: td.redstoneRelay, amount: 2 }],
   },
   resonantFluxductEmptyOne: {
     inputs: [

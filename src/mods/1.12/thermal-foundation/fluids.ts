@@ -30,6 +30,12 @@ export default defineFluids('1.12/thermal-foundation', {
   essenceOfKnowledge: { name: 'Essence of Knowledge', rarity: 'uncommon' },
   gelidCryotheum: { name: 'Gelid Cryotheum', rarity: 'rare' },
   grassoline: { name: 'Grassoline' },
+  lingeringPotion: {
+    name: 'Lingering Potion',
+    url: 'potion-fluid/',
+    rarity: 'uncommon',
+    tooltip: ['No Effects'],
+  },
   lingeringPotionOfAbsorption: {
     name: 'Lingering Potion of Absorption',
     url: 'potion-fluid/',
@@ -149,12 +155,6 @@ export default defineFluids('1.12/thermal-foundation', {
     url: 'potion-fluid/',
     rarity: 'uncommon',
     tooltip: [mcPotions.weakness],
-  },
-  lingeringWaterBottle: {
-    name: 'Lingering Water Bottle',
-    url: 'potion-fluid/',
-    rarity: 'uncommon',
-    tooltip: ['No Effects'],
   },
   liquifactedCoal: { name: 'Liquifacted Coal' },
   mundaneLingeringPotion: {
@@ -303,6 +303,12 @@ export default defineFluids('1.12/thermal-foundation', {
   resonantEnder: { name: 'Resonant Ender', rarity: 'uncommon' },
   sap: { name: 'Sap' },
   seedOil: { name: 'Seed Oil' },
+  splashPotion: {
+    name: 'Splash Potion',
+    url: 'potion-fluid/',
+    rarity: 'uncommon',
+    tooltip: ['No Effects'],
+  },
   splashPotionOfAbsorption: {
     name: 'Splash Potion of Absorption',
     url: 'potion-fluid/',
@@ -422,12 +428,6 @@ export default defineFluids('1.12/thermal-foundation', {
     url: 'potion-fluid/',
     rarity: 'uncommon',
     tooltip: [mcPotions.weakness],
-  },
-  splashWaterBottle: {
-    name: 'Splash Water Bottle',
-    url: 'potion-fluid/',
-    rarity: 'uncommon',
-    tooltip: ['No Effects'],
   },
   steam: { name: 'Steam' },
   syrup: { name: 'Syrup' },

@@ -15,46 +15,46 @@ export default defineRecipes(insolatorTree, {
   phytoGro: {
     wood: {
       inputs: [
-        { itemGroup: mcItemGroups.sapling },
         { item: tf.phytoGro },
-        { fluid: mcFluids.water, amount: 1_200 },
+        { itemGroup: mcItemGroups.sapling },
+        { fluid: mcFluids.water, amount: 2_400 },
       ],
       outputs: [
         { itemGroup: mcItemGroups.wood, amount: 6 },
         { itemGroup: mcItemGroups.sapling, chance: 100 },
       ],
       amountSuffix: true,
-      energy: 4_800,
+      energy: 9_600,
     },
   },
   richPhytoGro: {
     wood: {
       inputs: [
-        { itemGroup: mcItemGroups.sapling },
         { item: tf.richPhytoGro },
-        { fluid: mcFluids.water, amount: 1_500 },
+        { itemGroup: mcItemGroups.sapling },
+        { fluid: mcFluids.water, amount: 3_600 },
       ],
       outputs: [
-        { itemGroup: mcItemGroups.wood, amount: 18 },
+        { itemGroup: mcItemGroups.wood, amount: 12 },
         { itemGroup: mcItemGroups.sapling, chance: 125 },
       ],
       amountSuffix: true,
-      energy: 6_000,
+      energy: 14_400,
     },
   },
   fluxedPhytoGro: {
     wood: {
       inputs: [
-        { itemGroup: mcItemGroups.sapling },
         { item: tf.fluxedPhytoGro },
-        { fluid: mcFluids.water, amount: 1_800 },
+        { itemGroup: mcItemGroups.sapling },
+        { fluid: mcFluids.water, amount: 4_800 },
       ],
       outputs: [
-        { itemGroup: mcItemGroups.wood, amount: 24 },
+        { itemGroup: mcItemGroups.wood, amount: 18 },
         { itemGroup: mcItemGroups.sapling, chance: 150 },
       ],
       amountSuffix: true,
-      energy: 7_200,
+      energy: 19_200,
     },
   },
 });
