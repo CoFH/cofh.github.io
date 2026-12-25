@@ -17,15 +17,14 @@ import type { ModListVersion } from '../mods/types.ts';
 import fuelCatalyzer from '../mods/1.12/thermal-expansion/images/augment-fuel-catalyzer.webp';
 
 interface Props {
-  title?: string;
+  title?: string[];
   description?: string;
   linkPreviewImageFallback?: typeof Astro.locals.linkPreviewImage;
   publishedDate?: Date;
   version?: ModListVersion;
 }
 
-const fullTitle =
-  Astro.props.title !== undefined ? `${Astro.props.title} · Team CoFH` : 'Team CoFH';
+const { title } = Astro.props;
 
 // Render the content now to populate Astro.locals
 const body = await Astro.slots.render('default');
@@ -105,13 +104,18 @@ const footLinks: { title: string; url: string; icon: IconName }[] = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>{fullTitle}</title>
+    <title>{title !== undefined ? `${title[0]} · Team CoFH` : 'Team CoFH'}</title>
 
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0866d6" />
 
-    <meta property="og:site_name" content="Team CoFH" />
-    <meta property="og:title" content={Astro.props.title ?? 'Team CoFH'} />
+    {title !== undefined && (
+      <meta
+        property="og:site_name"
+        content={['Team CoFH', ...title.slice(1).toReversed()].join(' › ')}
+      />
+    )}
+    <meta property="og:title" content={title?.[0] ?? 'Team CoFH'} />
     <meta property="og:type" content={publishedTimestamp !== undefined ? 'article' : 'website'} />
     <meta property="og:image" content={new URL(servedLinkPreviewImage.src, Astro.site)} />
     <meta property="og:image:type" content="image/webp" />

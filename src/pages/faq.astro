@@ -6,7 +6,7 @@ import Site from '../layouts/Site.astro';
 const groups = getHeadings().filter((heading) => heading.depth === 2);
 ---
 
-<Site title="FAQ">
+<Site title={['FAQ']}>
   <div class="wrap">
     <div class="doc-grid">
       <div data-pagefind-body>

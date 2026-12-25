@@ -5,7 +5,7 @@ import notFound from '../images/404.png';
 import Site from '../layouts/Site.astro';
 ---
 
-<Site title="Page not found">
+<Site title={['Page not found']}>
   <div class="wrap not-found">
     <Image src={notFound} alt="" loading="eager" />
 

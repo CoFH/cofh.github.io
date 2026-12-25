@@ -20,7 +20,7 @@ const { title, author } = post.data;
 const { Content } = await render(post);
 ---
 
-<Site title={title} publishedDate={getPostDate(post)}>
+<Site title={[title, 'Blog']} publishedDate={getPostDate(post)}>
   <div class="wrap reading">
     <article aria-labelledby="post-title" data-pagefind-body>
       <header class="page-head">

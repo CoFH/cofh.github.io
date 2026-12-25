@@ -14,12 +14,17 @@ interface Props {
 const { version } = Astro.props;
 ---
 
-<Site title="Mods" description={`Team CoFH's mods for Minecraft ${version.label}.`}>
+<Site
+  title={['Mods', `Minecraft ${version.label}`]}
+  description={`Team CoFH's mods for Minecraft ${version.label}.`}
+  version={version}
+>
   <div
     class="wrap"
     data-pagefind-body
     data-pagefind-meta="version[data-version]"
     data-version={version.label}
+    data-pagefind-filter={`version:${version.mc}`}
   >
     <header class="page-head">
       <h1>Mods</h1>

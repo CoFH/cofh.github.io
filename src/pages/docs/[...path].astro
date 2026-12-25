@@ -31,10 +31,20 @@ const mods =
   version !== undefined ? versionMods.filter((item) => isPartOfMod(version, item, entry)) : [];
 
 const pageMod = mods.at(0);
+const overviewMod = mods.find((item) => item.slug === pagePath.join('/'));
+
+const title = [entry.data.title];
+
+if (pageMod !== undefined && overviewMod === undefined) {
+  title.push(pageMod.title);
+}
+
+if (version !== undefined) {
+  title.push(`Minecraft ${version.label}`);
+}
+
 const modLogo =
   version !== undefined && pageMod !== undefined ? getModLogo(version, pageMod.slug) : undefined;
-
-const overviewMod = mods.find((item) => item.slug === pagePath.join('/'));
 
 const requires =
   version !== undefined && overviewMod?.requires !== undefined
@@ -58,7 +68,7 @@ const tocAppendix = version !== undefined ? [{ slug: 'navigation', text: 'Naviga
 ---
 
 <Site
-  title={entry.data.title}
+  title={title}
   linkPreviewImageFallback={
     modLogo !== undefined ? { image: modLogo, alt: `${pageMod!.title} logo` } : undefined
   }
