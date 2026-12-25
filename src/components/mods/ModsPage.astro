@@ -14,7 +14,7 @@ interface Props {
 const { version } = Astro.props;
 ---
 
-<Site title="Mods">
+<Site title="Mods" description={`Team CoFH's mods for Minecraft ${version.label}.`}>
   <div
     class="wrap"
     data-pagefind-body

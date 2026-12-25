@@ -75,7 +75,7 @@ const recentPosts = (await getPosts()).slice(0, 4);
                   <a href={getPostURL(post)}>{post.data.title}</a>
                 </h3>
 
-                {index === 0 && <p set:html={getPostExcerpt(post)} />}
+                {index === 0 && <p>{getPostExcerpt(post)}</p>}
               </li>
             ))}
           </ol>

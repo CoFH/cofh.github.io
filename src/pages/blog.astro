@@ -28,7 +28,7 @@ const posts = await getPosts();
               By <strong>{post.data.author}</strong>
             </p>
 
-            <p class="excerpt" set:html={getPostExcerpt(post)} />
+            <p class="excerpt">{getPostExcerpt(post)}</p>
 
             <a class="more-link" href={getPostURL(post)}>
               Read more

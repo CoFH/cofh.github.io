@@ -20,7 +20,7 @@ const { title, author } = post.data;
 const { Content } = await render(post);
 ---
 
-<Site title={`${title} · Blog`}>
+<Site title={title} publishedDate={getPostDate(post)}>
   <div class="wrap reading">
     <article aria-labelledby="post-title" data-pagefind-body>
       <header class="page-head">
@@ -34,7 +34,7 @@ const { Content } = await render(post);
         </p>
       </header>
 
-      <div class="prose">
+      <div class="prose" id="content">
         <Content />
       </div>
     </article>

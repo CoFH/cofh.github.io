@@ -7,7 +7,7 @@ import Navbox from '../../components/docs/Navbox.astro';
 import ModDownload from '../../components/mods/ModDownload.astro';
 import TableOfContents from '../../components/TableOfContents.astro';
 import Site from '../../layouts/Site.astro';
-import { getModsHref, isPartOfMod } from '../../lib/mods.ts';
+import { getModLogo, getModsHref, isPartOfMod } from '../../lib/mods.ts';
 import modList from '../../mods/mod-list.ts';
 
 export const getStaticPaths = (async () => {
@@ -28,16 +28,18 @@ const version = modList.find((listVersion) => listVersion.mc === mc);
 const versionMods = version?.sections.flatMap((section) => section.mods) ?? [];
 
 const mods =
-  version !== undefined
-    ? versionMods.filter((listMod) => isPartOfMod(version, listMod, entry))
-    : [];
+  version !== undefined ? versionMods.filter((item) => isPartOfMod(version, item, entry)) : [];
 
-const overviewMod = mods.find((pageMod) => pageMod.slug === pagePath.join('/'));
+const pageMod = mods.at(0);
+const modLogo =
+  version !== undefined && pageMod !== undefined ? getModLogo(version, pageMod.slug) : undefined;
+
+const overviewMod = mods.find((item) => item.slug === pagePath.join('/'));
 
 const requires =
   version !== undefined && overviewMod?.requires !== undefined
     ? overviewMod.requires.map((slug) => ({
-        title: versionMods.find((listMod) => listMod.slug === slug)?.title ?? slug,
+        title: versionMods.find((item) => item.slug === slug)?.title ?? slug,
         href: `${getModsHref(version)}#${slug}`,
       }))
     : [];
@@ -55,7 +57,13 @@ if (mods.length > 0) {
 const tocAppendix = version !== undefined ? [{ slug: 'navigation', text: 'Navigation' }] : [];
 ---
 
-<Site title={entry.data.title} version={version}>
+<Site
+  title={entry.data.title}
+  linkPreviewImageFallback={
+    modLogo !== undefined ? { image: modLogo, alt: `${pageMod!.title} logo` } : undefined
+  }
+  version={version}
+>
   <div class:list={['wrap', { 'with-crumbs': version !== undefined }]}>
     {version !== undefined && <DocsBreadcrumb page={entry} version={version} mods={mods} />}
 
@@ -63,7 +71,7 @@ const tocAppendix = version !== undefined ? [{ slug: 'navigation', text: 'Naviga
       data-pagefind-body
       data-pagefind-meta={searchMeta.length > 0 ? searchMeta.join(', ') : undefined}
       data-version={version?.label}
-      data-mod={mods.map((pageMod) => pageMod.title).join(', ')}
+      data-mod={mods.map((item) => item.title).join(', ')}
       data-pagefind-filter={version !== undefined ? `version:${mc}` : undefined}
     >
       {overviewMod !== undefined ? (
@@ -73,7 +81,7 @@ const tocAppendix = version !== undefined ? [{ slug: 'navigation', text: 'Naviga
           </header>
 
           <div class="doc-grid">
-            <div class="prose">
+            <div class="prose" id="content">
               <Content />
             </div>
 
@@ -99,7 +107,7 @@ const tocAppendix = version !== undefined ? [{ slug: 'navigation', text: 'Naviga
 
             <TableOfContents headings={headings} appendix={tocAppendix} mobile />
 
-            <div class="prose section-numbers subsection-numbers">
+            <div class="prose section-numbers subsection-numbers" id="content">
               <Content />
             </div>
           </div>
@@ -115,7 +123,7 @@ const tocAppendix = version !== undefined ? [{ slug: 'navigation', text: 'Naviga
           <h2 id="navigation">Navigation</h2>
         </div>
 
-        <Navbox version={version} currentMod={mods.at(0)?.slug} />
+        <Navbox version={version} currentMod={pageMod?.slug} />
       </>
     )}
   </div>

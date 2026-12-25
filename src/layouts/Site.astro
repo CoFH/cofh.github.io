@@ -2,7 +2,10 @@
 import '../styles/site.css';
 
 import type { ImageMetadata } from 'astro';
-import { Font, Image } from 'astro:assets';
+import { Font, getImage, Image } from 'astro:assets';
+import { fromHtml } from 'hast-util-from-html';
+import { select } from 'hast-util-select';
+import { toString } from 'hast-util-to-string';
 
 import GameImage from '../components/docs/GameImage.astro';
 import Icon from '../components/Icon.astro';
@@ -15,14 +18,49 @@ import fuelCatalyzer from '../mods/1.12/thermal-expansion/images/augment-fuel-ca
 
 interface Props {
   title?: string;
+  description?: string;
+  linkPreviewImageFallback?: typeof Astro.locals.linkPreviewImage;
+  publishedDate?: Date;
   version?: ModListVersion;
 }
 
 const fullTitle =
   Astro.props.title !== undefined ? `${Astro.props.title} · Team CoFH` : 'Team CoFH';
 
+// Render the content now to populate Astro.locals
+const body = await Astro.slots.render('default');
+
+const firstContentParagraph = select('#content', fromHtml(body, { fragment: true }))
+  ?.children.filter((node) => node.type === 'element' && node.tagName === 'p')
+  .map((paragraph) => toString(paragraph).replace(/\s+/g, ' ').trim())
+  .find((text) => text !== '');
+
 const description =
+  Astro.props.description ??
+  firstContentParagraph ??
   "Team CoFH's official site for news, downloads and documentation: Thermal Expansion, the rest of the Thermal Series, Redstone Arsenal and more.";
+
+const linkPreviewImage = Astro.locals.linkPreviewImage ??
+  Astro.props.linkPreviewImageFallback ?? { image: logoShare, alt: 'Team CoFH' };
+
+// Link preview platforms may not show small images. Enlarge the image to a safe size by a whole
+// factor, so pixel art stays crisp
+const linkPreviewImageScale = Math.max(
+  1,
+  Math.ceil(256 / Math.max(linkPreviewImage.image.width, linkPreviewImage.image.height)),
+);
+const linkPreviewImageWidth = linkPreviewImage.image.width * linkPreviewImageScale;
+const linkPreviewImageHeight = linkPreviewImage.image.height * linkPreviewImageScale;
+
+const servedLinkPreviewImage = await getImage({
+  src: linkPreviewImage.image,
+  width: linkPreviewImageWidth,
+  height: linkPreviewImageHeight,
+  format: 'webp',
+  upscaleNearest: true,
+});
+
+const publishedTimestamp = Astro.props.publishedDate?.toISOString();
 
 const banners = import.meta.glob<ImageMetadata>('../images/banners/*.jpg', {
   eager: true,
@@ -70,13 +108,24 @@ const footLinks: { title: string; url: string; icon: IconName }[] = [
     <title>{fullTitle}</title>
 
     <meta name="description" content={description} />
+    <meta name="theme-color" content="#0866d6" />
 
-    <meta property="og:title" content={fullTitle} />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content={new URL(logoShare.src, Astro.site)} />
-    <meta property="og:image:type" content="image/png" />
+    <meta property="og:site_name" content="Team CoFH" />
+    <meta property="og:title" content={Astro.props.title ?? 'Team CoFH'} />
+    <meta property="og:type" content={publishedTimestamp !== undefined ? 'article' : 'website'} />
+    <meta property="og:image" content={new URL(servedLinkPreviewImage.src, Astro.site)} />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content={String(linkPreviewImageWidth)} />
+    <meta property="og:image:height" content={String(linkPreviewImageHeight)} />
+    <meta property="og:image:alt" content={linkPreviewImage.alt} />
     <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
     <meta property="og:description" content={description} />
+    {publishedTimestamp !== undefined && (
+      <>
+        <meta property="og:pubdate" content={publishedTimestamp} />
+        <meta property="article:published_time" content={publishedTimestamp} />
+      </>
+    )}
 
     <meta property="twitter:card" content="summary" />
     <meta property="twitter:site" content="@TeamCoFH" />
@@ -170,7 +219,7 @@ const footLinks: { title: string; url: string; icon: IconName }[] = [
     </nav>
 
     <main id="main" tabindex="-1">
-      <slot />
+      <Fragment set:html={body} />
     </main>
 
     <footer class="site-foot">

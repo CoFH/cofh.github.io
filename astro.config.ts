@@ -1,7 +1,7 @@
 import { satteri, satteriHeadingIdsPlugin } from '@astrojs/markdown-satteri';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
-import { defineConfig, fontProviders, sharpImageService } from 'astro/config';
+import { defineConfig, fontProviders } from 'astro/config';
 import pagefind from 'astro-pagefind';
 
 import { REDIRECTS } from './redirects.ts';
@@ -16,7 +16,10 @@ export default defineConfig({
   prerenderConflictBehavior: 'error',
   redirects: REDIRECTS,
   image: {
-    service: sharpImageService({ webp: { lossless: true } }),
+    service: {
+      entrypoint: './src/lib/image-service.ts',
+      config: { webp: { lossless: true } },
+    },
   },
   markdown: {
     syntaxHighlight: false,

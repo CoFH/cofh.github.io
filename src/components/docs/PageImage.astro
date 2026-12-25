@@ -38,6 +38,13 @@ groups.forEach((group, groupIndex) => {
     throw new Error(`PageImage: images${path}.item is undefined; check its key.`);
   }
 });
+
+const firstEntry = groups[0][0];
+
+Astro.locals.linkPreviewImage ??=
+  firstEntry.item !== undefined
+    ? { image: firstEntry.item.image, alt: firstEntry.item.name }
+    : { image: firstEntry.image, alt: firstEntry.alt };
 ---
 
 <div class="page-image">

@@ -1,4 +1,6 @@
 import { type CollectionEntry, getCollection } from 'astro:content';
+import { fromHtml } from 'hast-util-from-html';
+import { toString } from 'hast-util-to-string';
 
 export type Post = CollectionEntry<'posts'>;
 
@@ -26,11 +28,9 @@ export function formatPostDate(date: Date): string {
 }
 
 export function getPostExcerpt(post: Post): string {
-  const html = post.rendered?.html ?? '';
-  const firstBlock = /^\s*<(\w+)[\s>][\s\S]*?<\/\1>/.exec(html)?.[0] ?? html;
+  const firstBlock = fromHtml(post.rendered?.html ?? '', { fragment: true }).children.find(
+    (node) => node.type === 'element',
+  );
 
-  return firstBlock
-    .replace(/<[^>]*>/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
+  return firstBlock !== undefined ? toString(firstBlock).replace(/\s+/g, ' ').trim() : '';
 }
