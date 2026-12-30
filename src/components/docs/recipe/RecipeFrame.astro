@@ -9,14 +9,19 @@ interface Props {
 const { background } = Astro.props;
 
 const backgroundImage = await getImage({ src: background });
+
+const width = background.width * 2;
+const height = background.height * 2;
 ---
 
 <div
   style={{
     position: 'relative',
-    width: `${background.width}px`,
-    height: `${background.height}px`,
+    width: `${width}px`,
+    height: `${height}px`,
     background: `url('${backgroundImage.src}')`,
+    backgroundSize: `${width}px ${height}px`,
+    imageRendering: 'pixelated',
   }}
 >
   <slot />
